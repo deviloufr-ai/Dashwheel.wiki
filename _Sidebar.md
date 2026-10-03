@@ -37,4 +37,4 @@
 - [[Languages and Units]]
 - [[Building from Source]]
 
-**[☕ Support on Ko-fi](https://ko-fi.com/deviloufr)**
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/deviloufr)
