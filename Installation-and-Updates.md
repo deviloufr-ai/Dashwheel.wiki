@@ -1,0 +1,38 @@
+# Installation and updates
+
+## What to download
+
+Every [release](https://github.com/deviloufr-ai/Dashwheel/releases/latest) carries two APKs:
+
+| File | Install on |
+|---|---|
+| `Dashwheel-<version>.apk` | The head unit (Android 10+) |
+| `dashwheel-companion.apk` | Your phone (optional: [[Phone Link and Companion]], [[My Car Picture]], [[Second Screen (Raspberry Pi)]] pairing) |
+
+Copy the APK to a USB stick or download it in the unit's browser, open it, and allow *install unknown apps* when Android asks.
+
+> **First install over an old build:** if Android says *App not installed*, the old copy was signed with a different key. Uninstall it once, then install. Later updates install over each other.
+
+## First start
+
+1. Choose Dashwheel as the **Home app** (the unit's settings, or the prompt Android shows when you press Home).
+2. The **setup** walks through the permissions: location, Bluetooth (OBD), notification access (media, directions, notifications), the accessibility service (split screen, keys, typing from the phone).
+3. Pick a **template**: *Daily*, *Road trip* or *Car health* fill all seven dashboards at once.
+4. *Coming in a next release:* a short **tour** (6 tips, read aloud) showing swiping, arranging tiles, adding widgets, the look, OBD and hands-free, replayable from **Settings → About → Tour of the basics**.
+
+## Optional extras
+
+- **OBD adapter:** pair an ELM327 Bluetooth adapter in Android's Bluetooth settings; Dashwheel finds it by name. See [[Car Data (OBD and CANbox)]].
+- **AI mechanic:** a free Google Gemini key in **⋮ → AI mechanic**. See [[AI Mechanic and Gemini]].
+- **Root / PMPatch3:** see [[Root and PMPatch3]] for what they unlock.
+- **Car alerts without root:** `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS`.
+
+## Updates
+
+Dashwheel updates itself from GitHub Releases:
+
+- At start it checks the latest release. A dot on the **⋮** menu and a row in Settings offer the update; it downloads ahead on Wi-Fi.
+- Tap it: the release notes show, then **Update now**. Android shows its own install confirmation (apps can't install silently).
+- The companion app does the same on the phone (Setup tab → Updates).
+
+Every push to `main` builds a release `v1.0.<build>`; its notes are the commit messages.

@@ -1,0 +1,31 @@
+# Phone link and Companion
+
+![Calls](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/13_calls.jpg)
+
+**Dashwheel Companion** (`dashwheel-companion.apk` in every release) runs on the driver's phone. The phone shares its connection with the head unit through its **hotspot**; the two talk over Wi-Fi.
+
+## Pairing
+
+Settings → Phone → **Pair a phone** shows a QR code. Scan it in the companion and confirm. The link is end-to-end encrypted (shared secret, ECDH P-256, AES-256-GCM). Either side can revoke it.
+
+**Start in the car:** the companion can start sharing by itself when the phone connects to the car's Bluetooth.
+
+## What it does
+
+| Feature | |
+|---|---|
+| **Notifications and messages** | Shown in the Notifications widget; read aloud; quick or voice replies; mark read / clear on the phone |
+| **Calls** | Phone calls and app calls (WhatsApp, Signal, Telegram…): caller card with Answer / Decline, then Hang up, over any app. Sound stays on the unit's Bluetooth hands-free, so pair the phone with the unit too |
+| **Phone favourites, agenda, destination** | Favourites for quick dial, the phone's agenda, send a place to the car's navigation |
+| **Where's my car** | Every stop and the saved parking spot go to the phone: *Map* and *Walk there* |
+| **Drive log** | Each drive with distance, time, speeds and eco score; the last 100 on the phone (*Drives* tab) |
+| **Type from the phone** | The phone types into the selected text field on the head unit (or *Send to car* from any app's share / text menu) |
+| **Car picture** | Build [[My Car Picture]] from photos and send it |
+| **Second screen pairing** | *Pair a car* scans the Raspberry Pi's code: [[Second Screen Setup and Pairing]] |
+| **Updates** | Updates itself from GitHub (Setup tab) |
+
+Companion tabs: **Home**, **Drives**, **Car**, **Setup**.
+
+On Android 13+, a sideloaded app's Notification access is a restricted setting: App info → ⋮ → *Allow restricted settings* first. The companion shows this step.
+
+**Status:** link, notifications and calls car-tested; where's my car, typing and the companion updater not yet confirmed in the car.

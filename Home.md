@@ -1,1 +1,56 @@
-Welcome to the Dashwheel wiki!
+# Dashwheel wiki
+
+**Dashwheel** is a car launcher for Android head units: map, music and live car data on one calm screen. It is free and open source (GPL v3), built with Jetpack Compose, and made first for 1280×720 head units (ROCO K706 / QF / FYT units, Android 10+). It also runs on upright screens and phones.
+
+**[Download the latest release](https://github.com/deviloufr-ai/Dashwheel/releases/latest)**: `Dashwheel-<version>.apk` for the head unit, `dashwheel-companion.apk` for the phone.
+
+![Dashwheel](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/01_hero.jpg)
+
+## Start here
+
+| | |
+|---|---|
+| [[Installation and Updates]] | Installing the APKs, first-run setup, the tour, updates from GitHub |
+| [[Second Screen (Raspberry Pi)]] | **A Raspberry Pi drives a second monitor in the car**: a cluster or an app streamed from the head unit |
+| [[Root and PMPatch3]] | **What works with and without root, with or without PMPatch3** |
+| [[Tested Hardware]] | Head units, car, adapters, phones and Pi parts actually tried |
+| [[Troubleshooting]] | When something doesn't show up |
+
+## Features
+
+**The dashboard**
+- [[Dashboards and Tiles]]: seven dashboards in a cross, free 12×7 grid, tile panel, templates, Canvas tabs, upright screens
+- [[Widgets and Designs]]: 30+ widgets, 60+ designs
+- [[Themes and Skins]]: 14+ themes, whole-design skins, day and night
+- [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
+
+**The car**
+- [[Car Data (OBD and CANbox)]]: ELM327 Bluetooth OBD, the head unit's own car data, gear, head-unit monitor
+- [[AI Mechanic and Gemini]]: fault codes explained, start-up briefing, Gemini Live, the assistant that knows the car
+- [[Car Care and Servicing]]: car profile, particle filter, warm-up, battery, servicing planner, fuel prices
+- [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
+- [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts
+
+**On the road**
+- [[Navigation and Directions]]: the built-in map, Google Maps / Waze next turn, Maps inside a tile
+- [[Hands-Free and Steering Wheel]]: spoken alerts, steering-wheel button map, volume that follows speed
+- [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
+
+**Phone and screens**
+- [[Phone Link and Companion]]: notifications, messages, calls, where's my car, drive log, typing from the phone
+- [[Second Screen (Raspberry Pi)]]: a second, non-touch monitor driven by a Raspberry Pi
+
+**More**
+- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]]
+- [[Building from Source]]: toolchain, CI, release signing
+
+## Status labels
+
+Dashwheel moves fast and is tested on one real car (a 2011 Citroën C4 Picasso with a ROCO K706 unit). Pages use these labels:
+
+- **Stable**: in daily use on the car.
+- **Car-tested**: tried in the car, may still have rough edges.
+- **Emulator only**: works on the emulator, not yet confirmed in a car.
+- **Experimental**: off by default or clearly marked in the app; expect changes.
+
+Support the project: [Ko-fi](https://ko-fi.com/deviloufr).
