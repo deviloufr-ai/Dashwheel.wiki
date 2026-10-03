@@ -9,6 +9,8 @@ Every [release](https://github.com/deviloufr-ai/Dashwheel/releases/latest) carri
 | `Dashwheel-<version>.apk` | The head unit (Android 10+) |
 | `dashwheel-companion.apk` | Your phone (optional: [[Phone Link and Companion]], [[My Car Picture]], [[Second Screen (Raspberry Pi) ‐ experimental]] pairing) |
 
+Dashwheel is free. If you keep it, consider **[a coffee on Ko-fi](https://ko-fi.com/deviloufr)** ☕
+
 Copy the APK to a USB stick or download it in the unit's browser, open it, and allow *install unknown apps* when Android asks.
 
 > **First install over an old build:** if Android says *App not installed*, the old copy was signed with a different key. Uninstall it once, then install. Later updates install over each other.

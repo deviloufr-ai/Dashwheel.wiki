@@ -67,3 +67,7 @@ Many head units, the ROCO K706 (QF001, UIS7862) included, have **no video output
 - Apps that block screen capture (streaming video with DRM, banking) show black.
 - Video apps wait until the car stops, unless the screen is marked as a rear-seat screen.
 - One Pi per head unit for now.
+
+### Help this project grow
+
+The second screen is built and tested on hardware bought just for it: the Pi, a sunlight-readable panel, the wiring. If you'd like to see it in more cars, **[a coffee on Ko-fi](https://ko-fi.com/deviloufr)** goes straight into the next test parts.

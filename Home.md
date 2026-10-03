@@ -53,4 +53,12 @@ Dashwheel moves fast and is tested on one real car (a 2011 Citroën C4 Picasso w
 - **Emulator only**: works on the emulator, not yet confirmed in a car.
 - **Experimental**: off by default or clearly marked in the app; expect changes.
 
-Support the project: [Ko-fi](https://ko-fi.com/deviloufr).
+## Support Dashwheel
+
+Dashwheel is free, has no ads and collects no data, and it always will. It's made by one person in their spare time, tested on a real car, with every new feature checked from the driver's seat.
+
+If it makes your drives nicer, a coffee on **[Ko-fi](https://ko-fi.com/deviloufr)** keeps it going: it pays for test hardware (like the Raspberry Pi and screen behind the second screen) and the hours spent on new features and fixes.
+
+**[☕ Buy me a coffee on Ko-fi](https://ko-fi.com/deviloufr)**
+
+Can't donate? A ⭐ on the [repository](https://github.com/deviloufr-ai/Dashwheel), a bug report or a photo of Dashwheel in your car helps just as much.

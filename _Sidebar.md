@@ -36,3 +36,5 @@
 - [[Demo Mode]]
 - [[Languages and Units]]
 - [[Building from Source]]
+
+**[☕ Support on Ko-fi](https://ko-fi.com/deviloufr)**
