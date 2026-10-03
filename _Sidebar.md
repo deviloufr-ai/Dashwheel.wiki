@@ -26,7 +26,7 @@
 
 **Phone and screens**
 - [[Phone Link and Companion]]
-- **[[Second Screen (Raspberry Pi)]]**
+- **[[Second Screen (Raspberry Pi) ‐ experimental]]**
   - [[Second Screen Hardware and Wiring]]
   - [[Second Screen Setup and Pairing]]
   - [[Second Screen How It Works]]
