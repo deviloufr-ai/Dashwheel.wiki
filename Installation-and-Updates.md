@@ -38,3 +38,21 @@ Dashwheel updates itself from GitHub Releases:
 - The companion app does the same on the phone (Setup tab → Updates).
 
 Every push to `main` builds a release `v1.0.<build>`; its notes are the commit messages.
+
+## Permissions
+
+| Permission | Purpose |
+|------------|---------|
+| BLUETOOTH / BLUETOOTH_ADMIN / BLUETOOTH_CONNECT | OBD-II adapter connection |
+| ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION | In-app navigation, weather, driving-instrument widgets |
+| READ_CALENDAR | Calendar widget (requested at runtime when added) |
+| READ_CONTACTS | Quick Dial widget (requested at runtime when added) |
+| INTERNET | Map tiles, weather, media, updates |
+| WAKE_LOCK / DISABLE_KEYGUARD | Keep screen on while driving |
+| FOREGROUND_SERVICE / FOREGROUND_SERVICE_DATA_SYNC | Continuous telemetry |
+| POST_NOTIFICATIONS | Notifications on Android 13+ |
+| REQUEST_INSTALL_PACKAGES | Install downloaded update APKs |
+| BIND_APPWIDGET | Hosting real Android AppWidgets in dashboard tiles |
+| SYSTEM_ALERT_WINDOW | Floating split-screen swap button; the skins' frame over the docked Maps window (granted through the dock's shell when missing) |
+| Notification access (granted in Settings) | Read media sessions, parse Maps/Waze directions, general notifications feed |
+| Accessibility service (granted in Settings, optional) | Drive system split-screen + pane swap |
