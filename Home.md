@@ -38,7 +38,7 @@
 
 **Phone and screens**
 - [[Phone Link and Companion]]: notifications, messages, calls, where's my car, drive log, typing from the phone
-- [[Second Screen (Raspberry Pi)]]: a second, non-touch monitor driven by a Raspberry Pi
+- [[Second Screen (Raspberry Pi) [experimental]]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**
 - [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]]
