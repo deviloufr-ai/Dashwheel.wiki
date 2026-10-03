@@ -53,7 +53,7 @@ Any OBD-II car should give the generic readings (speed, revs, temperatures, load
 
 | Part | Details | Status |
 |---|---|---|
-| **Raspberry Pi 3 Model B v1.2** | 2.4 GHz Wi-Fi only | **Bench**: service installed and running, 1920×1080 HDMI monitor |
+| **Raspberry Pi 3 Model B v1.2** | 2.4 GHz Wi-Fi only | **Bench**: service installed and running, 1920×1080 HDMI monitor, first picture about 17 s after power-up |
 | Raspberry Pi OS **Trixie Lite 64-bit** | Installer works on it (Bookworm also supported) | Bench |
 | No-name "1 TB" microSD | **Fake card**, used for the first test only: don't use one | Bench (to replace) |
 | Weak 5 V supply | Undervoltage seen (`throttled=0x50005`): use a proper 3 A converter | Bench (to replace) |
@@ -61,7 +61,7 @@ Any OBD-II car should give the generic readings (speed, revs, temperatures, load
 | Raspberry Pi 3B+, Pi 4 / 5 | Should work (3B+ adds 5 GHz) | Not tested |
 | RCA (composite) monitor via the 3.5 mm jack | Supported by the installer (`--composite`) | Not tested |
 
-See [[Second Screen (Raspberry Pi)]].
+See [[Second Screen (Raspberry Pi) ‐ experimental]].
 
 ## Root and patches on the reference unit
 

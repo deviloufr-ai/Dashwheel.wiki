@@ -2,10 +2,20 @@
 
 > **Status: experimental.** Merged into the app on 2026-10-03 and labelled *experimental* in Settings. The Pi side runs on the bench (Pi 3B, Raspberry Pi OS Trixie Lite 64-bit, HDMI monitor); it has **not yet been tested in a car** or end to end with the K706 streaming.
 
+## What's new (2026-10-03)
+
+- **Page board:** lay out each cluster page yourself, six layouts, any widget and design, previewed live on the monitor.
+- **3D map on the cluster**, with the route and the next turn from the built-in [turn-by-turn guidance](Navigation-and-Directions).
+- **Google Maps from its tile on the cluster:** any app inside a dashboard tile can be copied to a cluster spot. You use it on the head unit; the second screen shows the same picture.
+- **Faster start:** first picture about 17 s after power-up (was 45 s+), found by the head unit about a second after the Pi is ready.
+- **Start-up logo** from power-up to the first picture, no black gap; put your own `splash.png` to show your car maker's logo.
+- **Easier Wi-Fi:** `sudo ./pi/add-wifi.sh` adds the phone's hotspot to a Pi set up on home Wi-Fi.
+- **Swipe the launcher's bar** sideways to turn the cluster's page.
+
 Many head units, the ROCO K706 (QF001, UIS7862) included, have **no video output** of their own. Dashwheel adds one: a **Raspberry Pi 3** wired to any HDMI or RCA (composite) monitor becomes a second, non-touch screen for the head unit. It shows:
 
-- **a cluster**: the dashboard's own widgets, one page at a time (speed, media, directions, readings), or
-- **an app**: Google Maps, say, running on the head unit and shown on the Pi.
+- **a cluster**: the dashboard's own widgets, one page at a time, laid out on the page board (speed, media, directions, readings, the 3D map, or a copy of an app from a dashboard tile), or
+- **an app**: Google Maps, say, running on the head unit and shown on the Pi on its own (rooted units on Android 10 or 11).
 
 ```
  Phone (hotspot + internet)
@@ -26,6 +36,8 @@ Many head units, the ROCO K706 (QF001, UIS7862) included, have **no video output
 
 - **Driver's cluster**: put a 7" panel behind the wheel or in the dash and show speed, next turn, media and engine readings. Turn pages with a steering-wheel button.
 - **Map for the passenger**: show Google Maps on the second screen while the head unit keeps the dashboard.
+- **Same map, two screens**: Google Maps inside a dashboard tile, mirrored on a cluster page beside the speed.
+- **Your brand at start-up**: your car maker's logo as the Pi's boot picture.
 - **Rear-seat screen**: a headrest monitor. Mark it *Rear-seat screen* in Settings and video apps may play while driving.
 - **Old built-in screen spot**: cars like the C4 Picasso have a factory screen (the RT5 navigation screen) that can be replaced with an HDMI panel. See [Second Screen Hardware and Wiring](Second-Screen-Hardware-and-Wiring#example-build-citro%C3%ABn-c4-picasso-2011).
 
@@ -44,12 +56,13 @@ Many head units, the ROCO K706 (QF001, UIS7862) included, have **no video output
 | The phone's **hotspot**, with the head unit and the Pi both on it | Same network as the [[Phone Link and Companion]]; the Pi has no other link to the head unit |
 | **Dashwheel Companion** on the phone (or a USB stick) | Pairing: the phone scans the Pi's QR code and passes it to the head unit |
 | A **hardware H.264 encoder** free on the head unit | For the sharp (video) picture; otherwise the Pi draws a simpler cluster from the readings |
-| **Root shell** on the head unit | Only for *An app* mode (the app's window is moved to the streamed display with `am display move-stack`). The cluster works without root. See [[Root and PMPatch3]] |
+| **Root shell** on the head unit, Android 10 or 11 | Only for *An app* mode (the app's window is moved to the streamed display with `am display move-stack`, which Android 12 removed). The cluster works without root. See [[Root and PMPatch3]] |
+| **Root + PMPatch3** | Only to copy an app inside a dashboard tile (Google Maps...) onto a cluster page |
 | **Accessibility service** on | Only for steering-wheel keys that turn the cluster's page while another app is in front |
 
 ## Known limits
 
-- Non-touch: the second screen only shows things. Control it from the head unit or with learnt steering-wheel keys.
+- Non-touch: the second screen only shows things. Control it from the head unit, by swiping the launcher's bar, or with learnt steering-wheel keys.
 - Both Wi-Fi hops (head unit → phone → Pi) share the air. A Pi 3B is 2.4 GHz only; a 3B+ also does 5 GHz.
 - Apps that block screen capture (streaming video with DRM, banking) show black.
 - Video apps wait until the car stops, unless the screen is marked as a rear-seat screen.

@@ -1,6 +1,6 @@
 # Second screen: hardware and wiring
 
-Part of [[Second Screen (Raspberry Pi)]]. For what has actually been tried, see [[Tested Hardware]].
+Part of [[Second Screen (Raspberry Pi) ‐ experimental]]. For what has actually been tried, see [[Tested Hardware]].
 
 ## Shopping list
 

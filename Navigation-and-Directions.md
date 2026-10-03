@@ -4,11 +4,15 @@
 
 ## Built-in map (free, no account)
 
-The **Map** tile: MapLibre with OpenStreetMap-based vector tiles, 3D buildings, search (Nominatim) and routes (Valhalla) with ETA. **Start** hands turn-by-turn to Google Maps or Waze. Your **places** (home, work…) are one tap away.
+The **Map** tile: MapLibre with OpenStreetMap-based vector tiles, 3D buildings, search (Nominatim) and routes (Valhalla) with ETA. Your **places** (home, work…) are one tap away.
+
+**Turn-by-turn on the 3D map itself:** **Start** now guides you on the dashboard's own map, no Google Maps needed: spoken instructions, rerouting when you leave the route, and the next turn in the map banner, the Directions tile, the Canvas card and the second screen's cluster. The small *open in* button next to Start still hands the route to Google Maps or Waze.
+
+**Status:** new (2026-10-03), not yet driven in the car.
 
 ## Directions tile
 
-While Google Maps or Waze navigates, Dashwheel reads its navigation notification and shows the **next turn, distance and ETA** as a tile, or as a banner over the map. Needs Notification access. Also feeds the Canvas journey strip and the [second screen](Second-Screen-%28Raspberry-Pi%29)'s Directions page.
+While Google Maps or Waze navigates (or the built-in map guides), Dashwheel reads its navigation notification and shows the **next turn, distance and ETA** as a tile, or as a banner over the map. Needs Notification access. Also feeds the Canvas journey strip and the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental)'s Directions page.
 
 ## Google Maps on the dashboard
 

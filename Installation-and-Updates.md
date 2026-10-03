@@ -7,7 +7,7 @@ Every [release](https://github.com/deviloufr-ai/Dashwheel/releases/latest) carri
 | File | Install on |
 |---|---|
 | `Dashwheel-<version>.apk` | The head unit (Android 10+) |
-| `dashwheel-companion.apk` | Your phone (optional: [[Phone Link and Companion]], [[My Car Picture]], [[Second Screen (Raspberry Pi)]] pairing) |
+| `dashwheel-companion.apk` | Your phone (optional: [[Phone Link and Companion]], [[My Car Picture]], [[Second Screen (Raspberry Pi) ‐ experimental]] pairing) |
 
 Copy the APK to a USB stick or download it in the unit's browser, open it, and allow *install unknown apps* when Android asks.
 
@@ -18,7 +18,7 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 1. Choose Dashwheel as the **Home app** (the unit's settings, or the prompt Android shows when you press Home).
 2. The **setup** walks through the permissions: location, Bluetooth (OBD), notification access (media, directions, notifications), the accessibility service (split screen, keys, typing from the phone).
 3. Pick a **template**: *Daily*, *Road trip* or *Car health* fill all seven dashboards at once.
-4. *Coming in a next release:* a short **tour** (6 tips, read aloud) showing swiping, arranging tiles, adding widgets, the look, OBD and hands-free, replayable from **Settings → About → Tour of the basics**.
+4. A short **tour** (6 tips) runs over your own dashboard: changing dashboard, moving and resizing tiles, adding things, changing the look, the OBD adapter and the steering-wheel buttons. Each tip lights up the real button or tile; tips are read aloud and every card has *Skip*. Parked only. Watch it again from **Settings → About → Tour of the basics**.
 
 ## Optional extras
 

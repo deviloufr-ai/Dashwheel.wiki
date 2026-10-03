@@ -1,6 +1,6 @@
 # Second screen: Pi setup and pairing
 
-Part of [[Second Screen (Raspberry Pi)]]. Wire it first: [[Second Screen Hardware and Wiring]].
+Part of [[Second Screen (Raspberry Pi) ‐ experimental]]. Wire it first: [[Second Screen Hardware and Wiring]].
 
 ## 1. The Pi's system
 
@@ -34,7 +34,19 @@ Installer flags (add them to the `install.sh` line):
 
 What the installer does: installs a Java runtime and GStreamer (with the Pi's hardware decoder), puts the service in `/opt/dashwheel-display`, adds the `dashwheel-display` systemd service (it takes the console screen, tty1), advertises `_dashwheel-display._tcp` with Avahi, keeps HDMI on, turns off console blanking and boot text, and creates the pairing code.
 
-**To update**, run the same commands again. Settings and the pairing are kept.
+The installer also makes the Pi start fast (first picture about 17 s after power-up): it doesn't wait for the Wi-Fi, switches off start-up tasks it doesn't need, turns Wi-Fi power saving off, and moves the Wi-Fi from NetworkManager to the lighter `wpa_supplicant` (your saved networks are kept). It also installs the start-up logo.
+
+**To update**, run the same commands again. Settings and the pairing are kept, and the picture comes back without a restart. On a read-only card (`--overlay`) the installer tells you what to do first.
+
+### Adding the phone's hotspot later
+
+Set the Pi up on your home Wi-Fi, then add the hotspot it will use in the car:
+
+```sh
+ssh -t pi@dashwheel-display.local sudo ./pi/add-wifi.sh
+```
+
+It asks for the name and password (stored hashed) and puts that network ahead of the others. Use this script rather than `nmcli`, since NetworkManager is no longer in charge.
 
 ## 3. Pair (once)
 
@@ -55,14 +67,16 @@ What the installer does: installs a Java runtime and GStreamer (with the Pi's ha
 
 | Setting | Choices |
 |---|---|
-| **What it shows** | Off, **Cluster**, or **An app** |
+| **What it shows** | Off, **Cluster**, or **An app** (rooted units on Android 10 or 11) |
 | **Pages** (cluster) | Speed, Media, Directions, Readings: pick which and in what order |
+| **Page board** | Lay out each page: *One*, *Big + 1*, *Big + 2*, *Halves*, *Three* or *Four*. Tap a widget on the live preview to swap it (including the **3D map** or **an app from a dashboard tile**, such as Google Maps), then pick its design. The second screen turns to the page you edit. *Back to the original page* resets it |
 | **Sharp picture** | On: the head unit draws the cluster and streams it. Off: the Pi draws a simpler cluster from the readings, using almost no Wi-Fi |
 | **App on the screen** | The app shown in *An app* mode |
 | **Rear-seat screen** | The driver can't see it: video apps may play while driving |
 | **Picture height** | 480, 720 or 1080; lower is lighter on the phone's Wi-Fi |
 | **Steering-wheel keys** | *Learn a key*: press the wheel button that should turn the cluster's page. *Forget the keys* clears them |
 | **Media keys turn pages** | A long press on next / previous turns the cluster's page |
+| **Swipe the bar to turn pages** | A sideways swipe on the launcher's bar turns the cluster's page |
 | **Import a pairing file** | `pairing.txt` from a USB stick |
 
 The status line says what's happening: *Looking for the second screen*, *Connected to …*, *Streaming the picture · N kbit/s*, or *Sending readings; the screen draws the cluster*.
@@ -82,14 +96,17 @@ name=Dashwheel display        # the name the head unit shows
 #video_pipeline=fdsrc fd=0 ! h264parse ! v4l2h264dec ! kmssink sync=false
 ```
 
+**Your own start-up logo:** put a PNG named `splash.png` in `dashwheel/` on the boot partition (transparent background, about 300 to 600 px wide), then run the installer again. It shows from power-up until the first picture, and while the Pi waits for the head unit.
+
 ## Troubleshooting
 
 | Problem | Try |
 |---|---|
 | Nothing on the monitor | `journalctl -u dashwheel-display -f`. Check `cat /sys/class/drm/card*-HDMI-A-1/modes` lists a size (the first line is used) |
-| *Looking for the second screen* forever | Both devices on the hotspot? Some phones isolate hotspot clients ("client isolation" / "AP isolation"): turn it off. Check `avahi-browse -rt _dashwheel-display._tcp` from another Linux machine |
+| *Looking for the second screen* forever | Both devices on the hotspot? Did you add the hotspot with `add-wifi.sh`? Some phones isolate hotspot clients ("client isolation" / "AP isolation"): turn it off. Check `avahi-browse -rt _dashwheel-display._tcp` from another Linux machine |
 | Stuttering video | Wi-Fi. Use 5 GHz on a 3B+, lower the picture height, or turn *Sharp picture* off |
 | Random reboots / lightning bolt | Undervoltage: `vcgencmd get_throttled` must be `0x0`. Better converter, shorter thicker cable |
+| *Apps on the second screen need a rooted head unit on Android 10 or 11* | *An app* mode can't work on this unit: put the app in a dashboard tile and copy it to a cluster page with the page board instead (needs PMPatch3) |
 | *This screen can only draw the cluster from readings* | The head unit's encoder is busy (dash cam, screen recorder) or missing |
 | Decoder check | Stop the service, then `gst-launch-1.0 videotestsrc num-buffers=100 ! x264enc ! h264parse ! v4l2h264dec ! kmssink` (needs `gstreamer1.0-plugins-ugly` for `x264enc`) |
 

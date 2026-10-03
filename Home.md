@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| [[Installation and Updates]] | Installing the APKs, first-run setup, the tour, updates from GitHub |
+| [[Installation and Updates]] | Installing the APKs, first-run setup, the tour of the basics, updates from GitHub |
 | [[Second Screen (Raspberry Pi) ‐ experimental]] | **A Raspberry Pi drives a second monitor in the car**: a cluster or an app streamed from the head unit |
 | [[Root and PMPatch3]] | **What works with and without root, with or without PMPatch3** |
 | [[Tested Hardware]] | Head units, car, adapters, phones and Pi parts actually tried |

@@ -20,7 +20,7 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Feature | No root | One-time grant | Root shell | Root + PMPatch3 |
 |---|:-:|:-:|:-:|:-:|
 | Dashboards, widgets, designs, themes, skins, templates | ✅ | ✅ | ✅ | ✅ |
-| Built-in map (MapLibre), search and routes | ✅ | ✅ | ✅ | ✅ |
+| Built-in map (MapLibre), search, routes and turn-by-turn guidance | ✅ | ✅ | ✅ | ✅ |
 | Google Maps / Waze next turn (Directions tile) | ✅ ¹ | ✅ ¹ | ✅ ¹ | ✅ ¹ |
 | Media tile (any player) | ✅ ¹ | ✅ ¹ | ✅ ¹ | ✅ ¹ |
 | Real Android widgets in tiles | ⚠️ ² | ⚠️ ² | ✅ | ✅ |
@@ -47,8 +47,10 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Hide the unit's top bar over windows (opt-in) | ❌ | ❌ | ✅ (QF firmware) | ✅ |
 | Install as a system app (`/system/priv-app`) | ❌ | ❌ | ✅ | ✅ |
 | [[Boot Logo]] (K706 / QF only) | ❌ (*Save to USB* only) | ❌ | ✅ | ✅ |
-| [[Second Screen (Raspberry Pi)]]: cluster | ✅ | ✅ | ✅ | ✅ |
-| Second screen: **an app** streamed to the Pi | ❌ | ❌ | ✅ | ✅ |
+| [[Second Screen (Raspberry Pi) ‐ experimental]]: cluster | ✅ | ✅ | ✅ | ✅ |
+| Second screen: the 3D map on a cluster page | ✅ | ✅ | ✅ | ✅ |
+| Second screen: a **copy of an app inside a tile** (Google Maps on the cluster, used on the head unit) | ❌ | ❌ | ❌ | ✅ |
+| Second screen: **an app** moved to the Pi on its own | ❌ | ❌ | ✅ ⁶ | ✅ ⁶ |
 | Updates from GitHub (one-tap, Android confirms) | ✅ | ✅ | ✅ | ✅ |
 | Install an older release over a newer one | ❌ | ❌ | ❌ | ✅ (PMPatch3 lifts the downgrade check) |
 
@@ -58,6 +60,7 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 3. Needs Dashwheel's **accessibility service** on (Settings → Accessibility → Dashwheel). With a root shell Dashwheel turns it on by itself at start.
 4. Without the grant or root, only the CAN box data the firmware broadcasts to every app (such as steering angle and reverse) is read; doors and car status need the grant.
 5. The call card works from the phone link's call state; *hiding* the unit's own call pop-up uses a broadcast that needs no root on QF firmware.
+6. Android 10 and 11 only: Android 12 dropped the window stacks this moves. On newer units use the copy of a tile instead.
 
 ## Which one should I pick?
 

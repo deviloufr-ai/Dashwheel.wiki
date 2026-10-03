@@ -8,7 +8,7 @@ Dashwheel reads the car two ways: a **Bluetooth OBD adapter**, and the **head un
 
 - **Readings:** speed, revs, coolant and intake temperature, throttle, engine load, fuel level, module voltage, polled twice a second.
 - **Fault codes:** read and clear (modes 03 / 04 / 07), engine lamp state, a raw-replies view for debugging. Works with CAN cars whose computers all answer a broadcast (headers on or off).
-- **Connects by itself** when the ignition comes on and recovers from drops; it stays connected while the [second screen](Second-Screen-%28Raspberry-Pi%29) shows readings.
+- **Connects by itself** when the ignition comes on and recovers from drops; it stays connected while the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) shows readings.
 - **Advanced readings (experimental):** Settings → Car → *Advanced readings* tries standard PIDs, then requests proposed by the AI for your car (e.g. DPF soot load), keeping only those that answer plausibly and steadily.
 
 Setup: pair the adapter in Android's Bluetooth settings first; its name should contain `OBD`, `ELM` or `327`. Generic OBD only sees engine / emissions faults: ABS, airbag and body faults need the maker's tool.

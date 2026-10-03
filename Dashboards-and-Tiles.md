@@ -22,6 +22,10 @@ Three dashboards side by side; the middle one also swipes up to two more and dow
 - **30 steps of undo**. Layouts are saved as JSON and survive restarts.
 - **Drive lock:** arranging, settings and pickers wait until the car has stopped.
 
+## Tour of the basics
+
+After the first setup, six tips over your own dashboard light up the real buttons: changing dashboard, moving and resizing tiles, adding things, the look, the OBD adapter, the steering-wheel buttons. Replay: Settings → About → *Tour of the basics*.
+
 ## Templates
 
 **⋮ → Templates**: *Daily*, *Road trip* and *Car health* fill all seven dashboards at once, laid out for your screen with the main tiles on the driver's side.
