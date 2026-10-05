@@ -22,6 +22,14 @@ Part of [[Second Screen (Raspberry Pi) ‐ experimental]]. For developers and th
 - **Video (sharp picture).** `StreamDisplay` creates a private virtual display whose surface is the input of a hardware **H.264** encoder (`MediaCodec`, surface input, key frame every 2 s). The cluster is an Android `Presentation` on that display (`ClusterPresentation`, the same widgets as the dashboard); in *An app* mode the app's task stack is moved there with `am display move-stack` (root shell), the same way tiles park windows. The Pi pipes the stream into GStreamer, which decodes in hardware on the VideoCore and shows it with KMS, no desktop or browser.
 - **Data (fallback).** When the encoder can't be had (another app holds it) or *Sharp picture* is off, the head unit sends only readings (`ClusterFeed`, throttled to one message per 200 ms with a 5 s heartbeat). The Pi draws a plain cluster itself (`Painter`) and feeds raw frames to the screen at 5 fps.
 
+## Keeping it live
+
+- The Pi confirms each picture it receives; the head unit never runs more than a third of a second ahead and drops frames the link can't take, instead of letting them pile up.
+- The bit rate drops by itself until the link keeps up; no burst of key frames on a slow link.
+- Each frame goes to the screen as soon as it arrives. Pages with a live map or an app copy stream at 30 fps, others at 15; the cluster keeps sending at full rate so a page change shows at once (150 ms fade).
+- Turning the picture upside down is done by the display hardware, not per frame.
+- A decoder that keeps failing is rested.
+
 ## Picture size and bit rate
 
 - The stream size follows the monitor's own size (read from DRM on the Pi), capped by the chosen height (480 / 720 / 1080) and by the Pi's decoder (1920×1080), rounded to multiples of 16.
@@ -75,5 +83,4 @@ About 17 s from power to picture on a Pi 3B.
 
 - Test in the car with the K706 encoder and the 7" dash panel.
 - Automatic brightness (light sensor, OSD key presses).
-- Read-only card by default once pairing is done.
 - More cluster widgets (car care, tyres, the reverse view on the second screen).

@@ -9,6 +9,7 @@ Dashwheel is developed on **one real car and one real head unit**, plus emulator
 | Unit | Details | Status |
 |---|---|---|
 | **ROCO K706** (QF001 firmware, Unisoc **UIS7862** / UIS7862S, 8 cores) | 1280×720 landscape, Android 10 (the settings say 12, the system is 10), sold as Ossuret / Hizpo and others (Shenzhen Jitu). Magisk + PMPatch3 installed; internal root ADB on port 9876 | **Daily use**: the reference unit |
+| **ROCO K706, upright** ("haiwai" build, 768×1024, Android 10) | A user's unit with firmware bars (shortcuts on top, climate at the bottom); menus fixed to stay above them | Reported by a user, fix not yet confirmed on that unit |
 | HeadUnit_K706 emulator profile (API 29, 1280×720) | Used for UI work. MapLibre's GL tiles crash on the emulator, so map tiles are tested in the car | Emulator |
 | Tablet API 29 emulator, phone emulators | Upright layouts, phone screens, Canvas tabs | Emulator |
 | Other FYT / QF units, upright "Tesla-style" units | Should work (Android 10+, landscape or portrait). ROM-specific features (boot logo, pop-up takeover, CAN box data, reverse camera) are **only enabled on QF firmware** and stay hidden elsewhere | Not tested |
@@ -48,13 +49,14 @@ Any OBD-II car should give the generic readings (speed, revs, temperatures, load
 | The developer's Android phone, as hotspot + companion | Car-tested (link, notifications, calls) |
 | Samsung phones | Call handling path for app calls reported and handled (WhatsApp-style calls reaching the call state) |
 | Android 13+ | Needs *Allow restricted settings* for Notification access on a sideloaded app |
+| Android 15+ (e.g. Galaxy S25) | Hotspot link fixed 2026-10-04 (the companion turned the car away before); not yet confirmed on a phone |
 
 ## Second screen (Raspberry Pi)
 
 | Part | Details | Status |
 |---|---|---|
-| **Raspberry Pi 3 Model B v1.2** | 2.4 GHz Wi-Fi only | **Bench**: service installed and running, 1920×1080 HDMI monitor, first picture about 17 s after power-up |
-| Raspberry Pi OS **Trixie Lite 64-bit** | Installer works on it (Bookworm also supported) | Bench |
+| **Raspberry Pi 3 Model B v1.2** | 2.4 GHz Wi-Fi only | **Bench**: service installed and running, 1920×1080 HDMI monitor, first picture about 17 s after power-up, live picture over a phone hotspot |
+| Raspberry Pi OS **Trixie Lite 64-bit** | Installer works on it; Bookworm supported (an installer stop there was fixed 2026-10-04) | Bench |
 | No-name "1 TB" microSD | **Fake card**, used for the first test only: don't use one | Bench (to replace) |
 | Weak 5 V supply | Undervoltage seen (`throttled=0x50005`): use a proper 3 A converter | Bench (to replace) |
 | 7" 1024×600 HDMI panel (`070JI42-HX-0`, high brightness, keypad board) | For the C4 Picasso's old RT5 screen spot | **Ordered** |

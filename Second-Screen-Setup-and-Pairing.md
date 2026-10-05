@@ -30,13 +30,13 @@ Installer flags (add them to the `install.sh` line):
 |---|---|
 | `--composite` | Drive an RCA monitor from the 3.5 mm jack instead of HDMI |
 | `--acc-sense` | Shut down cleanly when the ignition goes off (GPIO3 through an optocoupler) |
-| `--overlay` | Make the SD card read-only. **Pair first**: the pairing is kept on the boot partition |
+| `--overlay` | Make the SD card read-only right away. Usually not needed: the Pi does it by itself once paired |
 
 What the installer does: installs a Java runtime and GStreamer (with the Pi's hardware decoder), puts the service in `/opt/dashwheel-display`, adds the `dashwheel-display` systemd service (it takes the console screen, tty1), advertises `_dashwheel-display._tcp` with Avahi, keeps HDMI on, turns off console blanking and boot text, and creates the pairing code.
 
 The installer also makes the Pi start fast (first picture about 17 s after power-up): it doesn't wait for the Wi-Fi, switches off start-up tasks it doesn't need, turns Wi-Fi power saving off, and moves the Wi-Fi from NetworkManager to the lighter `wpa_supplicant` (your saved networks are kept). It also installs the start-up logo.
 
-**To update**, run the same commands again. Settings and the pairing are kept, and the picture comes back without a restart. On a read-only card (`--overlay`) the installer tells you what to do first.
+**To update**, run the same commands again. Settings and the pairing are kept, and the picture comes back without a restart. **On a read-only card** (any Pi already paired), turn that off first: `sudo raspi-config nonint do_overlayfs 1`, restart, run the installer. The Pi turns read-only again by itself the next time a head unit connects.
 
 ### Adding the phone's hotspot later
 
@@ -48,16 +48,20 @@ ssh -t pi@dashwheel-display.local sudo ./pi/add-wifi.sh
 
 It asks for the name and password (stored hashed) and puts that network ahead of the others. Use this script rather than `nmcli`, since NetworkManager is no longer in charge.
 
+A Pi that started on the house Wi-Fi **moves to the phone's hotspot by itself** within a minute or so once it's in range; on the hotspot, or with no network, it leaves the connection alone.
+
 ## 3. Pair (once)
 
 1. After the reboot, the monitor shows a **QR code**.
 2. In **Dashwheel Companion** on the phone, tap **Pair a car** and scan the code on the monitor (the phone's camera app works too). Confirm **Send to the car**. The phone passes the code to the head unit over the phone link, so **the head unit must be linked to the phone at that moment**.
 3. The head unit connects within a few seconds. The QR code leaves the idle screen once a head unit has used it.
-4. Only now, if you want a read-only card: `sudo ./pi/install.sh ./dashwheel-display --overlay` (plus the flags you used before).
+4. The Pi saves the pairing and turns its card **read-only** from its next start: from then on, cutting the power with the ignition can't damage it. Nothing to do. To keep the card writable, put `read_only=manual` in `display.conf` before pairing.
+
+If no head unit links for 3 minutes, the pairing code shows again.
 
 **Without the phone app:** the code is also in `dashwheel/pairing.txt` on the SD card's boot partition (readable from any computer). Copy it to a USB stick and use **Import a pairing file** in the head unit's second-screen settings.
 
-**New pairing:** delete `dashwheel/pairing.txt` (and `dashwheel/paired`), reboot, pair again.
+**New pairing:** put the SD card in a computer, delete `dashwheel/pairing.txt` and `dashwheel/paired` on its boot partition, put it back and start the Pi: it shows a new code, even on a read-only card. *Forget* on the head unit asks first.
 
 > Keep `pairing.txt` private: anyone who has it can stream to your screen while on the same hotspot.
 
@@ -77,6 +81,9 @@ It asks for the name and password (stored hashed) and puts that network ahead of
 | **Steering-wheel keys** | *Learn a key*: press the wheel button that should turn the cluster's page. *Forget the keys* clears them |
 | **Media keys turn pages** | A long press on next / previous turns the cluster's page |
 | **Swipe the bar to turn pages** | A sideways swipe on the launcher's bar turns the cluster's page |
+| **Background** | Black (default), Dark or Light; **Follow day and night** makes it light by day |
+| **Turn the picture upside down** | For a screen mounted the other way up; the Pi turns everything, its logo included, in the display hardware |
+| **Day / night brightness** | A backlight level for each (night = headlights on or sun down). Shown once a Pi wired to the monitor's brightness buttons has linked; also the *Second screen light* widget |
 | **Import a pairing file** | `pairing.txt` from a USB stick |
 
 The status line says what's happening: *Looking for the second screen*, *Connected to …*, *Streaming the picture · N kbit/s*, or *Sending readings; the screen draws the cluster*.
@@ -94,7 +101,12 @@ name=Dashwheel display        # the name the head unit shows
 #height=576
 #sink=kms                     # kms = straight to the screen; auto = a desktop window (testing)
 #video_pipeline=fdsrc fd=0 ! h264parse ! v4l2h264dec ! kmssink sync=false
+#read_only=manual             # keep the card writable after pairing
+#brightness_up_gpio=17        # the monitor's own brightness buttons, see below
+#brightness_down_gpio=27
 ```
+
+**Brightness buttons:** most 7" HDMI boards have a keypad with brightness + / -. Wire each button to a Pi GPIO through a divider (the buttons sit at about 4.6 V: 220 Ω from the button, 14.7 kΩ to ground) and set the two GPIOs above. The head unit then presses them to reach its day and night levels.
 
 **Your own start-up logo:** put a PNG named `splash.png` in `dashwheel/` on the boot partition (transparent background, about 300 to 600 px wide), then run the installer again. It shows from power-up until the first picture, and while the Pi waits for the head unit.
 

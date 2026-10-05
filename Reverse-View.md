@@ -15,6 +15,6 @@ Settings → Car → **Reverse view**. Dashwheel's own reversing screen on QF he
 | **Car app** | Dashwheel's lines and radar over the unit's own camera screen | Accessibility service |
 | **Dashwheel** | Dashwheel takes the camera over: own picture, no stock lines | Root shell, camera permission |
 
-If the takeover fails, the unit's camera is restarted and a chip says so.
+If the takeover fails, the unit's camera is restarted and a chip says so. Which camera opens, and a learned reverse signal for cars whose CAN box doesn't report it, are set in [Car signals](Car-Data-%28OBD-and-CANbox%29#car-signals-teach-dashwheel-your-car).
 
 **Status:** car-tested on the K706 (AHD 1080p camera, RZC Peugeot CAN box, rear sensors): takeover works in the car. Ground map and calibration lens: emulator only.

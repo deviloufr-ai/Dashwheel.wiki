@@ -25,10 +25,20 @@ Doors, bonnet, tailgate, fuel level, lights, mileage, trip and consumption, rang
 
 **Status:** car-tested on the K706 with an RZC Peugeot-protocol CAN box.
 
+## Car signals: teach Dashwheel your car
+
+Settings → Car → **Car signals** shows what Dashwheel reads from the car and where it comes from.
+
+- **Find** teaches it a missing signal: open and close a door three times as the voice asks (from outside the car if you like), then pick what changed. Works for **doors, reverse gear, headlights and the driver's seat belt**; learned signals feed the door alert, the reverse view, the dark look and the belt reminder.
+- **Raw sniffer:** every CAN box frame, head-unit flag, setting and message as it changes, with marks, and a recording you can send to the phone (handy for a bug report on another car).
+- Pick which **camera** the reverse view opens.
+
+**Status:** emulator-tested; new on 2026-10-04.
+
 ## Derived data
 
 - **Gear** widget: estimates the gear from revs per km/h and learns your gearbox's ratios; R from the reverse signal.
-- **Eco driving** score, trip computer, break reminder, fuel to destination.
+- **Eco driving** score, trip computer, break reminder, fuel to destination, **fuel log** with real consumption.
 - **Drive log** sent to the phone: see [[Phone Link and Companion]].
 
 ## Demo

@@ -2,7 +2,7 @@
 
 ![Arranged your way](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/07_customise.jpg)
 
-## Seven dashboards in a cross
+## Your dashboards, in a cross
 
 ```
               [ up 2 ]
@@ -12,14 +12,18 @@
               [ down 2 ]
 ```
 
-Three dashboards side by side; the middle one also swipes up to two more and down to two more. Each is a free **12 × 7 grid** (**7 × 12** on an upright screen). Dashboards can be named and moved to another spot in the cross. **Status: daily use.**
+Keep **Home** alone, or add up to six more around it: two beside it, two above, two below. Swiping only goes through the dashboards you have. Each is a free **12 × 7 grid** (**7 × 12** on an upright screen). **Status: daily use.**
+
+- **New dashboard** (edit bar): pick its name and spot; it comes on screen.
+- While arranging, **tap a dashboard's name** to rename, move or remove it. Removing it takes its tiles, after asking; *Undo* brings them back.
 
 ## Arranging
 
 - **⋮ → Edit dashboards** turns arranging on. Drag a tile to move it (other tiles move out of the way or swap); drag its **corner bracket** to resize (a `w×h` pill shows the size).
 - Tap a tile while arranging to open the **tile panel** (on the driver's side): the design shelf with live previews, text size, a mini cross to move the tile to another dashboard, and *Remove*.
-- **Add** opens the add sheet: widgets (each previewed live), apps, shortcuts, launch bars, Android widgets, and app windows (see [[Apps on the Dashboard]]).
-- **30 steps of undo**. Layouts are saved as JSON and survive restarts.
+- **Add** opens the add sheet: widgets (each previewed live), apps, shortcuts, launch bars, Android widgets, and app windows (see [[Apps on the Dashboard]]). On a full dashboard it says so and offers the nearest one with room; a widget takes the largest size that fits.
+- **30 steps of undo**, Android widgets included. Layouts are saved as JSON and survive restarts.
+- **Upright units with firmware bars** (a shortcut bar on top, a climate bar at the bottom): menus stay inside the dashboard, above those bars.
 - **Drive lock:** arranging, settings and pickers wait until the car has stopped.
 
 ## Tour of the basics

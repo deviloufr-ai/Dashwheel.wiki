@@ -2,7 +2,17 @@
 
 > **Status: experimental.** Merged into the app on 2026-10-03 and labelled *experimental* in Settings. The Pi side runs on the bench (Pi 3B, Raspberry Pi OS Trixie Lite 64-bit, HDMI monitor); it has **not yet been tested in a car** or end to end with the K706 streaming.
 
-## What's new (2026-10-03)
+## What's new (2026-10-04 / 05)
+
+- **Live picture over a phone hotspot:** frames the link can't take are dropped, the picture lightens itself until the link keeps up, and the head unit never runs more than a third of a second ahead. Live maps and app copies stream at 30 fps.
+- **Card protects itself:** once paired, the Pi turns its SD card read-only from its next start, so the ignition can cut the power safely. Nothing to do.
+- **Moves to the phone's hotspot by itself** when it started on the house Wi-Fi.
+- **Day and night brightness:** a backlight level for day and for night, and a *Second screen light* widget, with a Pi wired to the monitor's brightness buttons.
+- **Black by default**, or Dark / Light, optionally following day and night; **upside-down** option for a screen mounted the other way up.
+- **Fills the screen** edge to edge on cheap 7" boards that report a wrong size.
+- Readings follow the car's **units, clock and language**; *No signal* instead of a stale speed when the head unit goes quiet; the pairing code shows again after 3 minutes alone.
+
+## Earlier (2026-10-03)
 
 - **Page board:** lay out each cluster page yourself, six layouts, any widget and design, previewed live on the monitor.
 - **3D map on the cluster**, with the route and the next turn from the built-in [turn-by-turn guidance](Navigation-and-Directions).
@@ -38,6 +48,7 @@ Many head units, the ROCO K706 (QF001, UIS7862) included, have **no video output
 - **Map for the passenger**: show Google Maps on the second screen while the head unit keeps the dashboard.
 - **Same map, two screens**: Google Maps inside a dashboard tile, mirrored on a cluster page beside the speed.
 - **Your brand at start-up**: your car maker's logo as the Pi's boot picture.
+- **Screen mounted upside down** behind a trim? One switch turns everything, logo included.
 - **Rear-seat screen**: a headrest monitor. Mark it *Rear-seat screen* in Settings and video apps may play while driving.
 - **Old built-in screen spot**: cars like the C4 Picasso have a factory screen (the RT5 navigation screen) that can be replaced with an HDMI panel. See [Second Screen Hardware and Wiring](Second-Screen-Hardware-and-Wiring#example-build-citro%C3%ABn-c4-picasso-2011).
 

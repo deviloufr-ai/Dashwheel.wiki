@@ -18,14 +18,18 @@ Settings → Phone → **Pair a phone** shows a QR code. Scan it in the companio
 | **Calls** | Phone calls and app calls (WhatsApp, Signal, Telegram…): caller card with Answer / Decline, then Hang up, over any app. Sound stays on the unit's Bluetooth hands-free, so pair the phone with the unit too |
 | **Phone favourites, agenda, destination** | Favourites for quick dial, the phone's agenda, send a place to the car's navigation |
 | **Where's my car** | Every stop and the saved parking spot go to the phone: *Map* and *Walk there* |
+| **Parking timer** | Set on the car's *Parking timer* tile; the phone reminds you 10 minutes before the end and when it runs out |
+| **Share my arrival** | The car texts a favourite contact your arrival time, through the phone |
 | **Drive log** | Each drive with distance, time, speeds and eco score; the last 100 on the phone (*Drives* tab) |
 | **Type from the phone** | The phone types into the selected text field on the head unit (or *Send to car* from any app's share / text menu) |
-| **Car picture** | Build [[My Car Picture]] from photos and send it |
+| **Car picture** | Build [[My Car Picture]] from photos and send it (photos are turned upright and resized, so camera pictures and HEIC go through) |
 | **Second screen pairing** | *Pair a car* scans the Raspberry Pi's code: [[Second Screen Setup and Pairing]] |
 | **Updates** | Updates itself from GitHub (Setup tab) |
 
 Companion tabs: **Home**, **Drives**, **Car**, **Setup**.
 
 On Android 13+, a sideloaded app's Notification access is a restricted setting: App info → ⋮ → *Allow restricted settings* first. The companion shows this step.
+
+**Android 15+ phones** (Galaxy S25 and others): companions before 2026-10-04 refused the car on their own hotspot; update the companion. The companion only answers the car on its own hotspot, never on another Wi-Fi or mobile data.
 
 **Status:** link, notifications and calls car-tested; where's my car, typing and the companion updater not yet confirmed in the car.

@@ -40,7 +40,7 @@ Cutting a Pi's power while it writes can corrupt its SD card. Pick one:
 - **Relay and signal.** Power the converter through a **12 V delay-off relay**, fed from yellow and triggered by red (ACC); it keeps power on for about 60 s after the ignition goes off. Also feed ACC through a **PC817 optocoupler** to **GPIO3 (pin 5)** and ground (pin 6), wired so the opto pulls GPIO3 low while ACC is on. Install with `--acc-sense`: when ACC goes off, GPIO3 rises and the Pi shuts down before the relay cuts power.
 - **Ready-made board.** An ignition-sense power HAT does the same in one module.
 - **Signal alternative.** The blue/white **REMOTE** (amplifier turn-on) wire follows the head unit's own power, sleep included. It can replace ACC as the *sense* signal, but it carries only 100–300 mA: never power anything from it.
-- **Read-only card.** Install with `--overlay` as well (after pairing) and a sudden power cut can't damage the card.
+- **Read-only card.** Once paired, the Pi turns its card read-only by itself, so a sudden power cut can't damage it.
 
 ## Video output
 
@@ -57,7 +57,6 @@ The project car has a factory 7" screen at the top of the dash (the **RT5** navi
 - **Fallback if it's too dim:** an industrial sunlight-readable 7" HDMI module (e.g. Midas MVT-H070001).
 - **Rejected:** reusing the original RT5 screen (Ampire, CVBS → LVDS through the RT5): without the RT5 it is likely to stay dark, and it would need a composite chain.
 
-**Planned auto-dimming** (not built yet):
-1. Software dimming on the Pi, driven by a **BH1750** light sensor on I²C.
-2. The Pi's GPIO "pressing" the panel board's OSD brightness keys through its keypad connector (check the pull-up is ≤ 3.3 V first).
-3. Optional PWM on the backlight boost converter.
+**Dimming** (built 2026-10-05): the Pi "presses" the panel board's brightness keys through its keypad connector, two GPIOs through a divider (the keys sit at about 4.6 V: 220 Ω from the key, 14.7 kΩ to ground). The head unit sets a day and a night level. See [Setup and Pairing](Second-Screen-Setup-and-Pairing#5-settings-file-on-the-pi).
+
+Later ideas: a **BH1750** light sensor for automatic levels, PWM on the backlight boost converter.

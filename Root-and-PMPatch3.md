@@ -40,6 +40,11 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Steering-wheel button map | ⚠️ (keys apps receive) | ⚠️ | ✅ (also raw input + CAN) | ✅ |
 | Head-unit keys (Maps / voice / custom key targets) | ❌ | ❌ | ✅ | ✅ |
 | Volume that follows speed, spoken alerts, start-up briefing | ✅ | ✅ | ✅ | ✅ |
+| Car signals: learn doors / reverse / lights / belt, raw sniffer | ⚠️ (what apps can read) | ✅ | ✅ | ✅ |
+| Wi-Fi / Bluetooth on-off widgets | ✅ | ✅ | ✅ | ✅ |
+| Wi-Fi networks / Bluetooth devices: join or connect from the tile | ❌ (opens Android's settings) | ❌ | ❌ | ✅ |
+| Screen light widget, do not disturb switch | ⚠️ (asks for the permission once) | ✅ | ✅ | ✅ |
+| Speed limit, speed cameras, weather alerts, fuel log, parking timer, radio presets | ✅ | ✅ | ✅ | ✅ |
 | **Gemini Live** opened from ⋮ / wheel (the Gemini app) | ❌ | ❌ | ✅ | ✅ |
 | Dashwheel's own Gemini voice assistant (Live API, your key) | ✅ | ✅ | ✅ | ✅ |
 | Head-unit monitor tile: RAM, storage | ✅ | ✅ | ✅ | ✅ |

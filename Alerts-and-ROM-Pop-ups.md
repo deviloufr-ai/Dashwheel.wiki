@@ -14,7 +14,14 @@ Settings → **Alerts**. One style per alert, each with a live **Try it**:
 | **Side panel** | Full height on one side (the door alert draws the car from above with the open doors) |
 | **Full screen** | A dimmed modal |
 
-Kinds: **calls**, **doors**, **parking radar**, **climate**, **tyres**, **seat belt**, **messages**, **Gemini**. Calls use the panel or full screen only while ringing, then shrink to a bar. Alerts can be spoken.
+Kinds: **calls**, **doors**, **parking radar**, **climate**, **tyres**, **seat belt**, **messages**, **Gemini**. Alerts can be spoken.
+
+**Made for driving:**
+- Several alerts at once line up: the most important keeps its place, the others go under it or shrink to the pill, and a call's buttons stay clear.
+- Calls use the panel or full screen only while ringing; a tap outside shrinks it to the pill, which has big Answer / Decline buttons set apart.
+- Tyre and door alerts in a big design shrink to the pill after 8 s on the move; tap to bring them back.
+- Reversing hides alerts and holds the voice (checked again every 2 s).
+- After CarPlay or Android Auto, alerts come back in your chosen design.
 
 ## Replacing the unit's pop-ups
 

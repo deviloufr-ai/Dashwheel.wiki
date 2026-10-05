@@ -19,8 +19,8 @@
 ## Features
 
 **The dashboard**
-- [[Dashboards and Tiles]]: seven dashboards in a cross, free 12×7 grid, tile panel, templates, Canvas tabs, upright screens
-- [[Widgets and Designs]]: 30+ widgets, 60+ designs
+- [[Dashboards and Tiles]]: Home plus up to six more dashboards, free 12×7 grid, tile panel, templates, Canvas tabs, upright screens
+- [[Widgets and Designs]]: 45+ widgets, 60+ designs
 - [[Themes and Skins]]: 14+ themes, whole-design skins, day and night
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
 

@@ -7,6 +7,8 @@ Tapping a head unit while driving is a hassle, so Dashwheel tries to do things b
 - **Alerts** (calls, doors, tyres, belt, radar, climate, engine faults, coolant, battery, servicing) can be spoken. Speech ducks under navigation guidance and waits while reversing.
 - **Start-up briefing**: see [[AI Mechanic and Gemini]].
 - **Messages** from the phone read aloud, with quick or voice replies.
+- **Speed limit** said when you stay over it; **weather warnings** (orange, red) spoken.
+- Turn instructions go ahead of other sentences; old ones are never said after a call or a reverse. *Quiet* stops the voice at once.
 
 ## Steering-wheel buttons
 
@@ -24,6 +26,7 @@ Settings → Driving → *Head unit keys*: choose which app the unit's Maps / vo
 
 ## Volume
 
+- A wheel button set to **volume up / down** keeps going while held.
 - **Volume follows speed**: a switch plus *Starts at*, *Most added* and *Loudest at*, in single volume steps (default 60 → 120 km/h, +2 steps).
 - **Volume keys** handled by Dashwheel where the unit allows.
 - **Quiet** button to mute spoken alerts for a while.
