@@ -2,13 +2,13 @@
 
 ## Car profile
 
-Settings → Car (or tap the *My car* tile): name, engine, gearbox, tank size, fuel, usual consumption, fuel price, driver's side. The AI can fetch the specs (see [[AI Mechanic and Gemini]]). Thresholds below adapt to it.
+The first setup asks for your car (make, model, year, fuel, gearbox, or *Later*). Settings → Car → **My car** (or tap the *My car* tile) holds the rest: name, engine, gearbox, tank size, fuel, usual consumption, fuel price, driver's side. The AI can fetch the specs (see [[AI Mechanic and Gemini]]). Thresholds below adapt to it.
 
 ## Care tiles (spoken when it matters)
 
 | Tile | What it does |
 |---|---|
-| **Particle filter** | Counts short trips that don't let a diesel DPF regenerate and suggests a longer drive; shows soot load if [advanced readings](Car-Data-%28OBD-and-CANbox%29#obd-elm327-bluetooth) found it |
+| **Particle filter** | Counts short trips that don't let a diesel DPF regenerate and suggests a longer drive; shows soot load if [advanced readings](Car-Data-%28OBD-and-CANbox%29#obd-elm327-adapter) found it. Asks you to set your car when none is set |
 | **Engine warm-up** | Coolant progress and a rev limit while cold |
 | **Battery** | Voltage while running and parked |
 | **Eco driving** | Score, relaxed rev band, hard accelerations / brakings |
@@ -19,6 +19,17 @@ Settings → Car (or tap the *My car* tile): name, engine, gearbox, tank size, f
 ## Servicing planner
 
 Settings → Car → **Servicing**. Type the mileage once; it then follows the kilometres driven (OBD or CAN box). Intervals come from the AI's plan for your car; reminders are spoken in the start-up briefing when an item is *soon* (1000 km / 30 days) or *due*.
+
+## LPG tank
+
+For cars with a second, LPG tank, whose level the car's gauge doesn't know. Settings → Car → **LPG**: tank size, consumption, price per litre, and when the car runs on LPG: *Once warm* (from the switch temperature read over OBD, 40 °C by default, or after the first kilometre without an adapter), *Always*, or *When I switch it*.
+
+- The **LPG tank** tile shows the level, litres left and distance to go, worked out from the kilometres driven on LPG, and always says what it counts: *On LPG*, petrol while warming up, *On petrol*, or LPG off. Tap that mark to count petrol until you tap it back or fill up.
+- Tap **Full** after each fill; give the litres pumped and it learns what the car really uses.
+- With an OBD adapter it can count from the fuel the engine asks for, times a factor (LPG litres per petrol litre), so city and motorway driving count as they are; without one, or on engines that don't report it, the average is used.
+- Says when the LPG runs low (Settings → Sound and voice → *Show all settings* → *Low LPG*); steering-wheel buttons for *LPG tank full* and *LPG or petrol*.
+
+**Status:** emulator-tested, new on 2026-10-07.
 
 ## Fuel prices (France)
 

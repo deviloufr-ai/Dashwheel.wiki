@@ -1,6 +1,6 @@
 # Apps on the dashboard
 
-Besides app icons (a tap opens the app full screen), another app can live on a dashboard in three ways, all under **Add → Windows**. Only the ones your unit allows are offered. For the full root / no-root picture see [[Root and PMPatch3]].
+Besides app icons (a tap opens the app full screen), another app can live on a dashboard in three ways: **Add → Apps**, pick the app, then *In a tile* (in a window or inside the tile, whichever your unit allows) or *Side by side*. Only the ones your unit allows are offered. For the full root / no-root picture see [[Root and PMPatch3]].
 
 | | **In a window** | **Inside the tile** | **Side by side** |
 |---|---|---|---|
@@ -14,6 +14,19 @@ Besides app icons (a tap opens the app full screen), another app can live on a d
 
 **Apps that block screen capture** (streaming video with DRM, banking) show black inside a tile.
 
+**Text and icon size of a window tile:** a window tile (Waze, YouTube Music…) has its own *Text and icon size* stepper in its tile panel. At any size but 100 % the app runs inside the tile, drawn at that size (Waze bigger); back at 100 % it floats as a window again. Needs PMPatch3; the page's own text size leaves floating windows alone.
+
+**Typing in an app inside a tile** (an address in the map's search box) works without opening the app full screen.
+
+## Waze inside a tile
+
+- Waze's voice button, reports and trip overview open full screen as Waze wants; Waze goes back to its tile once you are back on its map, about a second later.
+- After you say a destination, Waze stays full screen long enough to search and show the results; pick one and its place card opens. It returns to its tile when you close it, or by itself after 15 s if you pick nothing.
+- *Open Waze* on the route tile shows the dashboard with Waze's tile instead of pulling Waze out of it.
+- On QF units the stock launcher no longer jumps in front after Waze closes one of its screens.
+
+**Status:** fixed from a test pass on the K706 on 2026-10-09; voice search not yet confirmed in the car.
+
 ## Status
 
 - In a window, Maps dock: **daily use** on the K706.
@@ -22,4 +35,4 @@ Besides app icons (a tap opens the app full screen), another app can live on a d
 
 ## System app install
 
-Settings → Advanced → *System app* copies Dashwheel into `/system/priv-app` (Magisk module or the unit's root ADB). Useful for binding Android widgets without prompts and some overlay windows. Optional.
+Settings → System → Unit tools → *System app* copies Dashwheel into `/system/priv-app` (Magisk module or the unit's root ADB). Useful for binding Android widgets without prompts and some overlay windows. Optional.

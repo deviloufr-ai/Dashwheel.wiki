@@ -10,6 +10,7 @@ Dashwheel is developed on **one real car and one real head unit**, plus emulator
 |---|---|---|
 | **ROCO K706** (QF001 firmware, Unisoc **UIS7862** / UIS7862S, 8 cores) | 1280×720 landscape, Android 10 (the settings say 12, the system is 10), sold as Ossuret / Hizpo and others (Shenzhen Jitu). Magisk + PMPatch3 installed; internal root ADB on port 9876 | **Daily use**: the reference unit |
 | **ROCO K706, upright** ("haiwai" build, 768×1024, Android 10) | A user's unit with firmware bars (shortcuts on top, climate at the bottom); menus fixed to stay above them | Reported by a user, fix not yet confirmed on that unit |
+| **Joying** units | A user reports the unit refuses Bluetooth devices other than Joying's own; they use an OBDX Pro VT on USB. USB OBD adapters were added for this | Reported by a user, USB support not yet confirmed there |
 | HeadUnit_K706 emulator profile (API 29, 1280×720) | Used for UI work. MapLibre's GL tiles crash on the emulator, so map tiles are tested in the car | Emulator |
 | Tablet API 29 emulator, phone emulators | Upright layouts, phone screens, Canvas tabs | Emulator |
 | Other FYT / QF units, upright "Tesla-style" units | Should work (Android 10+, landscape or portrait). ROM-specific features (boot logo, pop-up takeover, CAN box data, reverse camera) are **only enabled on QF firmware** and stay hidden elsewhere | Not tested |
@@ -39,8 +40,10 @@ Any OBD-II car should give the generic readings (speed, revs, temperatures, load
 
 | Adapter | Notes | Status |
 |---|---|---|
-| Generic **ELM327 Bluetooth** (classic SPP) | Answers with headers on and spaces off; Dashwheel parses that. Its name must contain `OBD`, `ELM` or `327` to be found automatically | **Daily use** |
-| ELM327 Wi-Fi, BLE-only adapters | Not supported (Bluetooth classic RFCOMM only) | – |
+| Generic **ELM327 Bluetooth** (classic SPP) | Answers with headers on and spaces off; Dashwheel parses that | **Daily use** |
+| ELM327 **USB cables** (FTDI, CH340, PL2303, CP210x) and USB serial adapters (OBDX Pro VT, OBDLink) | Added 2026-10-10; speed found by itself | Not tested with a real adapter yet |
+| Bluetooth adapter held by the phone (companion) | The phone passes it on over the phone link | Experimental |
+| ELM327 Wi-Fi, BLE-only adapters | Not supported (Bluetooth classic RFCOMM or USB only) | – |
 
 ## Phones (Dashwheel Companion)
 
@@ -55,7 +58,7 @@ Any OBD-II car should give the generic readings (speed, revs, temperatures, load
 
 | Part | Details | Status |
 |---|---|---|
-| **Raspberry Pi 3 Model B v1.2** | 2.4 GHz Wi-Fi only | **Bench**: service installed and running, 1920×1080 HDMI monitor, first picture about 17 s after power-up, live picture over a phone hotspot |
+| **Raspberry Pi 3 Model B v1.2** | 2.4 GHz Wi-Fi only | **Car-tested** on 2026-10-10: the Pi's own map with tiles over the phone hotspot. Earlier on the bench: 1920×1080 HDMI monitor, first picture about 17 s after power-up |
 | Raspberry Pi OS **Trixie Lite 64-bit** | Installer works on it; Bookworm supported (an installer stop there was fixed 2026-10-04) | Bench |
 | No-name "1 TB" microSD | **Fake card**, used for the first test only: don't use one | Bench (to replace) |
 | Weak 5 V supply | Undervoltage seen (`throttled=0x50005`): use a proper 3 A converter | Bench (to replace) |

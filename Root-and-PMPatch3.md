@@ -1,15 +1,17 @@
 # Root and PMPatch3: what works with what
 
-Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. Features that need something your unit doesn't have are **hidden**, not broken: the app looks for a privileged shell at start and only offers what it can do.
+Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. Features that need something your unit doesn't have are **hidden**, not broken: the app looks for a privileged shell at start and only offers what it can do. In Settings, one card per group says how many more settings root would bring.
+
+> **Google Play edition:** it never looks for root, the unit's ADB or Magisk, so only the *No root* column applies to it. The GitHub edition has everything below. See [[Installation and Updates]].
 
 ## The four levels
 
 | Level | What it is | How to get it |
 |---|---|---|
 | **1. No root** | A normal app install | Install the APK |
-| **1b. One-time grant** | `WRITE_SECURE_SETTINGS` granted once from a computer, no root needed | `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS` (Settings → Alerts shows the command when it would help) |
+| **1b. One-time grant** | `WRITE_SECURE_SETTINGS` granted once from a computer, no root needed | `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS` (Settings → Pop-ups shows the command when it would help; the Play edition's package is `com.dashwheel.app`) |
 | **2. Root shell** | Magisk `su`, **or** the head unit's own internal root ADB (the K706 has one on port 9876, no Magisk needed) | Magisk, or nothing to do on a K706 |
-| **3. Root + PMPatch3** | Magisk (24+, **Zygisk on**) with the [PMPatch3](https://github.com/vova7878-modules/PMPatch) module: Android grants Dashwheel the firmware's system permissions (`INTERNAL_SYSTEM_WINDOW`, `INJECT_EVENTS`…) | Settings → Advanced → *System permissions* downloads, checks and installs it; then **reboot**. That row should then say *Granted* |
+| **3. Root + PMPatch3** | Magisk (24+, **Zygisk on**) with the [PMPatch3](https://github.com/vova7878-modules/PMPatch) module: Android grants Dashwheel the firmware's system permissions (`INTERNAL_SYSTEM_WINDOW`, `INJECT_EVENTS`…) | Settings → System → Unit tools → *Google Maps inside a tile* downloads, checks and installs it; then **reboot**. That row should then say *Set up* |
 
 > **PMPatch3 trade-off:** it makes Android skip signature checks for system permissions, so *any* app on the unit could claim them. Install only apps you trust.
 
@@ -40,6 +42,11 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Steering-wheel button map | ⚠️ (keys apps receive) | ⚠️ | ✅ (also raw input + CAN) | ✅ |
 | Head-unit keys (Maps / voice / custom key targets) | ❌ | ❌ | ✅ | ✅ |
 | Volume that follows speed, spoken alerts, start-up briefing | ✅ | ✅ | ✅ | ✅ |
+| **Volume bar** in Dashwheel's design instead of the unit's | ❌ | ❌ | ⚠️ (needs Magisk, applied at the next start) | ✅ |
+| **Phone's GPS** standing in for the unit's | ❌ | ❌ | ✅ | ✅ |
+| Waze's next turn read off its screen | ✅ ³ (GitHub edition) | ✅ ³ | ✅ | ✅ |
+| Window tile **text and icon size** (Waze bigger) | ❌ | ❌ | ❌ | ✅ |
+| Dashwheel comes in front by itself at start-up | ⚠️ (with *Display over other apps* allowed) | ⚠️ | ✅ | ✅ |
 | Car signals: learn doors / reverse / lights / belt, raw sniffer | ⚠️ (what apps can read) | ✅ | ✅ | ✅ |
 | Wi-Fi / Bluetooth on-off widgets | ✅ | ✅ | ✅ | ✅ |
 | Wi-Fi networks / Bluetooth devices: join or connect from the tile | ❌ (opens Android's settings) | ❌ | ❌ | ✅ |
@@ -75,8 +82,8 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 
 ## How to check what you have
 
-- **Settings → Advanced → System permissions**: *Granted* means PMPatch3 works.
-- **Add → Windows**: shows *In a window* (root shell), *Inside the tile* (PMPatch3), *Side by side* (always).
+- **Settings → System → Unit tools → Google Maps inside a tile**: *Set up* means PMPatch3 works.
+- **Add → Apps**, then an app: *In a tile* says *Runs inside the tile* (PMPatch3) or *Stays open in a window* (root shell); *Side by side* is always there.
 - Logs from a computer: `adb logcat -s EmbeddedApp DockShell RomPopups`.
 
 See also [[Apps on the Dashboard]] and [[Tested Hardware]].

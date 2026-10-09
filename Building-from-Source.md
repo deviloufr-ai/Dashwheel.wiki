@@ -7,10 +7,16 @@
 | Android Gradle Plugin | 8.13.2 |
 | Gradle | 8.13 |
 | Kotlin | 2.1.0 (+ Compose compiler plugin) |
-| compileSdk / targetSdk / minSdk | 35 / 34 / 29 |
+| compileSdk / targetSdk / minSdk | 36 / 36 / 29 (Android 16 target, as Google Play requires; runs on Android 10) |
 | **JDK for Gradle** | **17–21** (not 25) |
 
 If Android Studio says *Java 25 is not supported*: Settings → Build Tools → Gradle → **Gradle JDK** → download 21, re-sync.
+
+## Two editions
+
+The app and the companion each have two product flavors: **`github`** (the full app, `com.openauto.dash`) and **`play`** (Google Play: no root, ADB or PMPatch3 tooling, `com.dashwheel.app` / `com.dashwheel.companion`). Gate code on `Edition.play`. Build tasks carry the flavor: `assembleGithubDebug`, `assemblePlayDebug`, `testGithubDebugUnitTest`…
+
+Dependencies come from Google and Maven Central, plus JitPack for one library only (`com.github.mik3y:usb-serial-for-android`, the USB OBD drivers).
 
 ## Modules
 
@@ -112,15 +118,18 @@ graph TB
 
 ```sh
 gradle wrapper --gradle-version 8.13   # once: the wrapper jar isn't committed
-./gradlew assembleDebug                # launcher + companion
-./gradlew test                         # unit tests
+./gradlew assembleGithubDebug          # launcher + companion, GitHub edition
+./gradlew assemblePlayDebug            # the Google Play edition
+./gradlew test                         # unit tests, both editions
 ./gradlew :display:installDist         # the Pi service
 ```
 
 ## CI and releases
 
 - `.github/workflows/build.yml` builds the release APKs on every push to `main` and publishes a GitHub Release `v1.0.<run number>`; the commit messages become the release notes.
-- `.github/workflows/lint.yml` runs Android Lint and the unit tests.
+- `.github/workflows/lint.yml` runs Android Lint and the unit tests for both editions.
+- `.github/workflows/pi-image.yml` builds the ready-made Raspberry Pi SD card image for the second screen.
+- Releases carry the launcher and companion APKs (GitHub edition) only; the Play edition is a build download for the Play Console.
 
 ## Release signing (needed for updates)
 

@@ -2,7 +2,7 @@
 
 **Dashwheel** is a car launcher for Android head units: map, music and live car data on one calm screen. It is free and open source (GPL v3), built with Jetpack Compose, and made first for 1280×720 head units (ROCO K706 / QF / FYT units, Android 10+). It also runs on upright screens and phones.
 
-**[Download the latest release](https://github.com/deviloufr-ai/Dashwheel/releases/latest)**: `Dashwheel-<version>.apk` for the head unit, `dashwheel-companion.apk` for the phone.
+**[Download the latest release](https://github.com/deviloufr-ai/Dashwheel/releases/latest)**: `Dashwheel-<version>.apk` for the head unit, `dashwheel-companion.apk` for the phone. A Google Play edition without the root features is on its way: see [[Installation and Updates]].
 
 ![Dashwheel](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/01_hero.jpg)
 
@@ -19,29 +19,29 @@
 ## Features
 
 **The dashboard**
-- [[Dashboards and Tiles]]: Home plus up to six more dashboards, free 12×7 grid, tile panel, templates, Canvas tabs, upright screens
+- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates, side rail and tabs, upright screens
 - [[Widgets and Designs]]: 45+ widgets, 60+ designs
-- [[Themes and Skins]]: 14+ themes, whole-design skins, day and night
+- [[Themes and Skins]]: 14+ themes, ten whole-design skins, day and night by the car, the sun or set times
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
 
 **The car**
-- [[Car Data (OBD and CANbox)]]: ELM327 Bluetooth OBD, the head unit's own car data, gear, head-unit monitor
+- [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, the head unit's own car data, gear
 - [[AI Mechanic and Gemini]]: fault codes explained, start-up briefing, Gemini Live, the assistant that knows the car
-- [[Car Care and Servicing]]: car profile, particle filter, warm-up, battery, servicing planner, fuel prices
+- [[Car Care and Servicing]]: car profile, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
 - [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
 - [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts
 
 **On the road**
 - [[Navigation and Directions]]: the built-in map, Google Maps / Waze next turn, Maps inside a tile
-- [[Hands-Free and Steering Wheel]]: spoken alerts, steering-wheel button map, volume that follows speed
+- [[Hands-Free and Steering Wheel]]: spoken alerts with one switch each, steering-wheel button map, volume that follows speed, Dashwheel's own volume bar
 - [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
 
 **Phone and screens**
-- [[Phone Link and Companion]]: notifications, messages, calls, where's my car, drive log, typing from the phone
+- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone
 - [[Second Screen (Raspberry Pi) ‐ experimental]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**
-- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]]
+- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (nine languages, Russian included)
 - [[Building from Source]]: toolchain, CI, release signing
 
 ## Status labels

@@ -6,7 +6,7 @@
 
 ## Pairing
 
-Settings → Phone → **Pair a phone** shows a QR code. Scan it in the companion and confirm. The link is end-to-end encrypted (shared secret, ECDH P-256, AES-256-GCM). Either side can revoke it.
+Settings → Connections → **Pair a phone** shows a QR code. Scan it in the companion and confirm. The link is end-to-end encrypted (shared secret, ECDH P-256, AES-256-GCM). Either side can revoke it.
 
 **Start in the car:** the companion can start sharing by itself when the phone connects to the car's Bluetooth.
 
@@ -23,8 +23,11 @@ Settings → Phone → **Pair a phone** shows a QR code. Scan it in the companio
 | **Drive log** | Each drive with distance, time, speeds and eco score; the last 100 on the phone (*Drives* tab) |
 | **Type from the phone** | The phone types into the selected text field on the head unit (or *Send to car* from any app's share / text menu) |
 | **Car picture** | Build [[My Car Picture]] from photos and send it (photos are turned upright and resized, so camera pictures and HEIC go through) |
+| **Phone's GPS for the car** | The phone finds its position in seconds where the unit takes minutes: while linked, its position stands in for the unit's, in Maps, Waze and every tile. Companion: Setup step *Position for the car* (location allowed all the time). Car: Settings → Connections → *Use the phone's GPS*, on by default, with the phone's satellites in use. The unit's own GPS takes back over 4 s after the phone stops sending, or when its fix is too wide. Needs root or the unit's ADB on the car side. **Status:** not yet tried on devices |
+| **OBD through the phone** | *OBD through this phone* → *Choose the adapter*: the phone holds the Bluetooth OBD adapter and passes it on, so calls and Android Auto on the unit's Bluetooth no longer get in the way. See [[Car Data (OBD and CANbox)]] |
+| **Unit log** | Settings → System → Lab → *Unit log* on the car sends its log to the phone, to share as a bug report |
 | **Second screen pairing** | *Pair a car* scans the Raspberry Pi's code: [[Second Screen Setup and Pairing]] |
-| **Updates** | Updates itself from GitHub (Setup tab) |
+| **Updates** | GitHub edition: updates itself from GitHub (Setup tab). The Play edition (`com.dashwheel.companion`) updates through Google Play |
 
 Companion tabs: **Home**, **Drives**, **Car**, **Setup**.
 

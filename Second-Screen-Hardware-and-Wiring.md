@@ -10,10 +10,12 @@ Part of [[Second Screen (Raspberry Pi) ‐ experimental]]. For what has actually
 | **microSD card, A1 / U3, 32–64 GB, from a known brand** | Avoid no-name "1 TB" cards: they are fakes and fail. A USB SSD in an enclosure also works (a 3B needs `program_usb_boot_mode=1` set once to boot from USB). |
 | **12 V → 5 V, 3 A synchronous buck converter** (8–36 V input), e.g. Pololu D24V30F5 / D36V28F5 | Set to 5.1–5.2 V. A Pi 3 draws up to 2.5 A. Bare LM2596 boards sag under load: the Pi then reports undervoltage, crashes and can corrupt its card. |
 | **Short, thick micro-USB cable** | Thin cables drop voltage; `vcgencmd get_throttled` should read `0x0`. |
+| **Heatsink**, and some air around the Pi | A Pi 3 shut in a warm dash slows itself down. The head unit's second-screen settings say when the Pi is under-powered or hot. |
 | **Monitor**: HDMI, or RCA (composite) | Any 7" 1024×600 HDMI panel, a headrest monitor, a small TV. |
 | **Fuses and fuse holders** | One per branch: 3 A for the Pi's converter, 2 A for the monitor. |
 | *Optional:* **12 V delay-off relay module** + **PC817 optocoupler module** | Clean shutdown when the ignition goes off (see below). |
 | *Optional:* ignition-sense power HAT (e.g. Mausberry car switch) | Does the relay + sense job in one board. |
+| *Optional:* **USB Ethernet adapter** + a short **Ethernet cable** | A cable from the head unit to the Pi instead of Wi-Fi, see below. |
 
 ## Power: from the head unit's wiring, not its USB
 
@@ -33,19 +35,30 @@ A head unit's USB port gives 0.5–1 A: not enough for a Pi 3, and the monitor n
  Black ground ────────► converter, monitor, relay
 ```
 
+An under-powered Pi slows down and stutters whatever the Wi-Fi does. The head unit now says when the Pi is under-powered, hot or slowed down by its firmware, in **Settings → Connections → Second screen**: use a 5 V, 2.5 A supply over a short, thick cable, and give the Pi air or a heatsink. A test in the car on 2026-10-07 found a hot, under-powered Pi to be the real cause of a stuttering picture.
+
 ### Clean shutdown
 
 Cutting a Pi's power while it writes can corrupt its SD card. Pick one:
 
-- **Relay and signal.** Power the converter through a **12 V delay-off relay**, fed from yellow and triggered by red (ACC); it keeps power on for about 60 s after the ignition goes off. Also feed ACC through a **PC817 optocoupler** to **GPIO3 (pin 5)** and ground (pin 6), wired so the opto pulls GPIO3 low while ACC is on. Install with `--acc-sense`: when ACC goes off, GPIO3 rises and the Pi shuts down before the relay cuts power.
+- **Relay and signal.** Power the converter through a **12 V delay-off relay**, fed from yellow and triggered by red (ACC); it keeps power on for about 60 s after the ignition goes off. Also feed ACC through a **PC817 optocoupler** to **GPIO3 (pin 5)** and ground (pin 6), wired so the opto pulls GPIO3 low while ACC is on. Install by hand with `--acc-sense`, since the ready-made card doesn't sense ACC: when ACC goes off, GPIO3 rises and the Pi shuts down before the relay cuts power.
 - **Ready-made board.** An ignition-sense power HAT does the same in one module.
 - **Signal alternative.** The blue/white **REMOTE** (amplifier turn-on) wire follows the head unit's own power, sleep included. It can replace ACC as the *sense* signal, but it carries only 100–300 mA: never power anything from it.
 - **Read-only card.** Once paired, the Pi turns its card read-only by itself, so a sudden power cut can't damage it.
 
+## Cable from the head unit
+
+New on 2026-10-09, not car-tested yet. Two Wi-Fi hops through a phone are the usual cause of a late or stuttering picture, and at home the head unit and the Pi easily end up on different networks. A cable avoids all of it:
+
+- a **USB Ethernet adapter** on one of the head unit's USB ports (the common AX88179 or RTL8153 ones are the ones to try), and
+- an **Ethernet cable** from it to the Pi's own Ethernet port.
+
+Nothing to set up: the Pi hands the head unit an address on that cable, with no gateway, so the head unit keeps using the phone's Wi-Fi for the internet, and finds the Pi over the cable within a second. Wi-Fi stays as the fallback. Do not plug the Pi's Ethernet port into a home network: it hands out addresses there too.
+
 ## Video output
 
 - **HDMI:** plug in the monitor. The installer keeps HDMI on even if the monitor powers up after the Pi.
-- **RCA (composite):** use the Pi's 3.5 mm jack with a **TRRS-to-RCA** cable and install with `--composite`. The Pi puts video on the sleeve and ground on the second ring; many camcorder cables swap these, so if there's no picture try the red or white plug. `overscan=5` is then set in `display.conf`; adjust it to what the monitor crops off. Composite reports no size, so set `width`/`height` there if needed (720×576 PAL, 720×480 NTSC).
+- **RCA (composite):** use the Pi's 3.5 mm jack with a **TRRS-to-RCA** cable and install by hand with `--composite`; the ready-made card is for HDMI. The Pi puts video on the sleeve and ground on the second ring; many camcorder cables swap these, so if there's no picture try the red or white plug. `overscan=5` is then set in `display.conf`; adjust it to what the monitor crops off. Composite reports no size, so set `width`/`height` there if needed (720×576 PAL, 720×480 NTSC).
 
 ## Example build: Citroën C4 Picasso (2011)
 

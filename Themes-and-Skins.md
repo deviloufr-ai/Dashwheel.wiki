@@ -2,7 +2,14 @@
 
 ![Skins](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/06_skins.jpg)
 
-Settings → **Look**. Every theme has a light and a dark version; *Auto* follows the car's day / night mode (and the headlights on QF units).
+Settings → **Look** → *Dashboard theme*. Every theme has a light and a dark version.
+
+**Day and night** (Settings → Look): Light, Dark or **Auto**. Auto asks what switches it:
+- **Car:** the unit's night mode, the headlights (QF units) and dusk.
+- **Sun:** sunrise and sunset where the car is, worked out on the unit without internet; shows today's times.
+- **Set times:** when the light version starts and when the dark one starts.
+
+The second screen's brightness follows the same choice. **Status:** emulator-tested, new on 2026-10-09 (fixes a dashboard that stayed dark at midday on units whose night signal never turns off).
 
 ## Themes
 
@@ -20,6 +27,21 @@ A skin draws its own background, top bar and main widgets:
 | **Tape Deck** | 80s synthwave head unit: cassette, neon grid, seven-segment digits |
 
 When Google Maps is docked, the skin frames it too (porthole, chrome bezel, CRT bezel, soft fade); touches go straight through to Maps.
+
+### Six more skins (2026-10-09)
+
+Settings → Look → *Dashboard theme* → *Show all … themes*:
+
+| Skin | Look |
+|---|---|
+| **Futuristic** | Your car as a cyan hologram over a moving light grid, its readings pointed out on it, cut-corner HUD panels |
+| **Simple** | Huge readable figures, your car lit as in a showroom, frosted glass and a gold Talk button |
+| **Modern** | Frosted glass cards over a city in 3D, the route glowing, a fuel suggestion when the tank runs low |
+| **Motorsport** | A race car display: shift lights, an LCD gear, tyre pressures around your car, sector times, a frame in the flag's colour |
+| **Anime** | Comic panels in a sunset or night sky with petals; your car as a pink sticker that speaks the next turn |
+| **Racing** | A neon night drive with a striped sun, a racing game's dial, banner and minimap |
+
+Every one has a day version, works upright, and goes plain with *Legibility* effects off. **Status:** emulator only.
 
 ## Alerts follow the look
 

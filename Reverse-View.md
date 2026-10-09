@@ -19,6 +19,8 @@ Settings → Car → **Reverse view**. Dashwheel's own reversing screen on QF he
 | **Car app** | Dashwheel's lines and radar over the unit's own camera screen | Accessibility service |
 | **Dashwheel** | Dashwheel takes the camera over: own picture, no stock lines | Root shell, camera permission |
 
+**On the second screen:** in reverse gear the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) switches to the rear view by itself and back to its page after. Settings → Car → Reverse view → *Second screen*: Off, Camera, Radar, or Camera and radar. The camera there comes from Dashwheel's own picture and needs *Simple display* off; until then it shows the radar. **Status:** not car-tested yet.
+
 If the takeover fails, the unit's camera is restarted and a chip says so. Which camera opens, and a learned reverse signal for cars whose CAN box doesn't report it, are set in [Car signals](Car-Data-%28OBD-and-CANbox%29#car-signals-teach-dashwheel-your-car).
 
 ## In the car

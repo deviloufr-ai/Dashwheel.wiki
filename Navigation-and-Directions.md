@@ -17,6 +17,9 @@ The **Map** tile: MapLibre with OpenStreetMap-based vector tiles, 3D buildings, 
 
 While Google Maps or Waze navigates (or the built-in map guides), Dashwheel reads its navigation notification and shows the **next turn, distance and ETA** as a tile, or as a banner over the map. Needs Notification access. Also feeds the Canvas journey strip and the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental)'s Directions page.
 
+- **Waze:** its notification carries no turn, so Dashwheel reads Waze's guidance banner through its accessibility service, only while Waze runs (GitHub edition). The tile names Waze while it runs, even before a turn can be read. **Status:** Google Maps' turns show in the car; Waze's did not yet on the K706 (2026-10-10), the unit log now records what is read to find out why.
+- The tile's button opens the navigation app running now, else the one set for the unit's NAVI key, not always Google Maps.
+
 ## Google Maps on the dashboard
 
 | Way | Needs |
@@ -35,3 +38,8 @@ See [[Apps on the Dashboard]] and [[Root and PMPatch3]].
 ## Destination from the phone
 
 Share a place or address from the phone (Companion) and the car starts navigating to it.
+
+## Position
+
+- **The phone's GPS** can stand in for the unit's, in Maps, Waze and every tile: see [[Phone Link and Companion]].
+- A parked car no longer shows 1 or 2 km/h from GPS drift: below 3 km/h the GPS speed reads 0.
