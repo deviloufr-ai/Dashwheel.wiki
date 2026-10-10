@@ -17,7 +17,8 @@ The **Map** tile: MapLibre with OpenStreetMap-based vector tiles, 3D buildings, 
 
 While Google Maps or Waze navigates (or the built-in map guides), Dashwheel reads its navigation notification and shows the **next turn, distance and ETA** as a tile, or as a banner over the map. Needs Notification access. Also feeds the Canvas journey strip and the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental)'s Directions page.
 
-- **Waze:** its notification carries no turn, so Dashwheel reads Waze's guidance banner through its accessibility service, only while Waze runs (GitHub edition). The tile names Waze while it runs, even before a turn can be read. **Status:** Google Maps' turns show in the car; Waze's did not yet on the K706 (2026-10-10), the unit log now records what is read to find out why.
+- **Waze:** its notification carries no turn, so Dashwheel reads Waze's guidance banner through its accessibility service, only while Waze runs (GitHub edition). The tile names Waze while it runs, even before a turn can be read.
+- **Waze or Maps inside a tile:** an app in a tile runs on a screen of its own that the accessibility service never sees, which is why Waze in a tile gave no turn on the K706. Dashwheel now reads the tile's own picture with on-device text recognition, every second and a half while there is something to read: Waze's next turn, its distance and the arrival line reach the Directions tile and the second screen. **Status:** Google Maps' turns show in the car; reading Waze's tile is new on 2026-10-10, not yet confirmed in the car. The unit log records what is read, to teach the reader a layout it gets wrong.
 - The tile's button opens the navigation app running now, else the one set for the unit's NAVI key, not always Google Maps.
 
 ## Google Maps on the dashboard
@@ -34,6 +35,15 @@ See [[Apps on the Dashboard]] and [[Root and PMPatch3]].
 ## Road widgets
 
 **Speed limit**, **speed cameras** (warnings off by default), **home and work** drive times, **commute**, **parking timer**: see [[Widgets and Designs]].
+
+## Where a trip typed into Maps or Waze goes
+
+Google Maps and Waze don't tell other apps their destination. Dashwheel still finds it, for the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental)'s route line:
+
+- **Maps and Waze:** the destination is read off their route preview, the screen that names both ends before *Start* (off the tile's picture, or the screen). The place is looked up near the car, so a shop's name finds the one down the road.
+- **Waze, with root:** where Waze is going is read from Waze's own files, which is exact and wins over what the screen says.
+
+**Status:** new on 2026-10-10, tested on screens read from the unit; not yet driven.
 
 ## Destination from the phone
 

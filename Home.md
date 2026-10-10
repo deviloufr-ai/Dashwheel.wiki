@@ -19,15 +19,15 @@
 ## Features
 
 **The dashboard**
-- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates, side rail and tabs, upright screens
-- [[Widgets and Designs]]: 45+ widgets, 60+ designs
-- [[Themes and Skins]]: 14+ themes, ten whole-design skins, day and night by the car, the sun or set times
+- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates you try on your own screen, **Moments** (Home follows the drive), side rail and tabs, upright screens
+- [[Widgets and Designs]]: 45+ widgets (the *Now* tile, drive history...), 60+ designs
+- [[Themes and Skins]]: 14+ themes, eleven whole-design skins (Panorama, after the C4 Picasso's cabin), day and night by the car, the sun or set times
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
 
 **The car**
 - [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, the head unit's own car data, gear
 - [[AI Mechanic and Gemini]]: fault codes explained, start-up briefing, Gemini Live, the assistant that knows the car
-- [[Car Care and Servicing]]: car profile, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
+- [[Car Care and Servicing]]: car profile, registration scan, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
 - [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
 - [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts
 

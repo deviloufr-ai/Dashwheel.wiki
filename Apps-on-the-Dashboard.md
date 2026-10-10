@@ -18,14 +18,17 @@ Besides app icons (a tap opens the app full screen), another app can live on a d
 
 **Typing in an app inside a tile** (an address in the map's search box) works without opening the app full screen.
 
-## Waze inside a tile
+## Waze (and other apps) inside a tile
 
-- Waze's voice button, reports and trip overview open full screen as Waze wants; Waze goes back to its tile once you are back on its map, about a second later.
-- After you say a destination, Waze stays full screen long enough to search and show the results; pick one and its place card opens. It returns to its tile when you close it, or by itself after 15 s if you pick nothing.
+- **With root, every screen stays in the tile:** Dashwheel starts a small helper that owns the tile displays as the system user, and Android then lets the app open its own screens there. Waze's trip overview, search, voice prompt, reports, place cards and permission requests open inside the tile straight away instead of flashing full screen. The helper exits with Dashwheel; if it dies, the tiles start over on displays of their own.
+- **Without root:** a screen that jumps out full screen on the main display is put back into its tile the instant it shows. One that keeps jumping out is left full screen until it closes, so the two never fight.
+- **Waze's search keyboard** works: tapping *Où va-t-on ?* puts the search back on its tile, where the keyboard comes up.
+- **Back goes to the tile's app:** the steering wheel's Back, or the unit's own Back key, goes to the app in the tile you touched last (for two minutes after that touch), closing Waze's search or route choices instead of acting on the dashboard. Touch the dashboard outside a tile and Back is the dashboard's again.
+- Waze needs the **microphone** permission granted once for its voice prompt to listen from inside the tile.
 - *Open Waze* on the route tile shows the dashboard with Waze's tile instead of pulling Waze out of it.
 - On QF units the stock launcher no longer jumps in front after Waze closes one of its screens.
 
-**Status:** fixed from a test pass on the K706 on 2026-10-09; voice search not yet confirmed in the car.
+**Status:** the root helper was proven on the K706 on 2026-10-10; the rest is new on 2026-10-10 and not yet confirmed in the car.
 
 ## Status
 

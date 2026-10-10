@@ -43,6 +43,25 @@ Settings → Look → *Dashboard theme* → *Show all … themes*:
 
 Every one has a day version, works upright, and goes plain with *Legibility* effects off. **Status:** emulator only.
 
+### Panorama (2026-10-10)
+
+After the C4 Picasso's cabin, in night blue and day pearl:
+
+- **Speed:** a curved glass band across the tile, like the car's wide central display: a big glowing speed with the limit sign and the gear, lit rev segments on the left, fuel segments with the range and coolant on the right. While guiding, the next turn takes the revs' place.
+- **Range:** your car on a lit plinth, with doors, fuel, tyres, battery and servicing beside it (amber when something is due). [Your own car](My-Car-Picture) when imported, a drawn MPV otherwise.
+- Directions and music on glass cards with large music keys; every other widget sits on Panorama's glass.
+- **The bar is a steering wheel** with a fixed hub: *Talk* in the hub, Apps, Layout, OBD and the menu on the rim, the clock and the outside temperature in the corners.
+
+Works upright. **Status:** emulator only.
+
+## Calm while driving
+
+- Skin backgrounds (grids, roads, petals, light sweeps) hold still while the car moves and come back to life once it stops; needles, clocks and status lights keep moving.
+- Every look turns the speed amber the same way: over the road's limit when it is known, else from 110 km/h.
+- Turn arrows in Cockpit, Motorsport and Racing follow the navigation's own turn, so a street called "Brighton Rd" no longer reads as a right turn.
+- Accent-coloured words are darker where they were hard to read in the sun, and no text is under 14 sp in Futuristic, Modern, Motorsport, Racing and Anime.
+- Widgets a look doesn't redraw sit on that look's own panel (Racing's HUD glass, Anime's sticker, Futuristic's plate...), so a page reads as one design.
+
 ## Alerts follow the look
 
 Calls, doors, tyres, belt, radar and climate alerts are dressed in the theme's style (glass, halo, chrome, neon…). See [[Alerts and ROM Pop-ups]].

@@ -26,3 +26,16 @@ Settings → Car → My car: give your car's make, model, engine and year and th
 
 - **⋮ → Gemini Live**, a bar button, or a steering-wheel button opens Gemini Live in a side panel over the dashboard; a call or reverse gear closes it. It opens the **Gemini app's** Live mode, which only a root shell can start (see [[Root and PMPatch3]]).
 - **Gemini that knows the car** (Settings → Pop-ups → Gemini): Dashwheel's own voice assistant over the Gemini Live API. It sees every live reading and can switch dashboards, open apps, start navigation, set the volume and run wheel actions. Needs your API key, no root. **Status:** not yet tested in the car.
+
+### What the assistant can do for you (2026-10-10)
+
+| Say | What happens |
+|---|---|
+| "Call Marie" | Calls a phone favourite or a recent caller through the linked phone, only after you said yes to the name; with several matches it asks which one |
+| "Take me home", "take me to work" | Guides to your saved places, in every language of the app |
+| "Add a fuel stop" | With Google Maps guiding, the cheapest station ahead is asked for as a stop on the way (check the map shows it); otherwise it offers to guide you there |
+| "Find parking" | Guides to a car park near the destination |
+| "Tell Marie I'm on my way" | Sends your arrival time through the phone, after you confirm |
+| "Start the parking timer", "40 litres at 1.62" | Starts or stops the parking timer; logs a fill-up |
+
+Nothing is dialled or sent in demo mode. **Status:** emulator-tested.

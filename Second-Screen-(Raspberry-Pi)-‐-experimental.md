@@ -2,7 +2,16 @@
 
 > **Status: experimental.** Merged into the app on 2026-10-03 and labelled *experimental* in Settings. It has run with the K706 since 2026-10-04, on the bench and in the parked car on the house Wi-Fi (Pi 3B, Raspberry Pi OS Trixie Lite 64-bit, HDMI monitor and a 7" panel). **First seen working in the car on 2026-10-10:** the Pi's own map and Google Maps' next turn. It has **not yet been driven** with the panel fitted in the dash, and most of what's below is **not car-tested yet**.
 
-## What's new (2026-10-07 / 10)
+## What's new (2026-10-10 / 11)
+
+- **3D map seen from behind the car:** the map the Pi draws itself now follows the car like a navigation app: tilted, turning with the road, the camera just behind and above a raised arrow with its shadow, the route lying on the road and fading into the distance. **Buildings stand up in 3D** from MapTiler's building heights (same key as the tiles). Driven once in the car on 2026-10-10.
+- **Smooth:** drawn more than twice as fast, at an even pace while driving; only the map is redrawn as the car moves; a parked car's wandering GPS no longer moves it, so the Pi stays nearly idle when stopped. About 40 map tiles a kilometre, within MapTiler's free allowance.
+- **Settings → Connections → Second screen → Map:** *3D behind the car* or *Flat*, with tilt, distance and buildings.
+- **Route of a trip typed into Google Maps or Waze:** read off their route preview (or, for Waze with root, from Waze's own files), so the line shows for any trip, not only one Dashwheel started. See [Navigation and Directions](Navigation-and-Directions#where-a-trip-typed-into-maps-or-waze-goes).
+- **Waze's turns from a tile:** Waze guiding inside a dashboard tile gives the second screen its next turn, read off the tile's picture.
+- The Pi's log says when it is short of power (it then runs at half speed).
+
+## Earlier (2026-10-07 / 10)
 
 Not car-tested yet, unless marked.
 
@@ -104,8 +113,8 @@ Details, and the install by hand for an RCA monitor or ignition sense: [[Second 
 - Apps that block screen capture (streaming video with DRM, banking) show black.
 - Video apps wait until the car stops, unless the screen is marked as a rear-seat screen.
 - The rear view and app copies need the full picture: *Simple display* off.
-- The Pi's map draws the route only for the in-app navigation, or for a Maps or Waze guidance that Dashwheel started. A destination typed into Maps or Waze themselves shows the car and the next turn, without the line.
-- Waze's next turn is read from its screen. On the test unit it doesn't show yet; Google Maps' does.
+- The route of a trip typed into Maps or Waze themselves depends on reading their route preview: a layout the reader doesn't know yet shows the car and the next turn without the line (the unit log says what was read).
+- Waze's next turn is read from its screen or its tile's picture; on the test unit Google Maps' turns are confirmed, Waze's not yet.
 - One Pi per head unit for now.
 
 ### Help this project grow

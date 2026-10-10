@@ -46,6 +46,8 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | **Phone's GPS** standing in for the unit's | ❌ | ❌ | ✅ | ✅ |
 | Waze's next turn read off its screen | ✅ ³ (GitHub edition) | ✅ ³ | ✅ | ✅ |
 | Window tile **text and icon size** (Waze bigger) | ❌ | ❌ | ❌ | ✅ |
+| An app inside a tile keeps **every screen it opens** inside the tile (system display helper) | ❌ | ❌ | ❌ | ✅ |
+| Waze's exact destination from its own files (second screen's route) | ❌ | ❌ | ✅ | ✅ |
 | Dashwheel comes in front by itself at start-up | ⚠️ (with *Display over other apps* allowed) | ⚠️ | ✅ | ✅ |
 | Car signals: learn doors / reverse / lights / belt, raw sniffer | ⚠️ (what apps can read) | ✅ | ✅ | ✅ |
 | Wi-Fi / Bluetooth on-off widgets | ✅ | ✅ | ✅ | ✅ |

@@ -165,7 +165,8 @@ With **Simple display** on, a **Map** slot on the page board makes the Pi draw a
 - **Tiles:** put a tile server address in `tile_url`, with `{z}`, `{x}` and `{y}` in it (256 px raster tiles), for example a MapTiler address with your own free key. `tile_url_night` takes a dark style; without one the day tiles are dimmed at night. The public OpenStreetMap servers are not meant for apps. Without `tile_url` the map shows the route and the car on a plain ground, with the line *No map tiles: set tile_url on the screen's card*.
 - **Cache:** fetched tiles are kept under `tile_cache`. On a read-only card that folder is in memory and empties at each power-up; point it at a USB stick to keep tiles across drives.
 - **Zoom:** `map_zoom=16` by default (streets); 15 shows a town, 17 every house.
-- **Route line:** from the in-app navigation. With Google Maps or Waze, the line shows when Dashwheel started the guidance (a favourite, the agenda, the phone, a voice request): Dashwheel works out the same route itself and draws a new one when the car leaves it. A destination typed into Maps or Waze themselves shows the car and the next turn, without the line.
+- **Route line:** from the in-app navigation. With Google Maps or Waze, Dashwheel works out the same route itself and draws a new one when the car leaves it: for a trip it started (a favourite, the agenda, the phone, a voice request), and for one typed into Maps or Waze, whose destination is read off their route preview (Waze with root: from its own files).
+- **3D or flat** (Settings → Connections → Second screen → *Map*): *3D behind the car* (tilted, turning with the road, buildings in 3D from MapTiler's heights) or *Flat* (north up), with tilt, distance and buildings. About 40 tiles a kilometre.
 
 ## Troubleshooting
 

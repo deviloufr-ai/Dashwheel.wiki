@@ -26,9 +26,9 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 
 ## First start
 
-1. Choose Dashwheel as the **Home app** (the unit's settings, or the prompt Android shows when you press Home). From then on it comes in front by itself at every start, even on units whose firmware opens its own launcher first (with *Display over other apps* allowed, or through root or the unit's ADB). On QF units it also becomes the unit's own launcher choice, so the stock launcher no longer flashes up at start-up.
+1. Choose Dashwheel as the **Home app** (the unit's settings, or the prompt Android shows when you press Home). From then on it comes in front by itself at every start, even on units whose firmware opens its own launcher first (with *Display over other apps* allowed, or through root or the unit's ADB). On QF units it also becomes the unit's own launcher choice, so the stock launcher no longer flashes up at start-up. On units that start their own launcher at boot (NWD and others), Dashwheel no longer brings it back over the dashboard a few seconds after starting.
 2. The **setup** asks for your car (make, model, year, fuel, gearbox, or *Later*), then walks through the permissions: location, Bluetooth (OBD), notification access (media, directions, notifications), the accessibility service (split screen, keys, typing from the phone). It mentions the phone with a *Pair* button, and comes back after a drive interrupted it. No adapter? *I don't have one* ends the reminder.
-3. Pick a **template**: *Daily*, *Road trip* or *Car health* fill Home and the two dashboards beside it.
+3. Pick a **template** in the showroom: *Daily*, *Road trip*, *Car health* or *Calm*, shown on your own screen; Undo if you change your mind. See [[Dashboards and Tiles]].
 4. A short **tour** (6 tips) runs over your own dashboard: changing dashboard, moving and resizing tiles, adding things, changing the look, the OBD adapter and the steering-wheel buttons. Each tip lights up the real button or tile; tips are read aloud and every card has *Skip*. Parked only. *Not now* is not forever. Watch it again from **Settings → System → About → Tour of the basics**.
 
 ## Optional extras
@@ -43,7 +43,7 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 The GitHub edition updates itself from GitHub Releases (the Play edition updates through Google Play):
 
 - At start it checks the latest release. A dot on the **⋮** menu and Settings → System → About offer the update; it downloads ahead on Wi-Fi. *Check for updates* is there too.
-- Tap it: the release notes show, then **Update now**. A hint comes before Android's own install confirmation (apps can't install silently). *Not this version* skips that one release.
+- Tap it: the release notes show (with a short word on how Dashwheel is made and the Ko-fi QR code beside them), then **Update now**. A hint comes before Android's own install confirmation (apps can't install silently). *Not this version* skips that one release.
 - The companion app does the same on the phone (Setup tab → Updates).
 
 Every push to `main` builds a release `v1.0.<build>`; its notes are the commit messages.

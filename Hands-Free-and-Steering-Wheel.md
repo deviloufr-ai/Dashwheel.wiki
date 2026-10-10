@@ -23,6 +23,13 @@ Settings → Driving → **Steering wheel buttons** opens a button map:
 
 **Status:** emulator-tested; some K706 buttons don't reach apps at all.
 
+- **Back** from the wheel goes to the app in the tile you touched last, for two minutes: see [Apps on the Dashboard](Apps-on-the-Dashboard#waze-and-other-apps-inside-a-tile).
+- Keys pass through Dashwheel's accessibility service only while something needs them (a button being learned, the second screen's page keys, an app in a tile, wheel buttons the unit's key service doesn't deliver). Before 2026-10-10 the K706 saw each key twice, and its **screen-off key** turned the screen straight back on; it works again.
+
+## Home follows the drive
+
+[Moments](Dashboards-and-Tiles#moments-home-follows-the-drive) change Home by itself as the drive goes on (engine on, guiding, long drive, parked, a fault), with nothing to tap.
+
 ## Head-unit keys (QF, root)
 
 Settings → Driving → *Head unit keys*: choose which app the unit's Maps / voice / custom keys open.

@@ -4,6 +4,16 @@
 
 The first setup asks for your car (make, model, year, fuel, gearbox, or *Later*). Settings → Car → **My car** (or tap the *My car* tile) holds the rest: name, engine, gearbox, tank size, fuel, usual consumption, fuel price, driver's side. The AI can fetch the specs (see [[AI Mechanic and Gemini]]). Thresholds below adapt to it.
 
+## Registration document
+
+The phone scans the car's **registration document** (French *carte grise*): Companion → **Car** tab → scan it or pick a photo. The plate, first registration date, VIN, make, model and power are read **on the phone**, checked, then sent to the car; the photo never leaves the phone.
+
+- **My car → Registration**: plate, first registration date and VIN, filled by the scan or typed.
+- The **Crit'Air** sticker, in its colour, from the fuel and the Euro standard or the first registration date.
+- **Roadworthiness test** (*contrôle technique*): the deadline printed on the document (*visite avant le*, field X.1) is read, else the first test four years after the first registration. My car shows it and Servicing reminds you before it.
+
+**Status:** a real document photo read correctly on the emulator (2026-10-10); not yet tried on a phone in the car.
+
 ## Care tiles (spoken when it matters)
 
 | Tile | What it does |

@@ -28,7 +28,13 @@ Settings → System → *Show all settings* → *The head unit's top bar* → *H
 See [Second Screen Setup and Pairing](Second-Screen-Setup-and-Pairing#troubleshooting).
 
 ## Logs
-Settings → System → Lab → **Unit log** sends the unit's log to the phone, to share as a bug report. It includes how the unit started and what Dashwheel read from Waze and Maps.
+Settings → System → Lab → **Unit log** sends the unit's log to the phone, to share as a bug report. It includes how the unit started and what Dashwheel read from Waze and Maps (their screens and their tiles), every screen opened since the unit started, the unit's own launcher settings and which app it holds as its home screen. A copy is kept the moment the unit finishes starting, and a report too big for the phone link drops old log lines, never its summary.
+
+## The unit's screen-off key turns the screen back on
+Fixed on 2026-10-10: update Dashwheel.
+
+## Waze in a tile: its search won't type
+Fixed on 2026-10-10: the search goes back onto its tile, where the keyboard works. For the voice prompt, give Waze the microphone permission once.
 
 From a computer on the same network as the unit: `adb connect <unit-ip>:5555` (or the unit's own port), then `adb logcat -s <Tag>`. Useful tags: `Obd`, `EmbeddedApp`, `DockShell`, `RomPopups`, `HeadUnitPhone`, `SecondScreen`, `DisplayLink`, `StreamDisplay`.
 

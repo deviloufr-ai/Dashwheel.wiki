@@ -10,6 +10,7 @@ Dashwheel is developed on **one real car and one real head unit**, plus emulator
 |---|---|---|
 | **ROCO K706** (QF001 firmware, Unisoc **UIS7862** / UIS7862S, 8 cores) | 1280×720 landscape, Android 10 (the settings say 12, the system is 10), sold as Ossuret / Hizpo and others (Shenzhen Jitu). Magisk + PMPatch3 installed; internal root ADB on port 9876 | **Daily use**: the reference unit |
 | **ROCO K706, upright** ("haiwai" build, 768×1024, Android 10) | A user's unit with firmware bars (shortcuts on top, climate at the bottom); menus fixed to stay above them | Reported by a user, fix not yet confirmed on that unit |
+| **NWD** units | A tester's unit (K4811) starts its own launcher at boot; Dashwheel used to bring it back over the dashboard a few seconds later. Fixed on 2026-10-10 | Fix not yet confirmed by the tester |
 | **Joying** units | A user reports the unit refuses Bluetooth devices other than Joying's own; they use an OBDX Pro VT on USB. USB OBD adapters were added for this | Reported by a user, USB support not yet confirmed there |
 | HeadUnit_K706 emulator profile (API 29, 1280×720) | Used for UI work. MapLibre's GL tiles crash on the emulator, so map tiles are tested in the car | Emulator |
 | Tablet API 29 emulator, phone emulators | Upright layouts, phone screens, Canvas tabs | Emulator |
