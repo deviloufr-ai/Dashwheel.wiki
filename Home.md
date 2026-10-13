@@ -29,7 +29,7 @@
 - [[AI Mechanic and Gemini]]: fault codes explained, start-up briefing, Gemini Live, the assistant that knows the car
 - [[Car Care and Servicing]]: car profile, registration scan, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
 - [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
-- [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts
+- [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts, live in 3D on the Car problems card
 
 **On the road**
 - [[Navigation and Directions]]: the built-in map, Google Maps / Waze next turn, Maps inside a tile
