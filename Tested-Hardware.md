@@ -72,7 +72,7 @@ Any OBD-II car should give the generic readings (speed, revs, temperatures, load
 | Raspberry Pi OS **Trixie Lite 64-bit** | Installer works on it; Bookworm supported (an installer stop there was fixed 2026-10-04). Read-only card (overlay) on in the car | Car-tested |
 | No-name "1 TB" microSD | **Fake card**, used for the first test only: don't use one. Replaced by a real 64 GB card | Replaced |
 | Weak 5 V supply | Undervoltage seen (`throttled=0x50005`): use a proper 3 A converter. In the car: a 12 → 5 V buck on the ACC wire, feeding the Pi's 5 V pins and the panel board | Replaced |
-| 7" 1024×600 HDMI panel (`070JI42-HX-0`, high brightness, keypad board) | First panel ordered for the RT5 spot, replaced by the CUQI above | Ordered, not used |
+| 7" 1024×600 HDMI panel (`070JI42-HX-0`, high brightness, keypad board) | First panel ordered for the RT5 spot, replaced by the CUQI above | Car-tested |
 | Raspberry Pi 3B+, Pi 4 / 5 | Should work (3B+ adds 5 GHz) | Not tested |
 | RCA (composite) monitor via the 3.5 mm jack | Supported by the installer (`--composite`) | Not tested |
 
