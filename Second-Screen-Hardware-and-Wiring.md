@@ -15,7 +15,7 @@ Part of [[Second Screen (Raspberry Pi) ‐ experimental]]. For what has actually
 | **Fuses and fuse holders** | One per branch: 3 A for the Pi's converter, 2 A for the monitor. |
 | *Optional:* **12 V delay-off relay module** + **PC817 optocoupler module** | Clean shutdown when the ignition goes off (see below). |
 | *Optional:* ignition-sense power HAT (e.g. Mausberry car switch) | Does the relay + sense job in one board. |
-| *Optional:* **USB Ethernet adapter** + a short **Ethernet cable** | A cable from the head unit to the Pi instead of Wi-Fi, see below. |
+| *Optional:* **USB Ethernet adapter** + a short **Ethernet cable** | A cable from the head unit to the Pi instead of Wi-Fi, see below. An AX88179 adapter runs in the project car. |
 
 ## Power: from the head unit's wiring, not its USB
 
@@ -48,12 +48,12 @@ Cutting a Pi's power while it writes can corrupt its SD card. Pick one:
 
 ## Cable from the head unit
 
-New on 2026-10-09, not car-tested yet. Two Wi-Fi hops through a phone are the usual cause of a late or stuttering picture, and at home the head unit and the Pi easily end up on different networks. A cable avoids all of it:
+New on 2026-10-09. In use in the project car since 2026-10-13: a K706 head unit with an AX88179 adapter, cabled to a Pi 3B. Two Wi-Fi hops through a phone are the usual cause of a late or stuttering picture, and at home the head unit and the Pi easily end up on different networks. A cable avoids all of it:
 
 - a **USB Ethernet adapter** on one of the head unit's USB ports (the common AX88179 or RTL8153 ones are the ones to try), and
 - an **Ethernet cable** from it to the Pi's own Ethernet port.
 
-Nothing to set up: the Pi hands the head unit an address on that cable, with no gateway, so the head unit keeps using the phone's Wi-Fi for the internet, and finds the Pi over the cable within a second. Wi-Fi stays as the fallback. Do not plug the Pi's Ethernet port into a home network: it hands out addresses there too.
+Nothing to set up: the installer runs a small DHCP server on the Pi's Ethernet port (10.47.0.1/24), so the Pi hands the head unit an address on that cable, with no gateway, and the head unit keeps using the phone's Wi-Fi for the internet. The head unit tries the cable before Wi-Fi, and a link that started over Wi-Fi moves onto the cable as soon as it answers. **Settings → Connections → Second screen** says *by cable* or *over Wi-Fi*. Wi-Fi stays as the fallback. Do not plug the Pi's Ethernet port into a home network: it hands out addresses there too.
 
 ## Video output
 
@@ -66,10 +66,11 @@ The project car has a factory 7" screen at the top of the dash (the **RT5** navi
 
 - **Opening measured in the car:** window about 155 × 87.5 mm, cavity about 185 × 115–120 mm, depth 45–50 mm.
 - **Fits** any standard 7" 1024×600 panel (viewing area about 154.2 × 85.9 mm, driver board about 164.9 × 100 mm).
-- **Panel ordered (2026-10-03, not yet received):** a 7" 1024×600 high-brightness panel (`070JI42-HX-0`, sold as 1000 nits) with a driver board offering full-size HDMI, micro-USB 5 V, audio jack and a keypad (OSD buttons) connector. Brightness matters: a dash-top screen faces the sun.
+- **In the car since 2026-10-13:** a Raspberry Pi 3B and a **CUQI RPM-01** 7" panel (1024×600, JRP7003 driver board), linked to the K706 by a [cable](#cable-from-the-head-unit). Brightness matters: a dash-top screen faces the sun.
+- **Power in the car:** a 12 → 5 V buck converter on the ACC wire feeds the Pi through its 5 V pins and the panel's board.
 - **Fallback if it's too dim:** an industrial sunlight-readable 7" HDMI module (e.g. Midas MVT-H070001).
 - **Rejected:** reusing the original RT5 screen (Ampire, CVBS → LVDS through the RT5): without the RT5 it is likely to stay dark, and it would need a composite chain.
 
-**Dimming** (built 2026-10-05): the Pi "presses" the panel board's brightness keys through its keypad connector, two GPIOs through a divider (the keys sit at about 4.6 V: 220 Ω from the key, 14.7 kΩ to ground). The head unit sets a day and a night level. See [Setup and Pairing](Second-Screen-Setup-and-Pairing#5-settings-file-on-the-pi).
+**Dimming** (built 2026-10-05): the Pi "presses" the panel board's brightness keys through its keypad connector, two GPIOs through a divider (the keys sit at about 4.6 V: 220 Ω from the key, 14.7 kΩ to ground). On the JRP7003 board: GPIO17 presses +, GPIO23 presses −, set as `brightness_down_gpio=23` in `display.conf`. The head unit sets a day and a night level, and the screen lands exactly on it. See [Setup and Pairing](Second-Screen-Setup-and-Pairing#5-settings-file-on-the-pi).
 
 Later ideas: a **BH1750** light sensor for automatic levels, PWM on the backlight boost converter.

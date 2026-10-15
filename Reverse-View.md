@@ -7,8 +7,9 @@ Settings → Car → **Reverse view**. Dashwheel's own reversing screen on QF he
 *The **Try it** preview (made-up data): distance lines, steering lines and the rear radar around the car.*
 
 - **Camera + radar**, **camera only** or **radar only**. With *Camera + radar* the radar sits in its own panel on the driver's side, camera beside it.
-- **Distance lines** in colour and **steering lines** that bend with the wheel (from the CAN box's steering angle).
-- **Radar** from the rear parking sensors (closest distance, distance rings, glowing sensors), drawn around [your car seen from above](My-Car-Picture).
+- **Distance lines** in colour and **steering lines** that bend with the wheel (from the CAN box's steering angle), as far as your car's wheel really turns, also when the car app's own moving lines are off. Adjust has a *Steering lines* setting to bend them more or less.
+- **Radar** from the parking sensors (closest distance, distance rings, glowing sensors), drawn around [your car seen from above](My-Car-Picture). It says *Something in front* when the nearest obstacle is in front.
+- **Radar look:** with the ground the camera filmed, plain, or like the parking radar pop-up. **Car colour on the radar:** the theme's own, black, graphite, silver, white, red, blue, green, beige or dark brown, also used by the parking radar pop-up.
 - **Ground memory:** a 180° map of the ground behind the bumper, built from the camera as you reverse.
 - **Adjust:** calibrate the lines on the real picture (ground projection, lens bend). **Try it** previews it parked.
 
@@ -17,9 +18,11 @@ Settings → Car → **Reverse view**. Dashwheel's own reversing screen on QF he
 | Choice | What happens | Needs |
 |---|---|---|
 | **Car app** | Dashwheel's lines and radar over the unit's own camera screen | Accessibility service |
-| **Dashwheel** | Dashwheel takes the camera over: own picture, no stock lines | Root shell, camera permission |
+| **Dashwheel** | Dashwheel takes the camera over: own picture, no stock lines. The picture is turned the way the car app turns it; Adjust has *Mirror picture* if it still looks wrong | Root shell, camera permission |
 
-**On the second screen:** in reverse gear the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) switches to the rear view by itself and back to its page after. Settings → Car → Reverse view → *Second screen*: Off, Camera, Radar, or Camera and radar. The camera there comes from Dashwheel's own picture and needs *Simple display* off; until then it shows the radar. **Status:** not car-tested yet.
+On units with a **front camera**, the takeover no longer flashes the front camera and gives up, and the car app's *Front Camera* shows in the app list again.
+
+**On the second screen:** in reverse gear the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) switches to the rear view by itself and back to its page after. Settings → Car → Reverse view → *Second screen*: Off, Camera, Radar, or Camera and radar. The camera there comes from Dashwheel's own picture; a second screen that draws its own pages (the Pi's map) gets the head unit's picture while in reverse, then goes back to its map. **Status:** not car-tested yet.
 
 If the takeover fails, the unit's camera is restarted and a chip says so. Which camera opens, and a learned reverse signal for cars whose CAN box doesn't report it, are set in [Car signals](Car-Data-%28OBD-and-CANbox%29#car-signals-teach-dashwheel-your-car).
 

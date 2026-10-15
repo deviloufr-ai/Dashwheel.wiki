@@ -126,7 +126,9 @@ gradle wrapper --gradle-version 8.13   # once: the wrapper jar isn't committed
 
 ## CI and releases
 
-- `.github/workflows/build.yml` builds the release APKs on every push to `main` and publishes a GitHub Release `v1.0.<run number>`; the commit messages become the release notes.
+- `.github/workflows/build.yml` runs lint and the unit tests on every push to `main`; only when they pass does it publish a **beta** pre-release `v1.0.<build>`, the build number following main's history. The commit messages become the release notes. The manual **Promote to stable** workflow turns a beta (the newest one when the field is left empty) into the stable release that units without *Beta updates* get.
+- Pull requests, forks included, get a debug build.
+- Gradle and the Kotlin compiler get 4 GB (`gradle.properties`): the app outgrew 2 GB once the new looks came in.
 - `.github/workflows/lint.yml` runs Android Lint and the unit tests for both editions.
 - `.github/workflows/pi-image.yml` builds the ready-made Raspberry Pi SD card image for the second screen.
 - Releases carry the launcher and companion APKs (GitHub edition) only; the Play edition is a build download for the Play Console.

@@ -24,7 +24,11 @@ Settings → Driving → **Steering wheel buttons** opens a button map:
 **Status:** emulator-tested; some K706 buttons don't reach apps at all.
 
 - **Back** from the wheel goes to the app in the tile you touched last, for two minutes: see [Apps on the Dashboard](Apps-on-the-Dashboard#waze-and-other-apps-inside-a-tile).
-- Keys pass through Dashwheel's accessibility service only while something needs them (a button being learned, the second screen's page keys, an app in a tile, wheel buttons the unit's key service doesn't deliver). Before 2026-10-10 the K706 saw each key twice, and its **screen-off key** turned the screen straight back on; it works again.
+- Keys pass through Dashwheel's accessibility service only while something needs them (a button being learned, the second screen's page keys, an app in a tile, wheel buttons the unit's key service doesn't deliver). Before 2026-10-10 the K706 saw each key twice, and its **screen-off key** turned the screen straight back on; it works again. Since 2026-10-14 Home and the screen-off key also behave after you tapped inside an app in a tile, and Home no longer acts like a long press while the media keys turn the second screen's pages.
+
+## Automation apps (Tasker and others)
+
+Settings → System → *Show all* → **Automation apps**. When it is on, Tasker, MacroDroid, Automate and the like can show a dashboard, start guidance, make Dashwheel speak, change the look or the skin, set the volume, open an app, run any steering-wheel action, start the parking timer or offer a shared dashboard. They can also react to the car: ignition on and off, reverse, the OBD adapter linking or dropping, and new fault codes. No event carries the car's position. Every command and event, with Tasker examples: [docs/automation.md](https://github.com/deviloufr-ai/Dashwheel/blob/main/docs/automation.md). **Status:** new on 2026-10-11.
 
 ## Home follows the drive
 

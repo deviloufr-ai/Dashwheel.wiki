@@ -4,7 +4,7 @@
 
 ## Built-in map (free, no account)
 
-The **Map** tile: MapLibre with OpenStreetMap-based vector tiles, 3D buildings, search (Nominatim) and routes (Valhalla) with ETA. Your **places** (home, work…) are one tap away.
+The **Map** tile: MapLibre with [OpenFreeMap](https://openfreemap.org/) vector tiles (free, no key, no usage cap), dark and light, 3D buildings, search (Nominatim) and routes (Valhalla) with ETA. Your **places** (home, work…) are one tap away.
 
 **Turn-by-turn on the 3D map itself:** **Start** now guides you on the dashboard's own map, no Google Maps needed: spoken instructions, rerouting when you leave the route, and the next turn in the map banner, the Directions tile, the Canvas card and the second screen's cluster. The small *open in* button next to Start still hands the route to Google Maps or Waze.
 
@@ -12,6 +12,8 @@ The **Map** tile: MapLibre with OpenStreetMap-based vector tiles, 3D buildings, 
 - If the map can't guide a route, Start hands it to your navigation app.
 
 **Status:** not yet driven in the car (a crash on Start was fixed on 2026-10-04).
+
+**Your own servers:** Settings → System → *Show all* → **Map and route servers** takes your own map style, Valhalla routing server and Overpass server (asked first for speed limits, cameras and station names); one tap goes back to the free ones.
 
 ## Directions tile
 
@@ -35,6 +37,8 @@ See [[Apps on the Dashboard]] and [[Root and PMPatch3]].
 ## Road widgets
 
 **Speed limit**, **speed cameras** (warnings off by default), **home and work** drive times, **commute**, **parking timer**: see [[Widgets and Designs]].
+
+Speed limits and cameras come from OpenStreetMap's Overpass servers. When the main one is down, three others are tried and one that failed is left alone for five minutes; while none answers, the tiles say *Map data server not answering* instead of looking like a road with no limit or no camera.
 
 ## Where a trip typed into Maps or Waze goes
 

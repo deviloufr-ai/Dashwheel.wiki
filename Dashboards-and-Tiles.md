@@ -27,9 +27,20 @@ New installs start with **three dashboards in a row**: Home and the two beside i
 - Tap a tile while arranging to open the **tile panel** (on the driver's side): the design shelf with live previews, text size, a mini cross to move the tile to another dashboard (you stay where you are, with a chip to follow it), and *Remove*. Tiles that have settings of their own open them from the panel too: the LPG tank, servicing, places, the car's specs, the car picture, the AI mechanic, speed correction, the phone, and whether the car speaks speed cameras, speed limits and weather warnings.
 - **Add** opens the add sheet with two lists, **Widgets** (each previewed live) and **Apps**; each app offers *Icon* or *In a tile* (see [[Apps on the Dashboard]]). It marks what needs an adapter, the phone or internet, and what is already on a dashboard. On a full dashboard it says so and offers the nearest one with room; a widget takes the largest size that fits.
 - **No adapter, no dead car tiles:** car tiles are offered when an adapter is first chosen.
+- **Tile titles stay whole:** the chip beside a title goes under it, or makes way when the tile has no line to spare.
 - **30 steps of undo**, Android widgets included. Layouts are saved as JSON and survive restarts.
 - **Upright units with firmware bars** (a shortcut bar on top, a climate bar at the bottom): menus stay inside the dashboard, above those bars; the first menu measures where the screen really puts it.
 - **Drive lock:** arranging, settings and pickers wait until the car has stopped.
+
+## Share a dashboard
+
+**Share** in the edit bar turns the dashboard on screen into a short code: a **QR code** to scan, **text** to post anywhere, or a **file** on a USB stick. Its look (skin, day and night, bar) can go with it.
+
+- The same sheet takes a shared dashboard: type or paste its code, open its file, or scan its QR code with the **Dashwheel Companion** app, which sends it to the car.
+- You see it before it replaces the dashboard on screen, and *Undo* brings yours back.
+- Apps that aren't on your unit are pointed out. Android widgets and anything personal never go into a code.
+
+**Status:** new on 2026-10-11.
 
 ## Tour of the basics
 
@@ -83,7 +94,7 @@ Settings → System → **Screen**: Auto / Horizontal / Vertical. Auto reads the
 
 ## The bar
 
-The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Quiet*, *Settings*. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, side rail and tabs.
+The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Quiet*, *Settings*. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Look → *Bottom bar*).
 
 ## Split screen
 

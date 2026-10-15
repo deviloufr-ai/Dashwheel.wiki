@@ -4,12 +4,13 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 
 > **Google Play edition:** it never looks for root, the unit's ADB or Magisk, so only the *No root* column applies to it. The GitHub edition has everything below. See [[Installation and Updates]].
 
-## The four levels
+## The levels
 
 | Level | What it is | How to get it |
 |---|---|---|
 | **1. No root** | A normal app install | Install the APK |
 | **1b. One-time grant** | `WRITE_SECURE_SETTINGS` granted once from a computer, no root needed | `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS` (Settings → Pop-ups shows the command when it would help; the Play edition's package is `com.dashwheel.app`) |
+| **1c. Shizuku** (GitHub edition) | The [Shizuku](https://shizuku.rikka.app/) app gives Dashwheel a shell without root | Settings → System → More tools → *Shizuku*: get the app, start it, allow Dashwheel in it. It also grants the level 1b permission once, which stays after Shizuku stops. **Status:** new on 2026-10-15, not tried with Shizuku installed yet |
 | **2. Root shell** | Magisk `su`, **or** the head unit's own internal root ADB (the K706 has one on port 9876, no Magisk needed) | Magisk, or nothing to do on a K706 |
 | **3. Root + PMPatch3** | Magisk (24+, **Zygisk on**) with the [PMPatch3](https://github.com/vova7878-modules/PMPatch) module: Android grants Dashwheel the firmware's system permissions (`INTERNAL_SYSTEM_WINDOW`, `INJECT_EVENTS`…) | Settings → System → Unit tools → *Google Maps inside a tile* downloads, checks and installs it; then **reboot**. That row should then say *Set up* |
 
@@ -34,7 +35,10 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Apps **inside a tile** (Google Maps inside, YouTube Music…), touch included | ❌ | ❌ | ❌ | ✅ |
 | Canvas theme with **Maps or Waze under the dashboard** | ❌ (built-in map only) | ❌ | ❌ | ✅ |
 | Car data from the unit's CAN box: doors, lights, mileage, fuel, tyres, seat belt | ⚠️ ⁴ | ✅ | ✅ | ✅ |
-| CAN monitor tile (raw frames) | ❌ | ❌ | ✅ | ✅ |
+| CAN monitor tile (raw frames) | ⚠️ ⁴ | ⚠️ ⁴ | ✅ | ✅ |
+| OBD: restart the unit's Bluetooth module when it hands the adapter to Android Auto | ❌ | ❌ | ✅ | ✅ |
+| Restart Waze after waking (Settings → Driving) | ❌ | ❌ | ✅ | ✅ |
+| Accessibility and notification access unlocked by itself on Android 13+ | ❌ (Allow restricted settings by hand) | ❌ | ✅ | ✅ |
 | Your own **door / radar / climate / belt alerts** instead of the unit's pop-ups | ❌ | ✅ | ✅ | ✅ |
 | Your own **call card** instead of the unit's call pop-up | ✅ ⁵ | ✅ | ✅ | ✅ |
 | **Reverse view**: lines + radar over the stock camera | ✅ ³ | ✅ ³ | ✅ | ✅ |
@@ -72,13 +76,16 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 1. Needs **Notification access** for Dashwheel (one switch in Android settings; covers media, directions and the notifications feed).
 2. Android lets a normal app host widgets only if you confirm each one; as a system app (root) Dashwheel binds them itself.
 3. Needs Dashwheel's **accessibility service** on (Settings → Accessibility → Dashwheel). With a root shell Dashwheel turns it on by itself at start.
-4. Without the grant or root, only the CAN box data the firmware broadcasts to every app (such as steering angle and reverse) is read; doors and car status need the grant.
+4. On K706 / QF units Dashwheel reads the unit's MCU without root: doors, fuel and range, voltage, headlights and the CAN monitor work there with no grant. Elsewhere, without the grant or root, only the CAN box data the firmware broadcasts to every app (such as steering angle and reverse) is read.
 5. The call card works from the phone link's call state; *hiding* the unit's own call pop-up uses a broadcast that needs no root on QF firmware.
 6. Android 10 and 11 only: Android 12 dropped the window stacks this moves. On newer units use the copy of a tile instead.
+
+**Shizuku** counts as a root shell for app windows in tiles, the car app's switches and the volume keys. The boot logo and the system-app install still need root or the unit's own ADB, since Shizuku can't write to `/system`.
 
 ## Which one should I pick?
 
 - **Just want a nice dashboard with car data?** No root is fine.
+- **No root and no internal ADB, but want windows in tiles?** Try Shizuku (GitHub edition).
 - **Have a K706 or another QF unit?** You already have the root shell (internal ADB): windows, CAN box data, boot logo and the reverse camera takeover are there.
 - **Want Google Maps *inside* a tile or under the Canvas dashboard?** You need Magisk + PMPatch3.
 

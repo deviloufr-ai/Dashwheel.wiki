@@ -4,12 +4,25 @@
 
 Settings → **Look** → *Dashboard theme*. Every theme has a light and a dark version.
 
-**Day and night** (Settings → Look): Light, Dark or **Auto**. Auto asks what switches it:
-- **Car:** the unit's night mode, the headlights (QF units) and dusk.
+## The Look page
+
+- **The look in use** is drawn large at the top, with its name, what it is and the Home it brings, drawn as its tiles.
+- **Arrange Home like the look** sits right under it. On, choosing a whole-design look also arranges Home the way that look was drawn, and *Undo* puts your Home back. Off, choosing a look only changes how it looks. Colour-only looks leave Home as it is, and a Home holding Maps or Waze in a tile keeps it.
+- **Families:** New, Scenes, Dials, Calm and Colours only. One tap on a family shows its looks; the page opens on the family of the look in use.
+- A small **Home mark** on a look's card says it arranges Home its own way.
+- **Day and night** and **Effects** sit side by side below; Effects no longer hides under *Show all*.
+- Upright screens get the same page, stacked.
+
+**Status:** emulator only, new on 2026-10-13; on the unit only as beta builds after 2026-10-14.
+
+**Day and night** (Settings → Look): Light, Dark or **Auto**. Auto follows the **Sun** by default, or asks what switches it:
+- **Car:** the headlights and dusk. On QF units Android's dark theme no longer makes it go dark.
 - **Sun:** sunrise and sunset where the car is, worked out on the unit without internet; shows today's times.
 - **Set times:** when the light version starts and when the dark one starts.
 
 The second screen's brightness follows the same choice. **Status:** emulator-tested, new on 2026-10-09 (fixes a dashboard that stayed dark at midday on units whose night signal never turns off).
+
+**Bar size** (Settings → Look → *Bottom bar*): Normal, Large or Larger, for every look. A long press on the bar gets there too.
 
 ## Themes
 
@@ -54,12 +67,39 @@ After the C4 Picasso's cabin, in night blue and day pearl:
 
 Works upright. **Status:** emulator only.
 
+### Twelve new looks (2026-10-13)
+
+After this year's car and phone design. Each one arranges Home its own way when chosen, with *Undo*.
+
+| Look | What it is |
+|---|---|
+| **Liquid** | Rounded panes of glass over a dusk wallpaper, your car big in the middle, a floating glass dock |
+| **Expressive** | Bold shapes and flat colours after Material 3 Expressive, the music's colours, your car in a scalloped badge |
+| **Kinetic** | No app grid: the next turn in huge type that widens as it nears, the rest in one rolling ticker line |
+| **Glyph** | A pale aluminium panel with dot-matrix readings, your car as a cloud of dots, light strips at the screen's edges |
+| **Windshield** | The view through the windscreen at dusk, the turn's arrows on the lane, a black glass band at the foot |
+| **Terrain** | Your car on a contour landscape, problems pinned on it, smoked cards with mono labels |
+
+Six more need **no car picture**, carried by light, type, material or a scene:
+
+| Look | What it is |
+|---|---|
+| **Ambient** | A field of light that warms from the turn's side and tints red for a car problem |
+| **Brutal** | Loud colour blocks, thick outlines and hard shadows, made for full sun |
+| **Clay** | Puffy pastel clay cards and a 3D purple turn arrow |
+| **Chrome** | Liquid chrome type, holographic chips and a drop of metal over the music |
+| **Spatial** | Glass windows over a 3D night city backdrop, after visionOS |
+| **Paper** | E-paper ink on grey, the next turn as a junction diagram, a short ink flash when something changes |
+
+Every one has a day version. Nothing moves while driving, and *Effects* off draws them plain. With a 3D model in your [car pack](My-Car-Picture), Liquid, Expressive and Terrain show your car live in 3D. **Status:** emulator only; on the unit only as beta builds after 2026-10-14.
+
 ## Calm while driving
 
 - Skin backgrounds (grids, roads, petals, light sweeps) hold still while the car moves and come back to life once it stops; needles, clocks and status lights keep moving.
 - Every look turns the speed amber the same way: over the road's limit when it is known, else from 110 km/h.
 - Turn arrows in Cockpit, Motorsport and Racing follow the navigation's own turn, so a street called "Brighton Rd" no longer reads as a right turn.
 - Accent-coloured words are darker where they were hard to read in the sun, and no text is under 14 sp in Futuristic, Modern, Motorsport, Racing and Anime.
+- **Readable on the head unit:** tile designs, drawn widgets and the Futuristic, Motorsport, Racing, Modern, Anime, Horizon and Cockpit skins never go under 12 px, labels in capitals under 14 px. Button text is dark on bright buttons and white on deep ones, grey hints are darker in 17 themes, and gauges have bigger, darker scale numbers.
 - Widgets a look doesn't redraw sit on that look's own panel (Racing's HUD glass, Anime's sticker, Futuristic's plate...), so a page reads as one design.
 
 ## Alerts follow the look

@@ -2,14 +2,14 @@
 
 ![AI mechanic](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/03_ai_mechanic.jpg)
 
-Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Car → AI mechanic**, where *Answers language* picks the language of its answers. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
+Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Car → AI mechanic** (or Settings → System → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
 
 ## AI mechanic
 
 - When the OBD adapter connects, Dashwheel **scans fault codes by itself**.
 - Each code is explained in plain words: severity (*OK* / *soon* / *stop*), meaning, symptoms, causes, what to check first, repair steps, rough cost, whether it's DIY, and whether you can keep driving.
 - New codes are **spoken** once, by name; answers are cached per car and language. A fault the car already reported only counts as new again after 3 days unseen or once the codes are erased, so the dashboard set to come up for a new fault doesn't jump back at every scan.
-- **Ask a question** by voice from a code's detail sheet; the answer is spoken and shown.
+- **Ask a question** by voice from a code's detail sheet or Car problems; the answer is spoken and shown. On a Peugeot, Citroën or DS the AI also hears the warnings the car shows on its own dashboard, a bulb out included, not only the engine's codes.
 - Offline rules speak on their own: coolant ≥ 110 °C, low battery while running or parked.
 
 **Status:** car-tested (codes and explanations); voice question not yet tried with the unit's microphone.

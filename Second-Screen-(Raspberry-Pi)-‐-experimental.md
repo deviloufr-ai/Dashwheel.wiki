@@ -1,8 +1,25 @@
 # Second screen (Raspberry Pi)
 
-> **Status: experimental.** Merged into the app on 2026-10-03 and labelled *experimental* in Settings. It has run with the K706 since 2026-10-04, on the bench and in the parked car on the house Wi-Fi (Pi 3B, Raspberry Pi OS Trixie Lite 64-bit, HDMI monitor and a 7" panel). **First seen working in the car on 2026-10-10:** the Pi's own map and Google Maps' next turn. It has **not yet been driven** with the panel fitted in the dash, and most of what's below is **not car-tested yet**.
+> **Status: experimental.** Merged into the app on 2026-10-03 and labelled *experimental* in Settings. It has run with the K706 since 2026-10-04, on the bench and in the parked car on the house Wi-Fi (Pi 3B, Raspberry Pi OS Trixie Lite 64-bit, HDMI monitor and a 7" panel). **First seen working in the car on 2026-10-10:** the Pi's own map and Google Maps' next turn. **Installed in the car since 2026-10-13:** a Pi 3B and a 7" panel, linked to the K706 by an Ethernet cable. Much of what's below is **not car-tested yet**.
 
-## What's new (2026-10-10 / 11)
+## What's new (2026-10-12 / 15)
+
+Some of these need **the Pi's own update** too: write the newest card, see [Updating](Second-Screen-Setup-and-Pairing#1-the-ready-made-card).
+
+- **Over the cable first:** a Pi cabled to the head unit through a USB Ethernet adapter is reached over the cable, tried before Wi-Fi, and a link made over Wi-Fi moves onto the cable as soon as it answers. **Settings → Connections → Second screen** says *by cable* or *over Wi-Fi*. Car-tested with the K706.
+- **No more delay or freezes:** apps shown on the Pi (Waze, YouTube Music) are no longer 3 to 4 seconds behind, and the picture no longer freezes every few seconds. When the head unit sends more frames than the Pi's screen can show, the Pi skips the extra ones. Car-tested.
+- **A slow Pi stays sharp:** frames the Pi can't decode in time no longer count as network losses, so the head unit sends fewer frames a second instead of a blurrier picture.
+- **Smoother map:** the car glides on the second screen's map instead of surging once a second, carries on for up to 2.5 s when a GPS fix is late, and the arrow stays on the road while guiding, round bends included. A parked car faces the right way, also when reversed into its space, and after a restart. A larger compass with a red north half, and a route sign for *No route*. The smooth movement and the compass need the Pi's update.
+- **Rear view on the Pi's own map:** with *Simple display* on, reverse gear now brings the head unit's picture with the camera and the radar, then the Pi's map again.
+- **Full display and Simple display each have their own pages** on the page board, with a switch between them. The board says which one is on the screen, and Simple display only offers the widgets the Pi can draw.
+- **Simple display closer to the board's preview** (needs the Pi's update): the song's cover beside its title, the date under the clock, *Waze is running* while a navigation app has nothing to say, doors *waiting for car box data* instead of all closed, speed and rev dials on Telemetry, readings in a Measures slot on any page, and the screen's own accent colour.
+- **App copies fill their slot:** Waze or Maps on the second screen gets a slot of its own shape, without black bars, and the gaps between widgets are even.
+- **The Pi in the Head unit monitor tile:** its processor load, temperature, clock and memory, with a warning when it is under-powered, too hot or held back. An older Pi shows its temperature only.
+- **Brightness lands on the level you set**, not one or two steps off. After the Pi starts, the first change takes a few seconds longer.
+- The Pi's board uses Dashwheel's language even when the head unit is set to another one.
+- Fix: Home and the screen-off button work normally while the media keys turn the second screen's pages.
+
+## Earlier (2026-10-10 / 11)
 
 - **3D map seen from behind the car:** the map the Pi draws itself now follows the car like a navigation app: tilted, turning with the road, the camera just behind and above a raised arrow with its shadow, the route lying on the road and fading into the distance. **Buildings stand up in 3D** from MapTiler's building heights (same key as the tiles). Driven once in the car on 2026-10-10.
 - **Smooth:** drawn more than twice as fast, at an even pace while driving; only the map is redrawn as the car moves; a parked car's wandering GPS no longer moves it, so the Pi stays nearly idle when stopped. About 40 map tiles a kilometre, within MapTiler's free allowance.
@@ -23,7 +40,7 @@ Not car-tested yet, unless marked.
 - **Alerts full screen:** a door, belt, tyre or radar alert, a ringing call or a climate change covers the whole second screen while it shows.
 - **Rear view by itself in reverse:** the camera and the radar take over the second screen in reverse gear, and the page comes back after.
 - **A cable instead of Wi-Fi:** a USB Ethernet adapter on the head unit and a cable to the Pi's Ethernet port. Nothing to set up.
-- **Board health:** Settings says when the Pi is under-powered, hot or slowed down, and a slow Pi gets a lighter picture.
+- **Board health:** Settings says when the Pi is under-powered, hot or slowed down.
 - **Steadier link:** on a weak Wi-Fi the picture settles instead of going soft and sharp, a lost link is noticed within seconds, and the Pi no longer hops between Wi-Fi access points while a head unit is linked.
 - **Right time and language:** the Pi takes the head unit's time and time zone, and speaks Dashwheel's language, its own lines included.
 - **Program version** in Settings, with a warning when the card is older or newer than the app.
@@ -97,7 +114,7 @@ Details, and the install by hand for an RCA monitor or ignition sense: [[Second 
 
 | Need | Why |
 |---|---|
-| The phone's **hotspot**, with the head unit and the Pi both on it, **or a cable** | Same network as the [[Phone Link and Companion]]. A USB Ethernet adapter on the head unit, cabled to the Pi's Ethernet port, works too, with nothing to set up |
+| The phone's **hotspot**, with the head unit and the Pi both on it, **or a cable** | Same network as the [[Phone Link and Companion]]. A USB Ethernet adapter on the head unit, cabled to the Pi's Ethernet port, works too, with nothing to set up, and is used first when it's there |
 | **Dashwheel Companion** on the phone (or a USB stick) | Pairing: the phone scans the Pi's QR code and passes it to the head unit |
 | A **hardware H.264 encoder** free on the head unit | For the full picture, with *Simple display* off; otherwise the Pi draws the pages itself from the readings |
 | **Root shell** on the head unit, Android 10 or 11 | Only for *An app* mode (the app's window is moved to the streamed display with `am display move-stack`, which Android 12 removed). The cluster works without root. See [[Root and PMPatch3]] |
@@ -112,7 +129,8 @@ Details, and the install by hand for an RCA monitor or ignition sense: [[Second 
 - A Pi that is under-powered or hot slows down whatever the Wi-Fi does: use a good 5 V supply and give it air.
 - Apps that block screen capture (streaming video with DRM, banking) show black.
 - Video apps wait until the car stops, unless the screen is marked as a rear-seat screen.
-- The rear view and app copies need the full picture: *Simple display* off.
+- App copies need the full picture: *Simple display* off. The rear view switches to the full picture by itself in reverse.
+- The head unit and the Pi are updated apart: some changes only show once the Pi's card is updated too.
 - The route of a trip typed into Maps or Waze themselves depends on reading their route preview: a layout the reader doesn't know yet shows the car and the next turn without the line (the unit log says what was read).
 - Waze's next turn is read from its screen or its tile's picture; on the test unit Google Maps' turns are confirmed, Waze's not yet.
 - One Pi per head unit for now.

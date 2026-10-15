@@ -28,7 +28,7 @@ The phone scans the car's **registration document** (French *carte grise*): Comp
 
 ## Servicing planner
 
-Settings → Car → **Servicing**. Type the mileage once; it then follows the kilometres driven (OBD or CAN box). Intervals come from the AI's plan for your car; reminders are spoken in the start-up briefing when an item is *soon* (1000 km / 30 days) or *due*.
+Settings → Car → **Servicing**. Type the mileage once; it then follows the kilometres driven: OBD or the CAN box, else the **GPS**, which also takes over when OBD drops out mid-drive. GPS reads slightly less than the odometer, so type the real figure now and then (at a service, for example). Items keep their order while the sheet is open, so typing a mileage never jumps to another item. Intervals come from the AI's plan for your car; reminders are spoken in the start-up briefing when an item is *soon* (1000 km / 30 days) or *due*.
 
 ## LPG tank
 
@@ -41,8 +41,11 @@ For cars with a second, LPG tank, whose level the car's gauge doesn't know. Sett
 
 **Status:** emulator-tested, new on 2026-10-07.
 
-## Fuel prices (France)
+## Fuel prices (France, Germany)
 
-The **Fuel prices** tile lists the cheapest stations within 15 km for your fuel, from the government's free open data. Tap one to navigate there.
+The **Fuel prices** tile lists the cheapest stations within 15 km for your fuel. Tap one to navigate there. The feed follows the country you are in:
+
+- **France:** the government's free open data, no key.
+- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → System → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
 
 **Status:** emulator-tested; thresholds are first guesses, tuned as the car gives feedback.

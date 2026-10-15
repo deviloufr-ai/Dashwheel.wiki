@@ -17,7 +17,7 @@ New on 2026-10-07, experimental. The card is rebuilt after each change to the se
 Each card makes its own pairing code at its first start, and turns read-only by itself once paired, with no internet needed in the car.
 
 - **Wi-Fi:** the Pi saves the networks at its start and clears the password from `wifi.txt`. To add a network later, fill in the lines again. Once the card is read-only, after pairing, the password stays in the file and is read at every start.
-- **Updating:** write the new image to the card. To keep the pairing, first copy the `dashwheel` folder from the card's **bootfs** drive to the computer, then copy it back onto the new card before its first start.
+- **Updating:** some new features need the Pi's own update, not only the app's (the smooth map, the song cover, the new Simple display faces). Write the new image to the card. To keep the pairing, first copy the `dashwheel` folder from the card's **bootfs** drive to the computer, then copy it back onto the new card before its first start.
 - **RCA (composite) monitor or ignition sense:** install by hand instead (below).
 - **SSH**, optional (the card has no login): put an empty file named `ssh` and a `userconf.txt` on **bootfs**. `userconf.txt` holds one line: `name:` followed by the output of `openssl passwd -6`.
 
@@ -102,32 +102,34 @@ If no head unit links for 3 minutes, the pairing code shows again.
 | **Alerts full screen** | On by default: a door, belt, tyre or radar alert, a ringing call or a climate change covers the whole second screen while it shows, in the dashboard's look |
 | **Simple display** | On: the Pi draws the pages itself, with the speed, fuel and alerts, using almost no Wi-Fi. Off: the head unit sends the full display, with widgets, Maps and the rear camera. It replaces *Sharp picture*, shown the other way round |
 | **Design** (Simple display on) | **Cards**: the speed in a ring, the readings in cards. **Dials**: round gauges with needles. **Large**: one big number. **Retro**: an amber digital dash, LCD by day. Coolant shows blue while cold, amber when warm, red when hot; low fuel turns amber |
-| **Page board** | Lay out each page: *One*, *Big + 1*, *Big + 2*, *Halves*, *Three* or *Four*. The pages sit beside the live preview, above it on a narrow upright screen. Tap a widget on the preview to swap it (including the **3D map** or **an app from a dashboard tile**, such as Google Maps), then pick its design. The second screen turns to the page you edit. *Reset to the original page* resets it. With *Simple display* on, the Pi draws the page itself with the widgets it knows: speed, clock, fuel, range, engine, media, directions, readings, doors and the map; a slot holding a copy of Maps or Waze shows the Pi's own map |
+| **Page board** | A **Full display / Simple display** switch at the top: each keeps its own layout for every page, and the board says which one is on the screen now. Lay out each page: *One*, *Big + 1*, *Big + 2*, *Halves*, *Three* or *Four*. The pages sit beside the live preview, above it on a narrow upright screen. Tap a widget on the preview to swap it (including the **3D map** or **an app from a dashboard tile**, such as Google Maps), then pick its design. The second screen turns to the page you edit. *Reset to the original page* resets it. With *Simple display* on, the Pi draws the page itself, and the board only offers the widgets it knows: speed, clock, fuel, range, engine, media, directions, readings, doors and the map; a slot holding a copy of Maps or Waze shows the Pi's own map. With it off, an app copy gets a slot of its own shape, so it fills it without black bars |
 | **App on the screen** | The app shown in *An app* mode |
 | **Rear-seat screen** | The driver can't see it: video apps may play while driving |
 | **Turn the picture upside down** | For a screen mounted the other way up; the Pi turns everything, its logo included, in the display hardware |
-| **Brightness by day / Brightness at night** | A backlight level for each. Day and night follow **Settings → Look → Day and night**. Shown once a Pi wired to the monitor's brightness buttons has linked; also the *Pi screen brightness* widget |
+| **Brightness by day / Brightness at night** | A backlight level for each, shown on the screen exactly as set. Day and night follow **Settings → Look → Day and night**. Shown once a Pi wired to the monitor's brightness buttons has linked; also the *Pi screen brightness* widget. Right after the Pi starts, the first change takes a few seconds longer |
 | **Picture height** | 480, 720 or 1080; lower is lighter on the phone's Wi-Fi |
 | **Steering-wheel keys** | *Learn a key*: press the wheel button that should turn the cluster's page. *Forget the keys* clears them |
 | **Media keys turn pages** | A long press on next / previous turns the cluster's page |
 | **Swipe the bar to turn pages** | A sideways swipe on the launcher's bar turns the cluster's page |
 | **Import a pairing file** | `pairing.txt` from a USB stick |
 
-The status line says what's happening: *Looking for the second screen*, *Connected to …* with the screen's size and its program version, *Streaming the picture · N kbit/s*, or *Sending readings; the screen draws the cluster*. It also warns when:
+The status line says what's happening: *Looking for the second screen*, *Connected to …* with the screen's size and its program version, ending with *by cable* or *over Wi-Fi*, *Streaming the picture · N kbit/s*, or *Sending readings; the screen draws the cluster*. It also warns when:
 
 - the Pi is **under-powered**, **hot** or **slowed down by its firmware**: no Wi-Fi setting fixes that, see [power](Second-Screen-Hardware-and-Wiring#power-from-the-head-units-wiring-not-its-usb);
-- *Lighter picture: the screen could not keep up*: a slow Pi gets fewer frames, then a smaller picture;
+- *Lighter picture: the screen could not keep up*: a slow Pi gets fewer frames a second, then a smaller picture, rather than a blurrier one;
 - the screen's program is **older or newer** than the app: write a new card, or update Dashwheel.
+
+The **Head unit monitor** tile also shows the Pi while it is linked: its processor load, temperature, clock and memory, with a warning when it is under-powered, too hot or held back. An older Pi shows its temperature only until it is updated.
 
 For keys to work while another app is in front, Dashwheel's **accessibility service** must be on. If it was on before this feature arrived, turn it off and on again: Android grants key filtering only when the service is switched on.
 
-The Pi shows the head unit's time and time zone, and its own lines (waiting, no signal, the pairing hint) in Dashwheel's language.
+The Pi shows the head unit's time and time zone, and its board and its own lines (waiting, no signal, the pairing hint) in Dashwheel's language, even when the head unit is set to another one.
 
 ### Rear view on the second screen
 
 **Settings → Car → Reverse view → Second screen**: Off, *Camera and radar* (the default), *Camera* or *Radar*. It shows once a second screen is paired. In reverse gear the second screen switches to it by itself, and back to its page after. Not car-tested yet.
 
-- It needs *Simple display* off.
+- With *Simple display* on, the head unit sends its picture in reverse, and the Pi goes back to its own pages once out of reverse.
 - The camera needs Dashwheel's reverse view on with **Camera picture** set to **Dashwheel**; until then the second screen shows the radar.
 
 ## 5. Settings file on the Pi
@@ -152,7 +154,7 @@ name=Dashwheel display        # the name the head unit shows
 
 The Wi-Fi networks go in `dashwheel/wifi.txt` next to it (see [the ready-made card](#1-the-ready-made-card)).
 
-**Brightness buttons:** most 7" HDMI boards have a keypad with brightness + / -. Wire each button to a Pi GPIO through a divider (the buttons sit at about 4.6 V: 220 Ω from the button, 14.7 kΩ to ground) and set the two GPIOs above. The head unit then presses them to reach its day and night levels.
+**Brightness buttons:** most 7" HDMI boards have a keypad with brightness + / -. Wire each button to a Pi GPIO through a divider (the buttons sit at about 4.6 V: 220 Ω from the button, 14.7 kΩ to ground) and set the two GPIOs above. The head unit then presses them to reach its day and night levels. The panel in the project car (CUQI RPM-01, JRP7003 board) uses GPIO17 for + and GPIO23 for −, so its card has `brightness_down_gpio=23`.
 
 **Your own start-up logo:** put a PNG named `splash.png` in `dashwheel/` on the boot partition (transparent background, about 300 to 600 px wide), then run the installer again. It shows from power-up until the first picture, and while the Pi waits for the head unit.
 
@@ -167,6 +169,8 @@ With **Simple display** on, a **Map** slot on the page board makes the Pi draw a
 - **Zoom:** `map_zoom=16` by default (streets); 15 shows a town, 17 every house.
 - **Route line:** from the in-app navigation. With Google Maps or Waze, Dashwheel works out the same route itself and draws a new one when the car leaves it: for a trip it started (a favourite, the agenda, the phone, a voice request), and for one typed into Maps or Waze, whose destination is read off their route preview (Waze with root: from its own files).
 - **3D or flat** (Settings → Connections → Second screen → *Map*): *3D behind the car* (tilted, turning with the road, buildings in 3D from MapTiler's heights) or *Flat* (north up), with tilt, distance and buildings. About 40 tiles a kilometre.
+- **Moving car:** the car glides with each GPS fix instead of surging once a second, and carries on for up to 2.5 s when a fix is late. While guiding, the arrow stays on the road, round bends too; off the route it is where the GPS says. A parked car faces the right way, also when reversed into its space and after a restart. The compass has a red north half with an N, and *No route* shows a route sign. The smooth movement and the compass need the Pi's update.
+- **In reverse:** the head unit's rear view with the camera and the radar takes over, then the map comes back.
 
 ## Troubleshooting
 
@@ -174,7 +178,8 @@ With **Simple display** on, a **Map** slot on the page board makes the Pi draw a
 |---|---|
 | Nothing on the monitor | `journalctl -u dashwheel-display -f`. Check `cat /sys/class/drm/card*-HDMI-A-1/modes` lists a size (the first line is used) |
 | *Looking for the second screen* forever | Both devices on the hotspot? At home the head unit stays on the house Wi-Fi: pick the hotspot on it too. Did you add the hotspot with `wifi.txt` or `add-wifi.sh`? Some phones isolate hotspot clients ("client isolation" / "AP isolation"): turn it off. Check `avahi-browse -rt _dashwheel-display._tcp` from another Linux machine. Or use a [cable](Second-Screen-Hardware-and-Wiring#cable-from-the-head-unit) |
-| Stuttering video | First look at the head unit's second-screen settings: an under-powered or hot Pi is the usual cause, and no Wi-Fi setting fixes it. Then the Wi-Fi: use a cable, 5 GHz on a 3B+, a lower picture height, or turn *Simple display* on |
+| Stuttering video, or the picture seconds behind | Update the Pi first: an older card fell behind and froze every few seconds. Then look at the head unit's second-screen settings: an under-powered or hot Pi is the usual cause, and no Wi-Fi setting fixes it. Then the Wi-Fi: use a cable, 5 GHz on a 3B+, a lower picture height, or turn *Simple display* on |
+| Still *over Wi-Fi* with the cable in | Check the adapter is in the head unit's USB port and the cable in the Pi's Ethernet port. The link moves onto the cable by itself once the cable answers |
 | Random reboots / lightning bolt | Undervoltage: `vcgencmd get_throttled` must be `0x0`. Better converter, shorter thicker cable |
 | Wrong time on the screen | The head unit sends its time and time zone at each link. An older head unit sends no zone: set it on the Pi with `sudo timedatectl set-timezone Europe/Paris` |
 | *The screen's program is older than this app* | Write the newest card image, or run the installer again |

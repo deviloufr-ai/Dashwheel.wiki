@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| [[Installation and Updates]] | Installing the APKs, first-run setup, the tour of the basics, updates from GitHub |
+| [[Installation and Updates]] | Installing the APKs, first-run setup, the tour of the basics, beta and stable updates, crash and compatibility reports |
 | [[Second Screen (Raspberry Pi) ‐ experimental]] | **A Raspberry Pi drives a second monitor in the car**: a cluster or an app streamed from the head unit |
 | [[Root and PMPatch3]] | **What works with and without root, with or without PMPatch3** |
 | [[Tested Hardware]] | Head units, car, adapters, phones and Pi parts actually tried |
@@ -20,12 +20,12 @@
 
 **The dashboard**
 - [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates you try on your own screen, **Moments** (Home follows the drive), side rail and tabs, upright screens
-- [[Widgets and Designs]]: 45+ widgets (the *Now* tile, drive history...), 60+ designs
-- [[Themes and Skins]]: 14+ themes, eleven whole-design skins (Panorama, after the C4 Picasso's cabin), day and night by the car, the sun or set times
+- [[Widgets and Designs]]: 45+ widgets (the *Now* tile, Car problems on your car's picture, drive history...), 60+ designs
+- [[Themes and Skins]]: 14+ themes, whole-design skins (Panorama, after the C4 Picasso's cabin) plus twelve new looks from Liquid to Paper, each arranging Home its own way, day and night by the car, the sun or set times
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
 
 **The car**
-- [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, the head unit's own car data, gear
+- [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, your own readings, the head unit's own car data, the trip computer and every warning of a Peugeot, Citroën or DS
 - [[AI Mechanic and Gemini]]: fault codes explained, start-up briefing, Gemini Live, the assistant that knows the car
 - [[Car Care and Servicing]]: car profile, registration scan, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
 - [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
@@ -33,15 +33,15 @@
 
 **On the road**
 - [[Navigation and Directions]]: the built-in map, Google Maps / Waze next turn, Maps inside a tile
-- [[Hands-Free and Steering Wheel]]: spoken alerts with one switch each, steering-wheel button map, volume that follows speed, Dashwheel's own volume bar
+- [[Hands-Free and Steering Wheel]]: spoken alerts with one switch each, steering-wheel button map, volume that follows speed, Dashwheel's own volume bar, Tasker and other automation apps
 - [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
 
 **Phone and screens**
-- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone
+- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards
 - [[Second Screen (Raspberry Pi) ‐ experimental]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**
-- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (nine languages, Russian included)
+- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (ten languages, Russian and Hungarian included)
 - [[Building from Source]]: toolchain, CI, release signing
 
 ## Status labels

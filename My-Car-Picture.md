@@ -1,6 +1,6 @@
 # My car picture
 
-> **Status: experimental.** Pictures: emulator-tested. Car problems in 3D: tested on the head unit (K706).
+> **Status: experimental.** Pictures: emulator-tested. Car problems in 3D: tested on the head unit (K706). Doors and bonnet opening: new on 2026-10-14.
 
 Use **your own car** instead of the drawn one in the *Tyre map*, *Car outline*, *My car* and *Doors* tiles, the door alert, the parking radar, the [[Reverse View]] and the *Car problems* card. With a 3D model, the *Car problems* card shows your car **live in 3D**.
 
@@ -9,12 +9,26 @@ Use **your own car** instead of the drawn one in the *Tyre map*, *Car outline*, 
 | From | How | You get |
 |---|---|---|
 | **3 photos on the phone** (recommended) | Companion → Car → *Make it from 3 photos*: side, front, back. Optional 4th: **from above**, drawn by the Gemini app from your photos (*Draw the view from above in Gemini*). Optional 5th: **doors open**, so open doors, tailgate and bonnet light up exactly. Then *Send to the car* | Pictures |
-| **A 3D model on the phone** | Companion → Car → Car picture → *From a 3D model*: pick your car as a `.glb` file (a free download of your model, or your own). The phone draws every view, finds the wheels and lamps, and sends a light copy of the model too. *Nose the wrong way? Turn it around* if it guessed wrong | Pictures + **live 3D** |
+| **A 3D model on the phone** | Companion → Car → Car picture → *From a 3D model*: pick your car as a `.glb` file (a free download of your model, or your own) or a `.dwcar` car pack. *Choose a file* takes a `.glb` too and opens it here. The phone draws every view, finds the wheels and lamps, and sends a light copy of the model too. *Nose the wrong way? Turn it around* if it guessed wrong | Pictures + **live 3D** |
 | **Photos on a USB stick** | Settings → Car → Car picture → *3 photos* on the head unit | Pictures |
 | **A picture file** | *Pick a file*: a PNG with transparency, or a cut-out on a flat background. *Rear* and *Front* add the ends one by one | Pictures |
-| **A 3D model in Blender** (most control) | `tools/mycar/bake_car.py` renders a Blender model into a `.dwcar` pack (side, top, ¾, rear and front views, door / tailgate parts); `--live model.glb` adds the live 3D copy. Pick the pack on the head unit or send it from the phone | Pictures + **live 3D** with opening doors |
+| **A 3D model in Blender** (most control) | `tools/mycar/bake_car.py` renders a Blender model into a `.dwcar` pack (side, top, ¾, rear and front views, door / tailgate parts) and finds the tail lamps and headlights on it; `--live model.glb` adds the live 3D copy, `--keep-world` keeps the model's own sky and lighting. Open the pack in the phone app to have the parts opening drawn, or pick it on the head unit | Pictures + **live 3D** with opening doors |
 
 Tip: cut the car out with the Gemini or Photos app first (flat background); Dashwheel keys the background out.
+
+**From a 3D model, more:**
+- A 3D model picked on the head unit in My car says to open it in the phone app, where it is made into your car.
+- Models saved **z up**, as Blender saves them unless told otherwise, stand on their wheels: the phone works out the length, width and up from the car's shape. A ground plane under the model is left out.
+- Models up to 64 MB. Turning the nose round is done in memory, so a big model no longer closes the app; when a model is too big to turn on this phone, the app says so and keeps the car as it was. *Drawing your car* shows while it is redrawn.
+- A pack made from a 3D model comes with its **rear and front views**, so a dead bulb is marked on the lamp itself. Importing a new car picture keeps the rear and front photos you added when the new one has none of its own.
+
+## Doors, tailgate and bonnet opening
+
+- **Drawn from your model:** with a model whose parts hang from hinges (`Hinge_door_fl` … `Hinge_door_rr`, `Hinge_tailgate`, `Hinge_bonnet`), *From a 3D model* also draws each part opening, seen from above: the car without it, then the part in 8 steps from shut to open. They go in the pack as small pictures, about 160 KB for a C4 Picasso. The door alert plays them as a part opens and shuts, in every design and car style, in the warning colour.
+- **The bonnet lifts** out of your car's own picture on its hinge at the windscreen, uncovering a dark engine bay, when the pack has no frames or picture of it open. This is in every door alert design and on the Motorsport look's car.
+- **In 3D:** the door alert's side panel and full screen show your car in 3D for a part open that has no frames, when the model has those hinges. The camera turns to what is open and the part swings open, glowing in the warning colour.
+
+See [[Alerts and ROM Pop-ups]].
 
 ## Car problems in 3D
 
