@@ -3,6 +3,7 @@
 **Getting started**
 - [[Installation and Updates]]
 - [[Root and PMPatch3]]
+- [[Supported Head Units]]
 - [[Tested Hardware]]
 - [[Troubleshooting]]
 

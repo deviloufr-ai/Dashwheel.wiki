@@ -21,7 +21,7 @@ Settings → Driving → **Steering wheel buttons** opens a button map:
 - Place buttons (left / right of the wheel, behind it, beside the screen) and give each one an action: next / previous dashboard, Gemini Live, media, voice, mute, the second screen's next page, *LPG tank full*, *LPG or petrol*…
 - Buttons that send nothing to apps: add them by hand and *Listen for it*. Dashwheel listens on several layers (Android keys, the unit's key service, raw input and CAN with root) and keeps the best one.
 
-**Status:** emulator-tested; some K706 buttons don't reach apps at all.
+**Status:** emulator-tested. On the reference K706 + C4 Picasso (Raise CAN box set to Citroen Quatre 08-16), every button on the right spoke reaches the unit; on the left spoke only Voice and Phone do, and both become the same phone key. The cruise control and the ✦ ★ ⟳ buttons never leave the CAN box. If buttons are missing on your car, try another car model in the unit's CAN settings: see [[Supported Head Units]].
 
 - **Back** from the wheel goes to the app in the tile you touched last, for two minutes: see [Apps on the Dashboard](Apps-on-the-Dashboard#waze-and-other-apps-inside-a-tile).
 - Keys pass through Dashwheel's accessibility service only while something needs them (a button being learned, the second screen's page keys, an app in a tile, wheel buttons the unit's key service doesn't deliver). Before 2026-10-10 the K706 saw each key twice, and its **screen-off key** turned the screen straight back on; it works again. Since 2026-10-14 Home and the screen-off key also behave after you tapped inside an app in a tile, and Home no longer acts like a long press while the media keys turn the second screen's pages.

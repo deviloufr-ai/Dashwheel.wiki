@@ -18,7 +18,7 @@ Dashwheel is developed on **one real car and one real head unit**, plus emulator
 | HeadUnit_K706 emulator profile (API 29, 1280×720) | Used for UI work. MapLibre's GL tiles crash on the emulator, so map tiles are tested in the car | Emulator |
 | Tablet API 29 emulator, phone emulators | Upright layouts, phone screens, Canvas tabs | Emulator |
 | Units with no root at all | Shizuku (GitHub edition) gives the shell features without root since 2026-10-15; see [[Root and PMPatch3]] | Emulator start-up only, not tried with Shizuku installed yet |
-| Other FYT / QF units, upright "Tesla-style" units | Should work (Android 10+, landscape or portrait; Android 12+ handled since 2026-10-15). ROM-specific features (boot logo, pop-up takeover, CAN box data, reverse camera) are **only enabled on QF firmware** and stay hidden elsewhere | Not tested |
+| Other units: FYT, Microntek, Topway, Reglink, Allwinner, Nowadays, upright "Tesla-style" units | Dashwheel finds the firmware family at start (since 2026-10-16) and uses what each one offers; QF-only features (boot logo, pop-up takeover, reverse camera) stay hidden elsewhere. Per family: [[Supported Head Units]] | Not tested: reports welcome |
 
 ### K706 firmware specifics that Dashwheel uses
 
@@ -30,7 +30,7 @@ Dashwheel is developed on **one real car and one real head unit**, plus emulator
 | Unit MCU service (`mcu_service`), no root needed | Doors, fuel and range, supply voltage, headlights, RDS station name and radio text | Car-tested |
 | USB TPMS receiver (CH340 chip, `com.syt.tmps`) | Left alone: Dashwheel no longer takes it for an OBD cable (fixed 2026-10-12) | Car-tested |
 | `com.qf.backcar` + **AHD 1080p** reversing camera (camera id 1, tp9950 switch) | Dashwheel's own reverse view, camera takeover | Car-tested |
-| Unit key service (`util_service`) | Steering-wheel and panel keys | Car-tested, some buttons still missing |
+| Unit key service (`util_service`) | Steering-wheel and panel keys | Car-tested: every right-spoke button arrives; on the left only Voice and Phone (both the phone key), the cruise and ✦ ★ ⟳ buttons are never sent by the CAN box (recorded 2026-10-17) |
 | `/great/bootanimation.zip`, logo partition | [[Boot Logo]] | Emulator / scripts only |
 | `sys.freeform.fullscreen` | Hiding the unit's top bar over windows (opt-in) | Mixed: misplaced windows on one unit, so off by default |
 
@@ -39,7 +39,7 @@ Dashwheel is developed on **one real car and one real head unit**, plus emulator
 | Car | Details | Status |
 |---|---|---|
 | **Citroën C4 Picasso 2011**, 1.6 HDi 110 (DV6TED4), BMP6 robotised gearbox, Exclusive trim | CAN diagnostics (ISO 15765, 11-bit), engine ECU 7E0/7E8, gearbox also answers broadcasts; DPF with Eolys additive; electric parking brake; rear parking sensors | **Daily use** |
-| CAN box in the head unit's harness | Set to a C4-family profile in the unit's factory menu | Car-tested |
+| Raise CAN box in the head unit's harness (RZC protocol) | Set to Citroen / Quatre / 08-16 in the unit's CAN settings (was C4L 13-Newest) | Car-tested |
 
 Any OBD-II car should give the generic readings (speed, revs, temperatures, load, voltage, fault codes). Car-specific extras (fuel level from the CAN box, DPF advanced readings, gear estimation table) are tuned for this car.
 
