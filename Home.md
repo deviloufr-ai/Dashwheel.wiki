@@ -13,6 +13,7 @@
 | [[Installation and Updates]] | Installing the APKs, first-run setup, the tour of the basics, beta and stable updates, crash and compatibility reports |
 | [[Second Screen (Raspberry Pi) ‐ experimental]] | **A Raspberry Pi drives a second monitor in the car**: a cluster or an app streamed from the head unit |
 | [[Root and PMPatch3]] | **What works with and without root, with or without PMPatch3** |
+| [[How to Root Your Head Unit]] | Simple steps to put Magisk on a head unit |
 | [[Supported Head Units]] | **Will it work on my unit?** QF, FYT, Microntek, Topway, Reglink, Allwinner, Nowadays: what Dashwheel uses on each |
 | [[Tested Hardware]] | Head units, car, adapters, phones and Pi parts actually tried |
 | [[Troubleshooting]] | When something doesn't show up |

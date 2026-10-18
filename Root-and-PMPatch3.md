@@ -11,7 +11,7 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | **1. No root** | A normal app install | Install the APK |
 | **1b. One-time grant** | `WRITE_SECURE_SETTINGS` granted once from a computer, no root needed | `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS` (Settings → Pop-ups shows the command when it would help; the Play edition's package is `com.dashwheel.app`) |
 | **1c. Shizuku** (GitHub edition) | The [Shizuku](https://shizuku.rikka.app/) app gives Dashwheel a shell without root | Settings → System → More tools → *Shizuku*: get the app, start it, allow Dashwheel in it. It also grants the level 1b permission once, which stays after Shizuku stops. **Status:** new on 2026-10-15, not tried with Shizuku installed yet |
-| **2. Root shell** | Magisk `su`, **or** the head unit's own internal root ADB (the K706 has one on port 9876, no Magisk needed) | Magisk, or nothing to do on a K706 |
+| **2. Root shell** | Magisk `su`, **or** the head unit's own internal root ADB (the K706 has one on port 9876, no Magisk needed) | Magisk ([[How to Root Your Head Unit]]), or nothing to do on a K706 |
 | **3. Root + PMPatch3** | Magisk (24+, **Zygisk on**) with the [PMPatch3](https://github.com/vova7878-modules/PMPatch) module: Android grants Dashwheel the firmware's system permissions (`INTERNAL_SYSTEM_WINDOW`, `INJECT_EVENTS`…) | Settings → System → Unit tools → *Google Maps inside a tile* downloads, checks and installs it; then **reboot**. That row should then say *Set up* |
 
 > **PMPatch3 trade-off:** it makes Android skip signature checks for system permissions, so *any* app on the unit could claim them. Install only apps you trust.

@@ -3,6 +3,7 @@
 **Getting started**
 - [[Installation and Updates]]
 - [[Root and PMPatch3]]
+- [[How to Root Your Head Unit]]
 - [[Supported Head Units]]
 - [[Tested Hardware]]
 - [[Troubleshooting]]
