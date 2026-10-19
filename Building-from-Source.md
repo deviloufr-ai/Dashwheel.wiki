@@ -58,7 +58,7 @@ Dashwheel/
 │       │   ├── MapLibrePanel.kt                   # In-app MapLibre GL navigator (free, no API key)
 │       │   ├── DirectionsTile.kt / NavDirections.kt # Google Maps/Waze turn-by-turn via notification parsing
 │       │   ├── ObdBluetoothManager.kt / ObdParser.kt / ObdCodes.kt # ELM327 link, pure reply decoding, DTC table
-│       │   ├── McuReader.kt                       # Rooted CANbox reader: doors, learned fuel mapping
+│       │   ├── McuReader.kt                       # QF CANbox reader (MCU service, else root logcat): doors, learned fuel mapping
 │       │   ├── TelemetryTiles.kt / VehicleTiles.kt / DriveTiles.kt # OBD/CANbox/driving-instrument cards
 │       │   ├── CarMediaController.kt / MediaTile.kt # MediaSessionManager bridge + media card
 │       │   ├── MediaNotificationListenerService.kt  # Shared listener: media + directions + notifications
@@ -101,7 +101,7 @@ graph TB
 
     F --> L[NavDirections: parses Maps/Waze notification]
     G --> M[ObdBluetoothManager: ELM327 RFCOMM]
-    G --> N[McuReader: rooted CANbox log tail]
+    G --> N[McuReader: QF MCU service or root log tail]
     J --> O[MediaSessionManager]
     L --> P[MediaNotificationListenerService]
     O --> P

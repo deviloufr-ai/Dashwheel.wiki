@@ -49,6 +49,7 @@ Doors, bonnet, tailgate, fuel level, lights, mileage, trip and consumption, rang
 - **Outside temperature** comes from the car's own sensor, without internet, and replaces the weather's temperature wherever one is shown; there is an *Outside* bar readout too.
 - **Radio:** the station's RDS name and radio text reach the radio tile even with the radio screen closed.
 - Without the MCU feed, doors and car status need the one-time `WRITE_SECURE_SETTINGS` grant or root. See [[Root and PMPatch3]].
+- **FYT units need no root at all:** Dashwheel binds the firmware's own CAN service (`com.syu.ms`), as any app may. Speed and revs come from it, the doors and other signals from what you teach in the Signal Finder, and the CAN monitor lists its codes live. Waiting for testers.
 - The fuel level can be **learnt** for cars whose OBD reports none.
 - The ignition signal drives OBD reconnects, the start-up briefing and saving the parking spot.
 
