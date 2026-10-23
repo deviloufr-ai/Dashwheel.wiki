@@ -22,7 +22,11 @@ Settings → **Look** → *Dashboard theme*. Every theme has a light and a dark 
 
 The second screen's brightness follows the same choice. **Status:** emulator-tested, new on 2026-10-09 (fixes a dashboard that stayed dark at midday on units whose night signal never turns off).
 
-**Bar size** (Settings → Look → *Bottom bar*): Normal, Large or Larger, for every look. A long press on the bar gets there too.
+**Bar size** (Settings → Dashboard → *Bottom bar*): Normal, Large or Larger, for every look. A long press on the bar gets there too.
+
+## Start-up animation
+
+Dashwheel starts with a full-screen animation until the apps are in their tiles, instead of a frozen picture of the dashboard. Settings → Look → **Start-up animation**: *Welcome lights* (the default), *Assemble* (lists your tiles' apps as they come in), *Ignition*, *Night road*, *Blueprint* (draws your own Home tiles before opening onto the dashboard) and *Aurora*; tap one to see it full screen. *Still picture* keeps the old way. **Status:** new on 2026-10-22, emulator only.
 
 ## Themes
 

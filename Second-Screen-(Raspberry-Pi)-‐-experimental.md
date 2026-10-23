@@ -6,7 +6,7 @@
 
 Some of these need **the Pi's own update** too: write the newest card, see [Updating](Second-Screen-Setup-and-Pairing#1-the-ready-made-card).
 
-- **Over the cable first:** a Pi cabled to the head unit through a USB Ethernet adapter is reached over the cable, tried before Wi-Fi, and a link made over Wi-Fi moves onto the cable as soon as it answers. **Settings → Connections → Second screen** says *by cable* or *over Wi-Fi*. Car-tested with the K706.
+- **Over the cable first:** a Pi cabled to the head unit through a USB Ethernet adapter is reached over the cable, tried before Wi-Fi, and a link made over Wi-Fi moves onto the cable as soon as it answers. **Settings → Phone and screens → Second screen** says *by cable* or *over Wi-Fi*. Car-tested with the K706.
 - **No more delay or freezes:** apps shown on the Pi (Waze, YouTube Music) are no longer 3 to 4 seconds behind, and the picture no longer freezes every few seconds. When the head unit sends more frames than the Pi's screen can show, the Pi skips the extra ones. Car-tested.
 - **A slow Pi stays sharp:** frames the Pi can't decode in time no longer count as network losses, so the head unit sends fewer frames a second instead of a blurrier picture.
 - **Smoother map:** the car glides on the second screen's map instead of surging once a second, carries on for up to 2.5 s when a GPS fix is late, and the arrow stays on the road while guiding, round bends included. A parked car faces the right way, also when reversed into its space, and after a restart. A larger compass with a red north half, and a route sign for *No route*. The smooth movement and the compass need the Pi's update.
@@ -23,7 +23,7 @@ Some of these need **the Pi's own update** too: write the newest card, see [Upda
 
 - **3D map seen from behind the car:** the map the Pi draws itself now follows the car like a navigation app: tilted, turning with the road, the camera just behind and above a raised arrow with its shadow, the route lying on the road and fading into the distance. **Buildings stand up in 3D** from MapTiler's building heights (same key as the tiles). Driven once in the car on 2026-10-10.
 - **Smooth:** drawn more than twice as fast, at an even pace while driving; only the map is redrawn as the car moves; a parked car's wandering GPS no longer moves it, so the Pi stays nearly idle when stopped. About 40 map tiles a kilometre, within MapTiler's free allowance.
-- **Settings → Connections → Second screen → Map:** *3D behind the car* or *Flat*, with tilt, distance and buildings.
+- **Settings → Phone and screens → Second screen → Map:** *3D behind the car* or *Flat*, with tilt, distance and buildings.
 - **Route of a trip typed into Google Maps or Waze:** read off their route preview (or, for Waze with root, from Waze's own files), so the line shows for any trip, not only one Dashwheel started. See [Navigation and Directions](Navigation-and-Directions#where-a-trip-typed-into-maps-or-waze-goes).
 - **Waze's turns from a tile:** Waze guiding inside a dashboard tile gives the second screen its next turn, read off the tile's picture.
 - The Pi's log says when it is short of power (it then runs at half speed).
@@ -106,7 +106,7 @@ Many head units, the ROCO K706 (QF001, UIS7862) included, have **no video output
 2. Download the **ready-made card** from the [Second screen card release](https://github.com/deviloufr-ai/Dashwheel/releases/tag/second-screen-image) and write it with **Raspberry Pi Imager** (*Use custom*).
 3. On the card's **bootfs** drive, open `dashwheel/wifi.txt` and type the **phone's hotspot** name and password.
 4. Start the Pi. The monitor shows a **QR code**. Scan it with the **Dashwheel Companion** phone app (*Pair a car*) while the phone is linked to the head unit.
-5. On the head unit: **Settings → Connections → Second screen**, pick *Cluster* or *An app*.
+5. On the head unit: **Settings → Phone and screens → Second screen**, pick *Cluster* or *An app*.
 
 Details, and the install by hand for an RCA monitor or ignition sense: [[Second Screen Setup and Pairing]].
 

@@ -5,7 +5,7 @@ A simple guide to putting **Magisk** on an Android head unit, so Dashwheel can u
 > **Do you need this?** Often not.
 > - Dashwheel works without root. Most people never need it.
 > - **K706 / QF units** already have a root shell (the unit's internal ADB). Dashwheel uses it by itself: windows in tiles, CAN box data, the boot logo and the camera takeover all work **without Magisk**. You only need Magisk for **PMPatch3** (Google Maps *inside* a tile, Maps under the Canvas dashboard).
-> - No root and no internal ADB? Try **Shizuku** first (GitHub edition): Settings → System → More tools → *Shizuku*.
+> - No root and no internal ADB? Try **Shizuku** first (GitHub edition): Settings → Head unit → More tools → *Shizuku*.
 
 > ⚠️ **At your own risk.** Rooting changes the unit's start-up image. If it goes wrong the unit may not start until you reinstall its firmware from a USB stick. **Keep your unit's firmware update file** before you start, and never root while driving. **Status:** written from Magisk's own install method; the developer's K706 runs Magisk, but these exact steps have not been re-run on a fresh unit yet.
 
@@ -64,7 +64,7 @@ How you do steps 1 and 3 depends on your unit.
 ## Then: Zygisk and PMPatch3
 
 1. In Magisk: **Settings → Zygisk** on, then restart the unit.
-2. In Dashwheel: **Settings → System → Unit tools → Google Maps inside a tile**. Dashwheel downloads PMPatch3, checks it and installs it as a Magisk module. Restart once more.
+2. In Dashwheel: **Settings → Head unit → Unit tools → Google Maps inside a tile**. Dashwheel downloads PMPatch3, checks it and installs it as a Magisk module. Restart once more.
 3. The same row should now say **Set up**. Magisk will ask once to give Dashwheel root (**Grant**).
 
 ## If something goes wrong

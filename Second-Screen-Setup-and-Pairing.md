@@ -92,7 +92,7 @@ If no head unit links for 3 minutes, the pairing code shows again.
 
 ## 4. Settings on the head unit
 
-**Settings → Connections → Second screen**:
+**Settings → Phone and screens → Second screen**:
 
 | Setting | Choices |
 |---|---|
@@ -127,7 +127,7 @@ The Pi shows the head unit's time and time zone, and its board and its own lines
 
 ### Rear view on the second screen
 
-**Settings → Car → Reverse view → Second screen**: Off, *Camera and radar* (the default), *Camera* or *Radar*. It shows once a second screen is paired. In reverse gear the second screen switches to it by itself, and back to its page after. Not car-tested yet.
+**Settings → Driving → Reverse view → Second screen**: Off, *Camera and radar* (the default), *Camera* or *Radar*. It shows once a second screen is paired. In reverse gear the second screen switches to it by itself, and back to its page after. Not car-tested yet.
 
 - With *Simple display* on, the head unit sends its picture in reverse, and the Pi goes back to its own pages once out of reverse.
 - The camera needs Dashwheel's reverse view on with **Camera picture** set to **Dashwheel**; until then the second screen shows the radar.
@@ -168,7 +168,7 @@ With **Simple display** on, a **Map** slot on the page board makes the Pi draw a
 - **Cache:** fetched tiles are kept under `tile_cache`. On a read-only card that folder is in memory and empties at each power-up; point it at a USB stick to keep tiles across drives.
 - **Zoom:** `map_zoom=16` by default (streets); 15 shows a town, 17 every house.
 - **Route line:** from the in-app navigation. With Google Maps or Waze, Dashwheel works out the same route itself and draws a new one when the car leaves it: for a trip it started (a favourite, the agenda, the phone, a voice request), and for one typed into Maps or Waze, whose destination is read off their route preview (Waze with root: from its own files).
-- **3D or flat** (Settings → Connections → Second screen → *Map*): *3D behind the car* (tilted, turning with the road, buildings in 3D from MapTiler's heights) or *Flat* (north up), with tilt, distance and buildings. About 40 tiles a kilometre.
+- **3D or flat** (Settings → Phone and screens → Second screen → *Map*): *3D behind the car* (tilted, turning with the road, buildings in 3D from MapTiler's heights) or *Flat* (north up), with tilt, distance and buildings. About 40 tiles a kilometre.
 - **Moving car:** the car glides with each GPS fix instead of surging once a second, and carries on for up to 2.5 s when a fix is late. While guiding, the arrow stays on the road, round bends too; off the route it is where the GPS says. A parked car faces the right way, also when reversed into its space and after a restart. The compass has a red north half with an N, and *No route* shows a route sign. The smooth movement and the compass need the Pi's update.
 - **In reverse:** the head unit's rear view with the camera and the radar takes over, then the map comes back.
 

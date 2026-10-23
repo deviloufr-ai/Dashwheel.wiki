@@ -8,10 +8,10 @@ Dashwheel reads the car two ways: an **ELM327 OBD adapter** (Bluetooth or USB ca
 
 - **Readings:** speed, revs, coolant and intake temperature, throttle, engine load, fuel level, module voltage. Speed and revs are read about every 0.7 s, the rest in turn.
 - **Fault codes:** read and erase (modes 03 / 04 / 07), engine lamp state, a raw-replies view for debugging. Works with CAN cars whose computers all answer a broadcast (headers on or off). Codes are spoken by name, and a fault the car already reported only counts as new again after 3 days unseen or once the codes are erased.
-- **Connects by itself** when the ignition comes on and recovers from drops; it stays connected while the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) shows readings. Turn **Connect by itself** off (Settings → Connections → OBD adapter) to keep the adapter paired but connect only when you tap OBD in the bar.
+- **Connects by itself** when the ignition comes on and recovers from drops; it stays connected while the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) shows readings. Turn **Connect by itself** off (Settings → Diagnostics → OBD adapter) to keep the adapter paired but connect only when you tap OBD in the bar.
 - **Leaves CarPlay and Android Auto alone:** while either starts, and for 45 s after it connects, Dashwheel doesn't call the adapter.
-- **My readings:** Settings → Car → **My readings**: type any OBD request with the formula that turns its answer into a value, and *Test* shows the car's raw answer and the result. Readings can use the others by name (speed, rpm, coolant, load, LPG level, your own) with + - * /, min, max, abs, round, if and comparisons. **Running totals** add a value up over time, so litres an hour become litres used, each with a Reset. The **My readings** tile shows them; *Add examples* sets up LPG use from the air flow. Only read requests and safe diagnostic sessions are accepted: nothing can write to the car or clear codes. **Status:** emulator only.
-- **Advanced readings (experimental):** Settings → System → Lab → *Advanced readings* tries standard PIDs, then requests proposed by the AI for your car (e.g. DPF soot load), keeping only those that answer plausibly and steadily.
+- **My readings:** Settings → Diagnostics → **My readings**: type any OBD request with the formula that turns its answer into a value, and *Test* shows the car's raw answer and the result. Readings can use the others by name (speed, rpm, coolant, load, LPG level, your own) with + - * /, min, max, abs, round, if and comparisons. **Running totals** add a value up over time, so litres an hour become litres used, each with a Reset. The **My readings** tile shows them; *Add examples* sets up LPG use from the air flow. Only read requests and safe diagnostic sessions are accepted: nothing can write to the car or clear codes. **Status:** emulator only.
+- **Advanced readings (experimental):** Settings → Expert → Lab → *Advanced readings* tries standard PIDs, then requests proposed by the AI for your car (e.g. DPF soot load), keeping only those that answer plausibly and steadily.
 
 Generic OBD only sees engine / emissions faults: ABS, airbag and body faults need the maker's tool.
 
@@ -19,7 +19,7 @@ Generic OBD only sees engine / emissions faults: ABS, airbag and body faults nee
 
 ### How Dashwheel reaches the adapter
 
-Everything about the adapter is in **Settings → Connections → OBD adapter**: which adapter, *Forget*, and *OBD reached through*.
+Everything about the adapter is in **Settings → Diagnostics → OBD adapter**: which adapter, *Forget*, and *OBD reached through*.
 
 | Way | Setup | Status |
 |---|---|---|
@@ -65,9 +65,21 @@ Doors, bonnet, tailgate, fuel level, lights, mileage, trip and consumption, rang
 
 Cars whose head unit sends no body data no longer show made-up lights, mileage, range or parking brake: those tiles wait for real data.
 
+## Tyres from a USB TPMS receiver
+
+The Tyres tile and the tyre warnings also work with a **433 MHz USB TPMS receiver** (CH340 chip, 19200 baud) and its four sensors, on any head unit.
+
+- Settings → Car → **USB tyre sensors**: pick the receiver, see what it is doing and each tyre's pressure and temperature as read, choose bar, kPa or psi. Once chosen, Android can let Dashwheel keep it when it is plugged in again, without asking at each start.
+- Set your own **low pressure, high pressure and hot tyre** limits there. The tyre warning and its voice follow them, whatever reports the tyres; a car with known tyre pressures still takes 80 % of those as its low limit.
+- The Tyres tile and its *Tyre map* design show each tyre's **temperature** under its pressure and a mark when a sensor's **battery** is low.
+
+**The unit's own TPMS box stuck on "device error":** with root, when no tyre has been heard for 3 minutes above 20 km/h, Dashwheel switches the box's USB port off for two seconds and on again, as a hand on the plug would, and says so. At most once in 30 minutes, only on a unit whose tyres were heard once, and only when the box is the one USB serial device besides the saved OBD cable.
+
+**Status:** USB receiver new on 2026-10-20 (a tester's request, [issue #65](https://github.com/deviloufr-ai/Dashwheel/issues/65)); box reset new on 2026-10-16. Not yet confirmed in a car.
+
 ## Car signals: teach Dashwheel your car
 
-Settings → System → Lab → **Car signals** shows what Dashwheel reads from the car and where it comes from.
+Settings → Diagnostics → **Car signals** shows what Dashwheel reads from the car and where it comes from.
 
 - **Find** teaches it a missing signal: open and close a door three times as the voice asks (from outside the car if you like), then pick what changed. Works for **doors, reverse gear, headlights and the driver's seat belt**; learned signals feed the door alert, the reverse view, the dark look and the belt reminder.
 - **Raw sniffer:** every CAN box frame, head-unit flag, setting and message as it changes, with marks, and a recording you can send to the phone (handy for a bug report on another car).

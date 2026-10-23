@@ -24,6 +24,8 @@ Tip: cut the car out with the Gemini or Photos app first (flat background); Dash
 
 ## Doors, tailgate and bonnet opening
 
+For a car made from a 3D model, Settings → Car → Car picture → **Open doors** picks how the door alert shows it: **From above** (your car seen from above with the doors opening on it, in every design) or **3D** (the side panel and full screen turn your 3D car to what is open). Until you pick, nothing changes.
+
 - **Drawn from your model:** with a model whose parts hang from hinges (`Hinge_door_fl` … `Hinge_door_rr`, `Hinge_tailgate`, `Hinge_bonnet`), *From a 3D model* also draws each part opening, seen from above: the car without it, then the part in 8 steps from shut to open. They go in the pack as small pictures, about 160 KB for a C4 Picasso. The door alert plays them as a part opens and shuts, in every design and car style, in the warning colour.
 - **The bonnet lifts** out of your car's own picture on its hinge at the windscreen, uncovering a dark engine bay, when the pack has no frames or picture of it open. This is in every door alert design and on the Motorsport look's car.
 - **In 3D:** the door alert's side panel and full screen show your car in 3D for a part open that has no frames, when the model has those hinges. The camera turns to what is open and the part swings open, glowing in the warning colour.

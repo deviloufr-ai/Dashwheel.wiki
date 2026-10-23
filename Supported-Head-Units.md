@@ -1,6 +1,6 @@
 # Supported head units
 
-Dashwheel runs on any Android head unit with **Android 10 or newer**: it is a launcher, so the map, music, widgets, OBD data and phone link work everywhere. What differs from one unit to the next is how much of the **unit's own firmware** Dashwheel can talk to: the ignition, the wheel keys, the CAN box's car data, the unit's Bluetooth phone, its pop-ups and its camera.
+Dashwheel runs on any Android head unit with **Android 9 or newer**: it is a launcher, so the map, music, widgets, OBD data and phone link work everywhere. What differs from one unit to the next is how much of the **unit's own firmware** Dashwheel can talk to: the ignition, the wheel keys, the CAN box's car data, the unit's Bluetooth phone, its pop-ups and its camera.
 
 At start, Dashwheel works out which firmware family your unit runs and speaks to it accordingly. **Settings → Head unit → Head unit** shows the family it found, what that firmware gives Dashwheel and what each feature still needs (root, a shell, a permission). If it guessed wrong, you can name the family there.
 

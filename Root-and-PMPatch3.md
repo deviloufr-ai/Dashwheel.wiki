@@ -9,10 +9,10 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Level | What it is | How to get it |
 |---|---|---|
 | **1. No root** | A normal app install | Install the APK |
-| **1b. One-time grant** | `WRITE_SECURE_SETTINGS` granted once from a computer, no root needed | `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS` (Settings → Pop-ups shows the command when it would help; the Play edition's package is `com.dashwheel.app`) |
-| **1c. Shizuku** (GitHub edition) | The [Shizuku](https://shizuku.rikka.app/) app gives Dashwheel a shell without root | Settings → System → More tools → *Shizuku*: get the app, start it, allow Dashwheel in it. It also grants the level 1b permission once, which stays after Shizuku stops. **Status:** new on 2026-10-15, not tried with Shizuku installed yet |
+| **1b. One-time grant** | `WRITE_SECURE_SETTINGS` granted once from a computer, no root needed | `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS` (Settings → Alerts shows the command when it would help; the Play edition's package is `com.dashwheel.app`) |
+| **1c. Shizuku** (GitHub edition) | The [Shizuku](https://shizuku.rikka.app/) app gives Dashwheel a shell without root | Settings → Head unit → More tools → *Shizuku*: get the app, start it, allow Dashwheel in it. It also grants the level 1b permission once, which stays after Shizuku stops. **Status:** new on 2026-10-15, not tried with Shizuku installed yet |
 | **2. Root shell** | Magisk `su`, **or** the head unit's own internal root ADB (the K706 has one on port 9876, no Magisk needed) | Magisk ([[How to Root Your Head Unit]]), or nothing to do on a K706 |
-| **3. Root + PMPatch3** | Magisk (24+, **Zygisk on**) with the [PMPatch3](https://github.com/vova7878-modules/PMPatch) module: Android grants Dashwheel the firmware's system permissions (`INTERNAL_SYSTEM_WINDOW`, `INJECT_EVENTS`…) | Settings → System → Unit tools → *Google Maps inside a tile* downloads, checks and installs it; then **reboot**. That row should then say *Set up* |
+| **3. Root + PMPatch3** | Magisk (24+, **Zygisk on**) with the [PMPatch3](https://github.com/vova7878-modules/PMPatch) module: Android grants Dashwheel the firmware's system permissions (`INTERNAL_SYSTEM_WINDOW`, `INJECT_EVENTS`…) | Settings → Head unit → Unit tools → *Google Maps inside a tile* downloads, checks and installs it; then **reboot**. That row should then say *Set up* |
 
 > **PMPatch3 trade-off:** it makes Android skip signature checks for system permissions, so *any* app on the unit could claim them. Install only apps you trust.
 
@@ -54,6 +54,11 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 | Waze's exact destination from its own files (second screen's route) | ❌ | ❌ | ❌ | ✅ | ✅ |
 | Dashwheel comes in front by itself at start-up | ⚠️ (with *Display over other apps* allowed) | ⚠️ | ✅ | ✅ | ✅ |
 | Car signals: learn doors / reverse / lights / belt, raw sniffer | ⚠️ (what apps can read) | ✅ | ✅ | ✅ | ✅ |
+| Quick switches: **Screen off** and **Mobile data** | ❌ (Mobile data opens the settings) | ❌ | ✅ | ✅ | ✅ |
+| Dashboard shrunk by a floating-home firmware grows back by itself | ❌ | ❌ | ✅ | ✅ | ✅ |
+| CAN box wheel button set to *The unit does nothing with it* (QF) | ❌ | ❌ | ❌ | ✅ | ✅ |
+| The unit's TPMS box replugged by itself when the tyres go quiet | ❌ | ❌ | ❌ | ✅ | ✅ |
+| Tyres from a USB TPMS receiver | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wi-Fi / Bluetooth on-off widgets | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Wi-Fi networks / Bluetooth devices: join or connect from the tile | ❌ (opens Android's settings) | ❌ | ❌ | ❌ | ✅ |
 | Screen light widget, do not disturb switch | ⚠️ (asks for the permission once) | ✅ | ✅ | ✅ | ✅ |
@@ -92,7 +97,7 @@ Dashwheel works on a plain head unit. Root and the PMPatch3 module unlock more. 
 
 ## How to check what you have
 
-- **Settings → System → Unit tools → Google Maps inside a tile**: *Set up* means PMPatch3 works.
+- **Settings → Head unit → Unit tools → Google Maps inside a tile**: *Set up* means PMPatch3 works.
 - **Add → Apps**, then an app: *In a tile* says *Runs inside the tile* (PMPatch3) or *Stays open in a window* (root shell); *Side by side* is always there.
 - Logs from a computer: `adb logcat -s EmbeddedApp DockShell RomPopups`.
 

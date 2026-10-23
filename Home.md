@@ -1,6 +1,6 @@
 # Dashwheel wiki
 
-**Dashwheel** is a car launcher for Android head units: map, music and live car data on one calm screen. It is free and open source (GPL v3), built with Jetpack Compose, and made first for 1280×720 head units (ROCO K706 / QF / FYT units, Android 10+). It also runs on upright screens and phones.
+**Dashwheel** is a car launcher for Android head units: map, music and live car data on one calm screen. It is free to use, with no ads and no account, built with Jetpack Compose, and made first for 1280×720 head units (ROCO K706 / QF / FYT units, Android 9+). It also runs on upright screens and phones.
 
 **[Download the latest release](https://github.com/deviloufr-ai/Dashwheel/releases/latest)**: `Dashwheel-<version>.apk` for the head unit, `dashwheel-companion.apk` for the phone. A Google Play edition without the root features is on its way: see [[Installation and Updates]].
 
@@ -21,14 +21,14 @@
 ## Features
 
 **The dashboard**
-- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates you try on your own screen, **Moments** (Home follows the drive), side rail and tabs, upright screens
-- [[Widgets and Designs]]: 45+ widgets (the *Now* tile, Car problems on your car's picture, drive history...), 60+ designs
+- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates you try on your own screen, a dashboard the AI lays out from your words, **Moments** (Home follows the drive), side rail and tabs, upright screens
+- [[Widgets and Designs]]: 55+ widgets (the *Now* tile, quick switches you pick, Car problems on your car's picture, drive history...), 60+ designs
 - [[Themes and Skins]]: 14+ themes, whole-design skins (Panorama, after the C4 Picasso's cabin) plus twelve new looks from Liquid to Paper, each arranging Home its own way, day and night by the car, the sun or set times
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
 
 **The car**
-- [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, your own readings, the head unit's own car data, the trip computer and every warning of a Peugeot, Citroën or DS
-- [[AI Mechanic and Gemini]]: fault codes explained, start-up briefing, Gemini Live, the assistant that knows the car
+- [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, your own readings, tyres from a USB TPMS receiver, the head unit's own car data, the trip computer and every warning of a Peugeot, Citroën or DS
+- [[AI Mechanic and Gemini]]: fault codes explained, **sensor watch** (a word before a fault code shows up), start-up briefing, Gemini Live, the assistant that knows the car
 - [[Car Care and Servicing]]: car profile, registration scan, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
 - [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
 - [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts, live in 3D on the Car problems card
@@ -39,11 +39,11 @@
 - [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
 
 **Phone and screens**
-- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards
+- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, **Road watch** (the phone's camera watches the road, experimental)
 - [[Second Screen (Raspberry Pi) ‐ experimental]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**
-- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (ten languages, Russian and Hungarian included)
+- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (eleven languages, Russian, Hungarian and Lithuanian included)
 - [[Building from Source]]: toolchain, CI, release signing
 
 ## Status labels

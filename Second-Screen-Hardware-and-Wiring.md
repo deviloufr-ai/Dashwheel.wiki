@@ -35,7 +35,7 @@ A head unit's USB port gives 0.5–1 A: not enough for a Pi 3, and the monitor n
  Black ground ────────► converter, monitor, relay
 ```
 
-An under-powered Pi slows down and stutters whatever the Wi-Fi does. The head unit now says when the Pi is under-powered, hot or slowed down by its firmware, in **Settings → Connections → Second screen**: use a 5 V, 2.5 A supply over a short, thick cable, and give the Pi air or a heatsink. A test in the car on 2026-10-07 found a hot, under-powered Pi to be the real cause of a stuttering picture.
+An under-powered Pi slows down and stutters whatever the Wi-Fi does. The head unit now says when the Pi is under-powered, hot or slowed down by its firmware, in **Settings → Phone and screens → Second screen**: use a 5 V, 2.5 A supply over a short, thick cable, and give the Pi air or a heatsink. A test in the car on 2026-10-07 found a hot, under-powered Pi to be the real cause of a stuttering picture.
 
 ### Clean shutdown
 
@@ -53,7 +53,7 @@ New on 2026-10-09. In use in the project car since 2026-10-13: a K706 head unit 
 - a **USB Ethernet adapter** on one of the head unit's USB ports (the common AX88179 or RTL8153 ones are the ones to try), and
 - an **Ethernet cable** from it to the Pi's own Ethernet port.
 
-Nothing to set up: the installer runs a small DHCP server on the Pi's Ethernet port (10.47.0.1/24), so the Pi hands the head unit an address on that cable, with no gateway, and the head unit keeps using the phone's Wi-Fi for the internet. The head unit tries the cable before Wi-Fi, and a link that started over Wi-Fi moves onto the cable as soon as it answers. **Settings → Connections → Second screen** says *by cable* or *over Wi-Fi*. Wi-Fi stays as the fallback. Do not plug the Pi's Ethernet port into a home network: it hands out addresses there too.
+Nothing to set up: the installer runs a small DHCP server on the Pi's Ethernet port (10.47.0.1/24), so the Pi hands the head unit an address on that cable, with no gateway, and the head unit keeps using the phone's Wi-Fi for the internet. The head unit tries the cable before Wi-Fi, and a link that started over Wi-Fi moves onto the cable as soon as it answers. **Settings → Phone and screens → Second screen** says *by cable* or *over Wi-Fi*. Wi-Fi stays as the fallback. Do not plug the Pi's Ethernet port into a home network: it hands out addresses there too.
 
 ## Video output
 

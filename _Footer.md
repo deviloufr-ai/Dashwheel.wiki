@@ -1,1 +1,1 @@
-Dashwheel is free software (GPL v3). Enjoying it? **[☕ Buy me a coffee on Ko-fi](https://ko-fi.com/deviloufr)** · [Releases](https://github.com/deviloufr-ai/Dashwheel/releases) · [Issues](https://github.com/deviloufr-ai/Dashwheel/issues)
+Dashwheel is free to use. Enjoying it? **[☕ Buy me a coffee on Ko-fi](https://ko-fi.com/deviloufr)** · [Releases](https://github.com/deviloufr-ai/Dashwheel/releases) · [Issues](https://github.com/deviloufr-ai/Dashwheel/issues)

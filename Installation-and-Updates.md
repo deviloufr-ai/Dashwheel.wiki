@@ -7,7 +7,7 @@
 | **GitHub edition** (`com.openauto.dash`) | [Releases](https://github.com/deviloufr-ai/Dashwheel/releases/latest) | Everything, including the root, internal ADB and PMPatch3 features, and the in-app updater |
 | **Google Play edition** (`com.dashwheel.app`) | Google Play | The same launcher without root, the unit's ADB or PMPatch3: no system-app install, no boot logo, no firmware volume bar, no window tiles or Google Maps inside a tile, no CAN sniffer. Updates come from Play; a plain-words notice comes before the accessibility and notification access pages |
 
-The two have different package names, so they can sit side by side. The companion has the same two editions (`com.dashwheel.companion` on Play). Both apps target Android 16 and still run on head units with Android 10. See [[Root and PMPatch3]] for what each feature needs.
+The two have different package names, so they can sit side by side. The companion has the same two editions (`com.dashwheel.companion` on Play). Both apps target Android 16 and still run on head units with Android 9 (since 2026-10-18). See [[Root and PMPatch3]] for what each feature needs.
 
 ## What to download
 
@@ -15,7 +15,7 @@ Every [release](https://github.com/deviloufr-ai/Dashwheel/releases/latest) carri
 
 | File | Install on |
 |---|---|
-| `Dashwheel-<version>.apk` | The head unit (Android 10+) |
+| `Dashwheel-<version>.apk` | The head unit (Android 9+) |
 | `dashwheel-companion.apk` | Your phone (optional: [[Phone Link and Companion]], [[My Car Picture]], [[Second Screen (Raspberry Pi) ‐ experimental]] pairing) |
 
 Dashwheel is free. If you keep it, consider **[a coffee on Ko-fi](https://ko-fi.com/deviloufr)** ☕ (the Play edition offers a coffee, a lunch or a dinner through Google Play instead).
@@ -29,12 +29,12 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 1. Choose Dashwheel as the **Home app** (the unit's settings, or the prompt Android shows when you press Home). From then on it comes in front by itself at every start, even on units whose firmware opens its own launcher first (with *Display over other apps* allowed, or through root or the unit's ADB). On QF units it also becomes the unit's own launcher choice, so the stock launcher no longer flashes up at start-up. On units that start their own launcher at boot (NWD and others), Dashwheel no longer brings it back over the dashboard a few seconds after starting.
 2. The **setup** asks for your car (make, model, year, fuel, gearbox, or *Later*), then walks through the permissions: location, Bluetooth (OBD), notification access (media, directions, notifications), and a *Split screen and buttons* row for the accessibility service (split screen, keys, typing from the phone). Its notice says exactly what Dashwheel sees (which apps are open and where, the buttons you press, the field you type in) and that nothing is stored, sent or shared; *Agree* turns it on, *Not now* leaves everything off. On **Android 13 and later** the Accessibility and Notification access switches are greyed out for a sideloaded app: Dashwheel unlocks them by itself with root or ADB, else it explains how (tap Dashwheel once, then App info, ⋮, *Allow restricted settings*). It mentions the phone with a *Pair* button, and comes back after a drive interrupted it. No adapter? *I don't have one* ends the reminder.
 3. Pick a **template** in the showroom: *Daily*, *Road trip*, *Car health* or *Calm*, shown on your own screen; Undo if you change your mind. See [[Dashboards and Tiles]].
-4. A short **tour** (6 tips) runs over your own dashboard: changing dashboard, moving and resizing tiles, adding things, changing the look, the OBD adapter and the steering-wheel buttons. Each tip lights up the real button or tile; tips are read aloud and every card has *Skip*. Parked only. *Not now* is not forever. Watch it again from **Settings → System → About → Tour of the basics**.
+4. A short **tour** (6 tips) runs over your own dashboard: changing dashboard, moving and resizing tiles, adding things, changing the look, the OBD adapter and the steering-wheel buttons. Each tip lights up the real button or tile; tips are read aloud and every card has *Skip*. Parked only. *Not now* is not forever. Watch it again from **Settings → General → About → Tour of the basics**.
 
 ## Optional extras
 
-- **OBD adapter:** pair an ELM327 Bluetooth adapter in Android's Bluetooth settings, or plug in a USB OBD cable, then pick it in Settings → Connections → OBD adapter. See [[Car Data (OBD and CANbox)]].
-- **AI mechanic:** a free Google Gemini key in **Settings → Car → AI mechanic** or **Settings → System → Your API keys**. See [[AI Mechanic and Gemini]].
+- **OBD adapter:** pair an ELM327 Bluetooth adapter in Android's Bluetooth settings, or plug in a USB OBD cable, then pick it in Settings → Diagnostics → OBD adapter. See [[Car Data (OBD and CANbox)]].
+- **AI mechanic:** a free Google Gemini key in **Settings → Diagnostics → AI mechanic** or **Settings → Expert → Your API keys**. See [[AI Mechanic and Gemini]].
 - **Root / PMPatch3:** see [[Root and PMPatch3]] for what they unlock.
 - **Car alerts without root:** `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS`.
 
@@ -42,18 +42,18 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 
 The GitHub edition updates itself from GitHub Releases (the Play edition updates through Google Play):
 
-- At start it checks the latest release. A dot on the **⋮** menu and Settings → System → About offer the update; it downloads ahead on Wi-Fi. *Check for updates* is there too.
+- At start it checks the latest release. A dot on the **⋮** menu and Settings → General → About offer the update; it downloads ahead on Wi-Fi. *Check for updates* is there too.
 - Tap it: the release notes show (with a short word on how Dashwheel is made and the Ko-fi QR code beside them, scrolling inside the dialog so *Update now* stays in sight on a 600 px screen), then **Update now**. A hint comes before Android's own install confirmation (apps can't install silently). *Not this version* skips that one release.
 - The companion app does the same on the phone (Setup tab → Updates).
 
 ### Beta and stable
 
-Settings → System → About → **Beta updates**. On, you get each new version as soon as it is built; off, only versions that were tried first. Every build that passes lint and the unit tests is published as a beta `v1.0.<build>` (its notes are the commit messages); a beta becomes the stable update only when it is promoted by hand.
+Settings → General → About → **Beta updates**. On, you get each new version as soon as it is built; off, only versions that were tried first. Every build that passes lint and the unit tests is published as a beta `v1.0.<build>` (its notes are the commit messages); a beta becomes the stable update only when it is promoted by hand.
 
 ## Crash and compatibility reports
 
 - After a crash, Dashwheel keeps the error and offers to send it at the next start, once parked: a QR code for your phone, or the unit's browser. It opens as a GitHub issue; nothing personal goes in it.
-- Settings → System → About → **Report how it works**: mark what works on your unit; the report adds its model, firmware and Dashwheel's version and opens as a GitHub issue. These reports feed [[Tested Hardware]].
+- Settings → General → About → **Report how it works**: mark what works on your unit; the report adds its model, firmware and Dashwheel's version and opens as a GitHub issue. These reports feed [[Tested Hardware]].
 
 ## Permissions
 

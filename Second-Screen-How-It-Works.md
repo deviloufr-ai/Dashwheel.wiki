@@ -101,7 +101,7 @@ About 17 s from power to picture on a Pi 3B.
 - **Brightness:** the Pi presses the panel's + / − buttons to reach the level asked for, and lands exactly on the slider's level (the panel's buttons go down to 0, not 1). After the Pi starts, the first change takes a few seconds longer, so that it lands exactly.
 - **OBD:** the OBD link stays connected while the second screen shows readings, even with the dashboard in the background. Speed and revs are read about every 0.7 s. The speed correction is applied once, on the head unit.
 - **Alerts full screen:** the most urgent alert up on the dashboard covers the second screen while it shows (`SecondScreenAlerts`), such as doors, belt, tyres, radar or climate, and a call only while it rings; never the volume bar or Gemini Live. Streamed, it is drawn in the dashboard's own design; in Simple display the Pi draws it.
-- **Rear view:** in reverse gear the streamed cluster shows the camera, the radar or both over its page (`ReverseSecondScreen`), set in Settings → Car → Reverse view. The camera is a copy of Dashwheel's own reverse picture; with the car app's picture there is none, and the radar shows. A screen in Simple display gets the head unit's streamed picture in reverse, then draws its own pages again once out of reverse.
+- **Rear view:** in reverse gear the streamed cluster shows the camera, the radar or both over its page (`ReverseSecondScreen`), set in Settings → Driving → Reverse view. The camera is a copy of Dashwheel's own reverse picture; with the car app's picture there is none, and the radar shows. A screen in Simple display gets the head unit's streamed picture in reverse, then draws its own pages again once out of reverse.
 
 ## Files
 
@@ -109,7 +109,7 @@ About 17 s from power to picture on a Pi 3B.
 |---|---|
 | `app/.../SecondScreenController.kt` | Runs the link, picks video or data, moves app stacks |
 | `app/.../SecondScreenModel.kt` | Pure rules: output choice, page order, stream size, bit-rate adaptation, lighter picture, board health, version gap, subnet scan (unit-tested in `SecondScreenRulesTest`) |
-| `app/.../SecondScreenPane.kt`, `SecondScreenStore.kt` | Settings → Connections → Second screen |
+| `app/.../SecondScreenPane.kt`, `SecondScreenStore.kt` | Settings → Phone and screens → Second screen |
 | `app/.../SecondScreenBoard.kt` | The page board: layouts, widgets, designs per page (tested in `ClusterLayoutsTest`) |
 | `app/.../SecondScreenAlerts.kt` | Which alert covers the second screen |
 | `app/.../PictureRelay.kt` | One app picture drawn on its tile and on cluster copies |

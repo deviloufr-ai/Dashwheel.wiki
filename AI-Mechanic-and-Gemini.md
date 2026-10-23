@@ -2,7 +2,7 @@
 
 ![AI mechanic](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/03_ai_mechanic.jpg)
 
-Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Car → AI mechanic** (or Settings → System → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
+Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Diagnostics → AI mechanic** (or Settings → Expert → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
 
 ## AI mechanic
 
@@ -14,9 +14,33 @@ Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). S
 
 **Status:** car-tested (codes and explanations); voice question not yet tried with the unit's microphone.
 
+## Sensor watch: a word before a fault code
+
+Dashwheel learns what your car usually reads, drive after drive: the battery at rest, the charging voltage, the warm-up time, the coolant once warm, the idle speed and how often the particle filter cleans itself.
+
+- When the last few drives drift away from the car's usual (a battery resting lower, an engine slow to warm up), the car says so once at the next start, before anything fails hard enough to store a fault code.
+- One odd drive is not enough, and warm-up and battery are compared with drives in similar weather, so a cold morning is not taken for a fault.
+- Settings → Diagnostics → **Sensor watch** shows each reading's usual and lately. With a Gemini key the AI mechanic adds the likely causes; *Start again* relearns a reading once the part is replaced.
+- The phone gets a notice too, and Dashwheel's Gemini knows what drifted.
+
+**Status:** new on 2026-10-20, emulator only.
+
+## Describe a dashboard
+
+In the edit bar's **Share**, *Describe a dashboard* builds one from your words, typed or said: "motorway: speed limit, fuel to destination, music". Gemini picks the tiles and places them, and Dashwheel makes sure they fit the screen without overlapping, each at a size it stays readable at. You see it in the preview first: nothing changes until you tap *Replace*, and *Undo* is there after. While driving, ask Dashwheel's Gemini for a new dashboard; it shows to check as soon as the car stands. Needs a Gemini key. **Status:** new on 2026-10-20, emulator only.
+
+## Ask about a photo (companion)
+
+The companion's **Car** tab has *Ask about a photo*:
+
+- **Warning light:** photograph a light lit on the dashboard and get what it is, how serious it is (keep driving, get it checked soon, stop when it is safe) and what to do, for your own car.
+- **Service booklet:** photograph a page; the servicing lines read off it (intervals, stamped services with their date and mileage) come back to tick, and *Save to the car* fills the [servicing planner](Car-Care-and-Servicing#servicing-planner). An older stamp never puts a newer service back.
+
+The car asks its own Gemini key, so the phone needs none, but it must be linked to the car. The photo goes through the car to Google's AI, then is deleted from the phone. **Status:** new on 2026-10-20, not yet tried on devices.
+
 ## Start-up briefing
 
-At the first start after a break of 30+ minutes: a servicing appointment first, then weather (and ice), fuel range, new faults, servicing due, the next calendar event. It speaks exceptions only and no longer greets. Switch: Settings → Sound and voice → *Start-up briefing*.
+At the first start after a break of 30+ minutes: a servicing appointment first, then weather (and ice), fuel range, new faults, servicing due, the next calendar event. It speaks exceptions only and no longer greets. Switch: Settings → Alerts → *Start-up briefing*.
 
 ## Car specs
 
@@ -25,7 +49,7 @@ Settings → Car → My car: give your car's make, model, engine and year and th
 ## Gemini Live
 
 - **⋮ → Gemini Live**, a bar button, or a steering-wheel button opens Gemini Live in a side panel over the dashboard; a call or reverse gear closes it. It opens the **Gemini app's** Live mode, which only a root shell can start (see [[Root and PMPatch3]]).
-- **Gemini that knows the car** (Settings → Pop-ups → Gemini): Dashwheel's own voice assistant over the Gemini Live API. It sees every live reading and can switch dashboards, open apps, start navigation, set the volume and run wheel actions. Needs your API key, no root. **Status:** not yet tested in the car.
+- **Gemini that knows the car** (Settings → Alerts → Gemini): Dashwheel's own voice assistant over the Gemini Live API. It sees every live reading and can switch dashboards, open apps, start navigation, set the volume and run wheel actions. Needs your API key, no root. **Status:** not yet tested in the car.
 
 ### What the assistant can do for you (2026-10-10)
 

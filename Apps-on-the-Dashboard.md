@@ -46,4 +46,4 @@ Besides app icons (a tap opens the app full screen, even on units whose freeform
 
 ## System app install
 
-Settings → System → Unit tools → *System app* copies Dashwheel into `/system/priv-app` (Magisk module or the unit's root ADB). Useful for binding Android widgets without prompts and some overlay windows. Optional.
+Settings → Head unit → Unit tools → *System app* copies Dashwheel into `/system/priv-app` (Magisk module or the unit's root ADB). Useful for binding Android widgets without prompts and some overlay windows. Optional.

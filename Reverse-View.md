@@ -1,6 +1,6 @@
 # Reverse view
 
-Settings → Car → **Reverse view**. Dashwheel's own reversing screen on QF head units.
+Settings → Driving → **Reverse view**. Dashwheel's own reversing screen on QF head units.
 
 ![Reverse view preview: distance and steering lines, radar around the car seen from above](images/reverse-view-preview.png)
 
@@ -22,7 +22,7 @@ Settings → Car → **Reverse view**. Dashwheel's own reversing screen on QF he
 
 On units with a **front camera**, the takeover no longer flashes the front camera and gives up, and the car app's *Front Camera* shows in the app list again.
 
-**On the second screen:** in reverse gear the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) switches to the rear view by itself and back to its page after. Settings → Car → Reverse view → *Second screen*: Off, Camera, Radar, or Camera and radar. The camera there comes from Dashwheel's own picture; a second screen that draws its own pages (the Pi's map) gets the head unit's picture while in reverse, then goes back to its map. **Status:** not car-tested yet.
+**On the second screen:** in reverse gear the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) switches to the rear view by itself and back to its page after. Settings → Driving → Reverse view → *Second screen*: Off, Camera, Radar, or Camera and radar. The camera there comes from Dashwheel's own picture; a second screen that draws its own pages (the Pi's map) gets the head unit's picture while in reverse, then goes back to its map. **Status:** not car-tested yet.
 
 If the takeover fails, the unit's camera is restarted and a chip says so. Which camera opens, and a learned reverse signal for cars whose CAN box doesn't report it, are set in [Car signals](Car-Data-%28OBD-and-CANbox%29#car-signals-teach-dashwheel-your-car).
 

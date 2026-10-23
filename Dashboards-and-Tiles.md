@@ -40,11 +40,13 @@ New installs start with **three dashboards in a row**: Home and the two beside i
 - You see it before it replaces the dashboard on screen, and *Undo* brings yours back.
 - Apps that aren't on your unit are pointed out. Android widgets and anything personal never go into a code.
 
+**Describe a dashboard** in the same sheet builds one from your words with the AI: see [AI Mechanic and Gemini](AI-Mechanic-and-Gemini#describe-a-dashboard).
+
 **Status:** new on 2026-10-11.
 
 ## Tour of the basics
 
-After the first setup, six tips over your own dashboard light up the real buttons: changing dashboard, moving and resizing tiles, adding things, the look, the OBD adapter, the steering-wheel buttons. Replay: Settings → System → About → *Tour of the basics*.
+After the first setup, six tips over your own dashboard light up the real buttons: changing dashboard, moving and resizing tiles, adding things, the look, the OBD adapter, the steering-wheel buttons. Replay: Settings → General → About → *Tour of the basics*.
 
 ## Templates
 
@@ -59,7 +61,7 @@ After the first setup, six tips over your own dashboard light up the real button
 
 ## Moments: Home follows the drive
 
-Home can change by itself to fit the moment of the drive; the dashboards beside it stay as they are. **Off until you turn it on**: Settings → Driving → **Moments** (or the *Moments* button in Templates), *Switch by itself*.
+Home can change by itself to fit the moment of the drive; the dashboards beside it stay as they are. **Off until you turn it on**: Settings → Dashboard → **Moments** (or the *Moments* button in Templates), *Switch by itself*.
 
 | Moment | Starts | Ends | Home shows |
 |---|---|---|---|
@@ -82,20 +84,28 @@ Home can change by itself to fit the moment of the drive; the dashboards beside 
 The **Canvas** theme puts a full-bleed map behind glass tiles, with a journey strip at the top (next turn, ETA, rain, break, sunset, fuel on arrival):
 
 - **Under the dashboard** (Settings → Look, with Canvas): the built-in map, or **Google Maps / Waze** (needs PMPatch3, see [[Root and PMPatch3]]).
-- **Side rail** and **tabs** are choices in Settings → Look → *Show all settings*, for every look: *Side rail instead of the bottom bar* puts the bar's buttons down the driver's side, *Tabs instead of swiping* picks one dashboard at a time from the rail. Tabs show by themselves when a map app is under the dashboards; touches between tiles reach the map.
+- **Side rail** and **tabs** are choices in Settings → Dashboard, for every look: *Side rail instead of the bottom bar* puts the bar's buttons down the driver's side, *Tabs instead of swiping* picks one dashboard at a time from the rail. Tabs show by themselves when a map app is under the dashboards; touches between tiles reach the map.
 - The **dashboard bar** (rail, or the *Dashboard bar* widget in other themes) holds your dashboards and apps; add or rename dashboards from it.
 - **Auto-switch:** a dashboard can open by itself when parked, when driving, when navigation starts, when the fuel gets low, or on a new engine fault. *Parked* comes up only after a drive, once the car has stood still for a while; the launcher always starts on Home.
+
+The built-in map under the dashboard redraws 10 times a second instead of 30 while the car stands still, and goes back to full pace as soon as it drives off.
 
 **Status:** emulator-tested; first car report fixed rail taps.
 
 ## Upright screens
 
-Settings → System → **Screen**: Auto / Horizontal / Vertical. Auto reads the display's real shape. Upright screens get their own 7 × 12 layouts, and the Maps dock sits on top or at the bottom. Each screen direction keeps one arrangement: moving Google Maps left or right no longer makes a second copy of your dashboards. **Status: emulator only.**
+Settings → Head unit → **Screen**: Auto / Horizontal / Vertical. Auto reads the display's real shape. Upright screens get their own 7 × 12 layouts, and the Maps dock sits on top or at the bottom. Each screen direction keeps one arrangement: moving Google Maps left or right no longer makes a second copy of your dashboards. **Status: emulator only.**
 
 ## The bar
 
-The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Quiet*, *Settings*. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Look → *Bottom bar*).
+The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Quiet*, *Settings*. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Dashboard → *Bottom bar*).
+
+- The bar's readouts sit centred by default. **Space** (a fixed gap about an icon wide) and **Stretch** (a gap that takes all the room left, pushing what is before it to the left edge and what is after it to the right) lay them out; add either as often as you like. What does not fit is left out whole, from the end.
+- The **Wi-Fi** readout shows its strength in the icon itself: the dot and arcs light up from the dot out.
 
 ## Split screen
 
 While Dashwheel shares the screen with another app, pages switch to a stacked, scrolling layout.
+
+- **Units that keep their home screen as a floating window** (older QF firmware): the Map key and the other "open beside the dashboard" taps open the app in a floating window instead of a split, and a dashboard found shrunk to part of the screen grows back by itself (root, Shizuku or the unit's ADB). A split the unit left stuck under the dashboard, or with an empty other half, is left by itself.
+- The **Google Maps left / right** (upright: top / bottom) layouts are only offered where the unit can show an app in a window. If the docked Maps still opens full screen twice, Dashwheel goes back to Dashboards only, with a short notice.

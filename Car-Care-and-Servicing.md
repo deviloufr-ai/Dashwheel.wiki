@@ -28,16 +28,16 @@ The phone scans the car's **registration document** (French *carte grise*): Comp
 
 ## Servicing planner
 
-Settings → Car → **Servicing**. Type the mileage once; it then follows the kilometres driven: OBD or the CAN box, else the **GPS**, which also takes over when OBD drops out mid-drive. GPS reads slightly less than the odometer, so type the real figure now and then (at a service, for example). Items keep their order while the sheet is open, so typing a mileage never jumps to another item. Intervals come from the AI's plan for your car; reminders are spoken in the start-up briefing when an item is *soon* (1000 km / 30 days) or *due*.
+Settings → Car → **Servicing**. Type the mileage once; it then follows the kilometres driven: OBD or the CAN box, else the **GPS**, which also takes over when OBD drops out mid-drive. GPS reads slightly less than the odometer, so type the real figure now and then (at a service, for example). Items keep their order while the sheet is open, so typing a mileage never jumps to another item. Intervals come from the AI's plan for your car; reminders are spoken in the start-up briefing when an item is *soon* (1000 km / 30 days) or *due*. A photo of the service booklet can fill it from the companion: see [Ask about a photo](AI-Mechanic-and-Gemini#ask-about-a-photo-companion).
 
 ## LPG tank
 
 For cars with a second, LPG tank, whose level the car's gauge doesn't know. Settings → Car → **LPG**: tank size, consumption, price per litre, and when the car runs on LPG: *Once warm* (from the switch temperature read over OBD, 40 °C by default, or after the first kilometre without an adapter), *Always*, or *When I switch it*.
 
 - The **LPG tank** tile shows the level, litres left and distance to go, worked out from the kilometres driven on LPG, and always says what it counts: *On LPG*, petrol while warming up, *On petrol*, or LPG off. Tap that mark to count petrol until you tap it back or fill up.
-- Tap **Full** after each fill; give the litres pumped and it learns what the car really uses.
+- Tap **Full** after each fill (on the tile, a steering-wheel button or in Settings) and give the litres pumped: one fill is enough to set the consumption, and each later one corrects it from the last few fills. Your typed figure is only the starting point. The question waits on the tile until answered or skipped, even across a restart.
 - With an OBD adapter it can count from the fuel the engine asks for, times a factor (LPG litres per petrol litre), so city and motorway driving count as they are; without one, or on engines that don't report it, the average is used.
-- Says when the LPG runs low (Settings → Sound and voice → *Show all settings* → *Low LPG*); steering-wheel buttons for *LPG tank full* and *LPG or petrol*.
+- Says when the LPG runs low (Settings → Alerts → *Low LPG*); steering-wheel buttons for *LPG tank full* and *LPG or petrol*.
 
 **Status:** emulator-tested, new on 2026-10-07.
 
@@ -46,6 +46,6 @@ For cars with a second, LPG tank, whose level the car's gauge doesn't know. Sett
 The **Fuel prices** tile lists the cheapest stations within 15 km for your fuel. Tap one to navigate there. The feed follows the country you are in:
 
 - **France:** the government's free open data, no key.
-- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → System → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
+- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → Expert → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
 
 **Status:** emulator-tested; thresholds are first guesses, tuned as the car gives feedback.

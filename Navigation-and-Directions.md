@@ -13,7 +13,7 @@ The **Map** tile: MapLibre with [OpenFreeMap](https://openfreemap.org/) vector t
 
 **Status:** not yet driven in the car (a crash on Start was fixed on 2026-10-04).
 
-**Your own servers:** Settings → System → *Show all* → **Map and route servers** takes your own map style, Valhalla routing server and Overpass server (asked first for speed limits, cameras and station names); one tap goes back to the free ones.
+**Your own servers:** Settings → Expert → **Map and route servers** takes your own map style, Valhalla routing server and Overpass server (asked first for speed limits, cameras and station names); one tap goes back to the free ones.
 
 ## Directions tile
 
