@@ -22,6 +22,8 @@ Settings → **Look** → *Dashboard theme*. Every theme has a light and a dark 
 
 The second screen's brightness follows the same choice. **Status:** emulator-tested, new on 2026-10-09 (fixes a dashboard that stayed dark at midday on units whose night signal never turns off).
 
+**Font** (Settings → Look → *Font*): the look's own, Sans, Condensed, Serif, Mono, Casual or Light, each chip drawn in its own face. It reaches every text, the speed and clock numerals included; fonts the unit already ships, nothing to download. Looks that bring their own face keep it until a font is picked.
+
 **Bar size** (Settings → Dashboard → *Bottom bar*): Normal, Large or Larger, for every look. A long press on the bar gets there too.
 
 ## Start-up animation

@@ -14,7 +14,7 @@
 | [[Second Screen (Raspberry Pi) ‐ experimental]] | **A Raspberry Pi drives a second monitor in the car**: a cluster or an app streamed from the head unit |
 | [[Root and PMPatch3]] | **What works with and without root, with or without PMPatch3** |
 | [[How to Root Your Head Unit]] | Simple steps to put Magisk on a head unit |
-| [[Supported Head Units]] | **Will it work on my unit?** QF, FYT, Microntek, Topway, Reglink, Allwinner, Nowadays: what Dashwheel uses on each |
+| [[Supported Head Units]] | **Will it work on my unit?** QF, FYT, Microntek, HCN (Junsun), Topway, Reglink, Allwinner, Nowadays: what Dashwheel uses on each |
 | [[Tested Hardware]] | Head units, car, adapters, phones and Pi parts actually tried |
 | [[Troubleshooting]] | When something doesn't show up |
 
@@ -23,7 +23,7 @@
 **The dashboard**
 - [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates you try on your own screen, a dashboard the AI lays out from your words, **Moments** (Home follows the drive), side rail and tabs, upright screens
 - [[Widgets and Designs]]: 55+ widgets (the *Now* tile, quick switches you pick, Car problems on your car's picture, drive history...), 60+ designs
-- [[Themes and Skins]]: 14+ themes, whole-design skins (Panorama, after the C4 Picasso's cabin) plus twelve new looks from Liquid to Paper, each arranging Home its own way, day and night by the car, the sun or set times
+- [[Themes and Skins]]: 14+ themes, whole-design skins (Panorama, after the C4 Picasso's cabin) plus twelve new looks from Liquid to Paper, each arranging Home its own way, one font for the whole launcher, day and night by the car, the sun or set times
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3
 
 **The car**
@@ -35,15 +35,15 @@
 
 **On the road**
 - [[Navigation and Directions]]: the built-in map, Google Maps / Waze next turn, Maps inside a tile
-- [[Hands-Free and Steering Wheel]]: spoken alerts with one switch each, steering-wheel button map, volume that follows speed, Dashwheel's own volume bar, Tasker and other automation apps
+- [[Hands-Free and Steering Wheel]]: spoken alerts with one switch each, steering-wheel button map with a second mode and a screen focus, volume that follows speed, Dashwheel's own volume bar, Tasker and other automation apps
 - [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
 
 **Phone and screens**
-- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, **Road watch** (the phone's camera watches the road, experimental)
+- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, a **touchpad** (the phone moves a pointer on the car screen), **Road watch** (the phone's camera watches the road and reads speed-limit signs, experimental)
 - [[Second Screen (Raspberry Pi) ‐ experimental]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**
-- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (eleven languages, Russian, Hungarian and Lithuanian included)
+- [[Boot Logo]] (K706 only), [[Demo Mode]], [[Languages and Units]] (twelve languages, Russian, Hungarian, Lithuanian and Turkish included)
 - [[Building from Source]]: toolchain, CI, release signing
 
 ## Status labels
@@ -62,5 +62,7 @@ Dashwheel is free, has no ads and collects no data, and it always will. It's mad
 If it makes your drives nicer, a coffee on **[Ko-fi](https://ko-fi.com/deviloufr)** keeps it going: it pays for test hardware (like the Raspberry Pi and screen behind the second screen) and the hours spent on new features and fixes.
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/deviloufr)
+
+Questions, news and other drivers: the **[Dashwheel Telegram group](https://t.me/Dashwheel)**.
 
 Can't donate? A ⭐ on the [repository](https://github.com/deviloufr-ai/Dashwheel), a bug report or a photo of Dashwheel in your car helps just as much.

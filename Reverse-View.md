@@ -24,6 +24,10 @@ On units with a **front camera**, the takeover no longer flashes the front camer
 
 **On the second screen:** in reverse gear the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) switches to the rear view by itself and back to its page after. Settings → Driving → Reverse view → *Second screen*: Off, Camera, Radar, or Camera and radar. The camera there comes from Dashwheel's own picture; a second screen that draws its own pages (the Pi's map) gets the head unit's picture while in reverse, then goes back to its map. **Status:** not car-tested yet.
 
+**Radar over the picture:** with the Camera view chosen, Settings → Reverse view has *Radar over the picture*: the sensor arcs are drawn see-through at the bottom of the full-screen picture while a sensor sees something.
+
+**Back to the car's camera:** Settings → Reverse view → *Car's own camera* puts back the car's picture, its lines and no reverse view, in one tap. The voice's quiet while reversing is a switch (on by default); what it had to say comes after.
+
 If the takeover fails, the unit's camera is restarted and a chip says so. Which camera opens, and a learned reverse signal for cars whose CAN box doesn't report it, are set in [Car signals](Car-Data-%28OBD-and-CANbox%29#car-signals-teach-dashwheel-your-car).
 
 ## In the car

@@ -18,7 +18,7 @@ Kinds: **calls**, **doors**, **parking radar**, **climate**, **tyres**, **seat b
 
 **Doors opening:** in every design, a door, the tailgate or the bonnet opens and shuts on your car in the warning colour, from frames drawn from your 3D model. Without them, the bonnet lifts out of the car's picture on its hinge. The side panel and full screen show your car in 3D, turned to what is open, when the model has hinges but no frames. See [[My Car Picture]].
 
-**Parking radar:** out of reverse, the pop-up goes once nothing has come closer for 8 seconds, or at a tap on it or beside it, and comes back as soon as something gets closer or you reverse. Settings → Driving → Reverse view → *Car colour on the radar*: the theme's own, black, graphite, silver, white, red, blue, green, beige or dark brown, for the drawn car here and in the [[Reverse View]].
+**Parking radar:** with the Card design, Settings → Alerts lets you pick where the card sits: Top, Left, Right or Bottom (on a vertical screen the bottom, under the camera picture, is the default). Out of reverse, the pop-up goes once nothing has come closer for 8 seconds, or at a tap on it or beside it, and comes back as soon as something gets closer or you reverse. Settings → Driving → Reverse view → *Car colour on the radar*: the theme's own, black, graphite, silver, white, red, blue, green, beige or dark brown, for the drawn car here and in the [[Reverse View]].
 
 **Climate:** the A/C pop-up keeps its width as the temperature steps through 21°, 21.5°, 22°, in every design.
 

@@ -32,7 +32,7 @@ Wait ~10 s: a watch reopens it. Apps that block screen capture always show black
 Settings → Head unit → *The head unit's top bar* → *Hide it over app windows* (opt-in: it misplaced windows on some units).
 
 ## Locked out of the car's screen
-A wheel button that sends you somewhere, a look you can't leave, a stuck split or another launcher: from the paired phone, Companion → Car tab → **Rescue** puts it right without touching the car's screen. See [[Phone Link and Companion]].
+A wheel button that sends you somewhere, a look you can't leave, a stuck split or another launcher: from the paired phone, Companion → Tools tab → **Rescue** puts it right without touching the car's screen. See [[Phone Link and Companion]].
 
 ## The dashboard floats in a window or shrinks to half the screen
 Older QF firmware keeps its home screen as a floating window. Since 2026-10-20 Dashwheel forgets the window the unit remembered, gives the NAVI key back to the unit, opens the map beside it in a window instead of a split, and grows the dashboard back by itself (root, Shizuku or the unit's ADB). Update Dashwheel.
@@ -44,7 +44,7 @@ With root, Dashwheel unplugs and replugs the unit's TPMS box by itself: see [Car
 See [Second Screen Setup and Pairing](Second-Screen-Setup-and-Pairing#troubleshooting).
 
 ## Some touches don't land
-A screen that feels nothing in one upright strip: Settings → Expert → Lab → **Dead touch strip**. Slide a finger across the screen once, check the strip found in red, save: the Settings side bar then grows past it.
+A screen that feels nothing in one upright strip: Settings → General → Expert → Lab → **Dead touch strip**. Slide a finger across the screen once, check the strip found in red, save: the Settings side bar then grows past it.
 
 ## Logs
 Settings → General → About → **Unit log** sends the unit's log to the phone, to share as a bug report. No phone linked? *Save the unit's log here* writes it to the unit's Download → Dashwheel folder, to copy to a USB stick. It includes how the unit started and what Dashwheel read from Waze and Maps (their screens and their tiles), every screen opened since the unit started, the unit's own launcher settings and which app it holds as its home screen. A copy is kept the moment the unit finishes starting, and a report too big for the phone link drops old log lines, never its summary.

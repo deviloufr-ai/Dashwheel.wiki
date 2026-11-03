@@ -6,7 +6,7 @@ The first setup asks for your car (make, model, year, fuel, gearbox, or *Later*)
 
 ## Registration document
 
-The phone scans the car's **registration document** (French *carte grise*): Companion → **Car** tab → scan it or pick a photo. The plate, first registration date, VIN, make, model and power are read **on the phone**, checked, then sent to the car; the photo never leaves the phone.
+The phone scans the car's **registration document** (French *carte grise*): Companion → **Tools** tab → scan it or pick a photo. The plate, first registration date, VIN, make, model and power are read **on the phone**, checked, then sent to the car; the photo never leaves the phone.
 
 - **My car → Registration**: plate, first registration date and VIN, filled by the scan or typed.
 - The **Crit'Air** sticker, in its colour, from the fuel and the Euro standard or the first registration date.
@@ -41,11 +41,15 @@ For cars with a second, LPG tank, whose level the car's gauge doesn't know. Sett
 
 **Status:** emulator-tested, new on 2026-10-07.
 
+## Fuel price paid
+
+Each fill-up keeps the price paid that day: the pump's price where the feed below knows it, else the last price paid, flagged as a guess. Set the real one on the car's Fuel tile (parked) or in the Companion's month report; drive costs and the eco cards count at the last price paid, with the *My car* figure only until the first fill-up.
+
 ## Fuel prices (France, Germany)
 
 The **Fuel prices** tile lists the cheapest stations within 15 km for your fuel. Tap one to navigate there. The feed follows the country you are in:
 
 - **France:** the government's free open data, no key.
-- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → Expert → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
+- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → General → Expert → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
 
 **Status:** emulator-tested; thresholds are first guesses, tuned as the car gives feedback.

@@ -98,7 +98,7 @@ Settings → Head unit → **Screen**: Auto / Horizontal / Vertical. Auto reads 
 
 ## The bar
 
-The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Quiet*, *Settings*. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Dashboard → *Bottom bar*).
+The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** (a tap while the adapter is connected opens the Car problems and Car data tiles) and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Quiet*, *Settings*. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Dashboard → *Bottom bar*).
 
 - The bar's readouts sit centred by default. **Space** (a fixed gap about an icon wide) and **Stretch** (a gap that takes all the room left, pushing what is before it to the left edge and what is after it to the right) lay them out; add either as often as you like. What does not fit is left out whole, from the end.
 - The **Wi-Fi** readout shows its strength in the icon itself: the dot and arcs light up from the dot out.

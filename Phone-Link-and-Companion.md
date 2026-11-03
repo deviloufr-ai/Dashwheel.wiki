@@ -16,40 +16,49 @@ Settings → Phone and screens → **Pair a phone** shows a QR code. Scan it in 
 |---|---|
 | **Notifications and messages** | Shown in the Notifications widget; read aloud; quick or voice replies; mark read / clear on the phone |
 | **Calls** | Phone calls and app calls (WhatsApp, Signal, Telegram…): caller card with Answer / Decline, then Hang up, over any app. Sound stays on the unit's Bluetooth hands-free, so pair the phone with the unit too |
+| **Phone screen** | The phone key of every look and the Quick dial's Phone button open Dashwheel's own phone screen: the unit's phonebook by letter with the favourites first, the phone's last 20 calls, and a keypad with Call. A call goes through the linked phone, else the unit's own Bluetooth on FYT units, else the unit's dialer. The unit's own phone app stays one tap away |
+| **Touchpad** | Home, while the car is linked: slide a finger to move a pointer on the car screen, tap to tap, keep the finger down to long-press, two fingers to scroll. Back and Home buttons press the car's own. Needs the car's accessibility service; the touchpad offers to turn it on |
 | **Phone favourites, agenda, destination** | Favourites for quick dial, the phone's agenda, send a place to the car's navigation |
 | **Where's my car** | Every stop and the saved parking spot go to the phone: *Map* and *Walk there* |
 | **Parking timer** | Set on the car's *Parking timer* tile; the phone reminds you 10 minutes before the end and when it runs out |
 | **Share my arrival** | The car texts a favourite contact your arrival time, through the phone |
 | **Drive log** | Each drive with distance, time, speeds and eco score; the last 100 on the phone (*Drives* tab) |
 | **Type from the phone** | The phone types into the selected text field on the head unit, Dashwheel's own fields included (Settings search, a destination, a name), or *Send to car* from any app's share / text menu |
-| **Registration scan** | Car tab: scan the car's registration document; the plate, VIN, first registration and the next roadworthiness test go to the car, the photo stays on the phone. See [Car Care and Servicing](Car-Care-and-Servicing#registration-document) |
+| **Registration scan** | Tools tab: scan the car's registration document; the plate, VIN, first registration and the next roadworthiness test go to the car, the photo stays on the phone. See [Car Care and Servicing](Car-Care-and-Servicing#registration-document) |
 | **Car picture** | Build [[My Car Picture]] from photos, or from a 3D model (`.glb`, or a `.dwcar` car pack), and send it (photos are turned upright and resized, so camera pictures and HEIC go through). *Choose a file* takes a 3D model too |
 | **Shared dashboards** | Scan a dashboard's QR code and the companion sends it to the car, which shows it before it replaces yours. See [Dashboards and Tiles](Dashboards-and-Tiles) |
 | **Phone's GPS for the car** | The phone finds its position in seconds where the unit takes minutes: while linked, its position stands in for the unit's, in Maps, Waze and every tile. Companion: Setup step *Position for the car* (location allowed all the time). Car: Settings → Phone and screens → *Use the phone's GPS*, on by default, with the phone's satellites in use. The unit's own GPS takes back over 4 s after the phone stops sending, or when its fix is too wide. Needs root or the unit's ADB on the car side. **Status:** not yet tried on devices |
 | **OBD through the phone** | *OBD through this phone* → *Choose the adapter*: the phone holds the Bluetooth OBD adapter and passes it on, so calls and Android Auto on the unit's Bluetooth no longer get in the way. The car waits 15 s for the phone and lets go at once when the link drops; a phone that stops reading is noticed within seconds and dialled again. See [[Car Data (OBD and CANbox)]] |
 | **Unit log** | Settings → General → About → *Unit log* on the car sends its log to the phone, to share as a bug report |
-| **Ask about a photo** | Car tab: a warning light explained for your car, or a service booklet page read into the servicing planner. See [AI Mechanic and Gemini](AI-Mechanic-and-Gemini#ask-about-a-photo-companion) |
-| **Rescue** | Car tab: for a car screen you're locked out of. From a phone already paired with the car it can clear the steering wheel buttons, go back to the Standard look with the bottom bar, leave split screen, give Home back to the unit's own launcher, or make Dashwheel Home again, with no tap on the car's screen. The car only takes these from its paired phones, logs each one and says whether it worked |
+| **Ask about a photo** | Tools tab: a warning light explained for your car, or a service booklet page read into the servicing planner. See [AI Mechanic and Gemini](AI-Mechanic-and-Gemini#ask-about-a-photo-companion) |
+| **Rescue** | Tools tab: for a car screen you're locked out of. From a phone already paired with the car it can clear the steering wheel buttons, go back to the Standard look with the bottom bar, leave split screen, give Home back to the unit's own launcher, or make Dashwheel Home again, with no tap on the car's screen. The car only takes these from its paired phones, logs each one and says whether it worked |
 | **Second screen pairing** | *Pair a car* scans the Raspberry Pi's code: [[Second Screen Setup and Pairing]] |
-| **Updates** | GitHub edition: updates itself from GitHub (Setup tab). The Play edition (`com.dashwheel.companion`) updates through Google Play |
+| **Updates** | GitHub edition: updates itself from GitHub (Settings). The Play edition (`com.dashwheel.companion`) updates through Google Play |
 
-Companion tabs: **Home**, **Drives**, **Car**, **Setup**.
+Companion tabs: **Home** (follows the drive: Road watch, typing and photo questions one tap away while linked; where the car is and how the last drive went when parked), **Drives**, **Road watch** (the camera, the recorder and its clips) and **Tools** (photo questions, Rescue, the car picture, the registration document, OBD through the phone). **Settings**, behind the gear on Home, holds the connection and *Start in the car*, what the car is allowed, the paired cars and updates.
 
 ## Road watch (experimental)
 
-The phone in its windscreen holder becomes the car's eyes on the road: Companion → **Car** tab → **Road watch**.
+The phone in its windscreen holder becomes the car's eyes on the road: Companion → **Road watch** tab.
 
 - The lane's lines and the vehicle ahead are drawn over the camera's picture, with the distance to it and the time to reach it. Drag the dotted line onto the horizon once the phone is in its holder. The phone can stand upright or sideways.
+- **Placing the phone:** the first time, and by itself when the phone has turned in its holder (once the car is stopped, never while driving), a guide checks that the phone is level, aimed with the horizon a little above the middle, with little dashboard and no windscreen pillar in the picture. Each check turns green with a hint; all green for 3 seconds and the placing is kept. The *Place* button brings it back. Road watch then starts with the right horizon and knows where your dashboard begins.
+- **Signs:** round red speed-limit signs are read on the phone, a limit counts once read twice, and the car shows it for the next 2 km or until the next sign, ahead of the map's limit. A sign that ends a limit is seen too.
+- Vehicles are followed from frame to frame, which cut false collision warnings; cars parked beside the path no longer set one off.
 - The vehicle finder (4.6 MB) is fetched once, on request; without it, only the lane is watched.
 - **On the car:** Settings → Alerts → **Road**, in the design you choose: a tone when the car ahead comes up fast, and when a wheel is on the lane's line without an indicator; *following too close* and *traffic moving off* are said or beep. The lane warnings and the traffic word can each be turned off. The car's own speed and indicators are used when it gives them, else the phone's GPS. Shown on the second screen too, when alerts take it.
 - With no car linked, the phone warns on its own screen with a beep. Linked, its screen dims after half a minute; a tap brings it back. It asks to be plugged in when the battery runs low.
 
 **Record the road** (off until you turn it on): while Road watch runs, the last two minutes are kept on the phone. A knock, a hard brake, the collision warning, the car's hazard lights or a tap keep a **one-minute clip**: one MP4 with the time, the place, the car's own speed and its indicators in the picture, and its notes beside it, with a short buzz. Clips stay on the phone (25 at most, no sound), played, shared or deleted from the *Clips* card. Recording pauses when the phone runs hot or full, and says so.
 
-**Status:** new on 2026-10-23, not yet tried in a car.
+**Let my computer fetch clips** (under *Record the road*, off until turned on): a computer on your Tailscale network downloads the kept clips and their notes, even while the phone is on mobile data. The address carries a key; only requests through Tailscale with the key are answered.
+
+**Status:** new on 2026-10-23, tried on recorded drives and on the phone, not yet in a car.
 
 On Android 13+, a sideloaded app's Notification access is a restricted setting: App info → ⋮ → *Allow restricted settings* first. The companion shows this step.
 
 **Android 15+ phones** (Galaxy S25 and others): companions before 2026-10-04 refused the car on their own hotspot; update the companion. The companion only answers the car on its own hotspot, never on another Wi-Fi or mobile data.
+
+**Over Bluetooth:** a unit with its own SIM and no phone hotspot to join can link over Bluetooth instead: the car dials the phones it is paired with when the hotspot is absent or nobody answers on it. The hotspot is still tried first.
 
 **Status:** link, notifications and calls car-tested; where's my car, typing and the companion updater not yet confirmed in the car.

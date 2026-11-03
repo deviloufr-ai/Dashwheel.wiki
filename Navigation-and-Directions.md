@@ -13,7 +13,7 @@ The **Map** tile: MapLibre with [OpenFreeMap](https://openfreemap.org/) vector t
 
 **Status:** not yet driven in the car (a crash on Start was fixed on 2026-10-04).
 
-**Your own servers:** Settings → Expert → **Map and route servers** takes your own map style, Valhalla routing server and Overpass server (asked first for speed limits, cameras and station names); one tap goes back to the free ones.
+**Your own servers:** Settings → General → Expert → **Map and route servers** takes your own map style, Valhalla routing server and Overpass server (asked first for speed limits, cameras and station names); one tap goes back to the free ones.
 
 ## Directions tile
 
@@ -38,7 +38,7 @@ See [[Apps on the Dashboard]] and [[Root and PMPatch3]].
 
 **Speed limit**, **speed cameras** (warnings off by default), **home and work** drive times, **commute**, **parking timer**: see [[Widgets and Designs]].
 
-Speed limits and cameras come from OpenStreetMap's Overpass servers. When the main one is down, three others are tried and one that failed is left alone for five minutes; while none answers, the tiles say *Map data server not answering* instead of looking like a road with no limit or no camera.
+Speed limits and cameras come from OpenStreetMap's Overpass servers. When the main one is down, three others are tried and one that failed is left alone for five minutes; while none answers, the unit keeps what it read: every answer from a drive is kept for when the servers are down, and Settings → Driving → *Speed cameras on the unit* downloads a whole country's fixed cameras by its code (read again every week). When none answers and nothing is kept, the tiles say *Map data server not answering* instead of looking like a road with no limit or no camera.
 
 ## Where a trip typed into Maps or Waze goes
 

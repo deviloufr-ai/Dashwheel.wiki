@@ -22,6 +22,9 @@ Settings → Driving → **Steering wheel buttons** opens a button map:
 - **Peugeot, Citroën and DS with a Raise CAN box:** wheel buttons the unit gives the same key, like Voice and Phone or the two thumb wheels, are told apart, so each can do its own thing. A button learned before keeps its name, place and action.
 - **The unit does nothing with it:** a CAN box button can be set so only Dashwheel acts on it (switch on the button's page; root on a QF unit). What you set in the unit's own steering wheel study stays as it was.
 - The second screen's **next page** and **previous page** are actions too.
+- **Mode 2:** the *Mode 1 / 2* button switches the whole wheel between two modes. Under *In mode 2* in the button map each button gets a second action (or launches an app); a button with none does its own thing.
+- **Switch screen focus:** with a second screen, this wheel action sends the dashboard buttons (next, previous, up, down) to screen 1 or screen 2 and back. A small dot in the corner of the focused screen shows where they act; with one screen, the dot means mode 2 is on.
+- **FYT units:** the map says when the firmware keeps the wheel keys to itself and takes them from there with one tap (*Take the wheel keys*, Settings → Head unit, acts at once). With root, a line of the unit's log can be tapped on the map to learn a button.
 - The unit's phone and Bluetooth music app no longer comes up by itself: Dashwheel sends it back unless a call is on, you opened it, or you pressed a key left to the unit.
 - Buttons that send nothing to apps: add them by hand and *Listen for it*. Dashwheel listens on several layers (Android keys, the unit's key service, raw input and CAN with root) and keeps the best one.
 

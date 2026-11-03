@@ -34,7 +34,7 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 ## Optional extras
 
 - **OBD adapter:** pair an ELM327 Bluetooth adapter in Android's Bluetooth settings, or plug in a USB OBD cable, then pick it in Settings → Diagnostics → OBD adapter. See [[Car Data (OBD and CANbox)]].
-- **AI mechanic:** a free Google Gemini key in **Settings → Diagnostics → AI mechanic** or **Settings → Expert → Your API keys**. See [[AI Mechanic and Gemini]].
+- **AI mechanic:** a free Google Gemini key in **Settings → Diagnostics → AI mechanic** or **Settings → General → Expert → Your API keys**. See [[AI Mechanic and Gemini]].
 - **Root / PMPatch3:** see [[Root and PMPatch3]] for what they unlock.
 - **Car alerts without root:** `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS`.
 
@@ -42,9 +42,10 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 
 The GitHub edition updates itself from GitHub Releases (the Play edition updates through Google Play):
 
-- At start it checks the latest release. A dot on the **⋮** menu and Settings → General → About offer the update; it downloads ahead on Wi-Fi. *Check for updates* is there too.
+- At start it checks the latest release. A dot on the **⋮** menu and Settings → General → About offer the update; it downloads ahead on Wi-Fi. Tapping the update row checks the chosen channel at once and opens the release notes when a newer build is there, even one you skipped with *Not this version*.
 - Tap it: the release notes show (with a short word on how Dashwheel is made and the Ko-fi QR code beside them, scrolling inside the dialog so *Update now* stays in sight on a 600 px screen), then **Update now**. A hint comes before Android's own install confirmation (apps can't install silently). *Not this version* skips that one release.
-- The companion app does the same on the phone (Setup tab → Updates).
+- **Previous version** (Settings → General → About) lists the last five builds of the channel with their dates. With root or Shizuku the one you pick installs over the current version and keeps your settings. Without either, Android refuses an older build over a newer one: the APK is saved in Download/Dashwheel and the uninstall is offered, with a warning that settings and pairings are lost. Not in the Play edition.
+- The companion app does the same on the phone (Settings, behind the gear on Home → Updates).
 
 ### Beta and stable
 

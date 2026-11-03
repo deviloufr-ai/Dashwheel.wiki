@@ -2,7 +2,7 @@
 
 ![AI mechanic](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/03_ai_mechanic.jpg)
 
-Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Diagnostics → AI mechanic** (or Settings → Expert → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
+Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Diagnostics → AI mechanic** (or Settings → General → Expert → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
 
 ## AI mechanic
 
@@ -49,7 +49,7 @@ Settings → Car → My car: give your car's make, model, engine and year and th
 ## Gemini Live
 
 - **⋮ → Gemini Live**, a bar button, or a steering-wheel button opens Gemini Live in a side panel over the dashboard; a call or reverse gear closes it. It opens the **Gemini app's** Live mode, which only a root shell can start (see [[Root and PMPatch3]]).
-- **Gemini that knows the car** (Settings → Alerts → Gemini): Dashwheel's own voice assistant over the Gemini Live API. It sees every live reading and can switch dashboards, open apps, start navigation, set the volume and run wheel actions. Needs your API key, no root. **Status:** not yet tested in the car.
+- **Gemini that knows the car** (Settings → Alerts → Gemini): Dashwheel's own voice assistant over the Gemini Live API. It sees every live reading and can switch dashboards, open apps, start navigation, set the volume and run wheel actions. You can talk over it and it stops at once; it answers as soon as you stop talking; the music pauses for the conversation and the car's other voices wait (except what can't wait). The microphone is brought up to a quiet driver's level and the assistant no longer answers its own echo. Needs your API key, no root. **Status:** not yet tested in the car.
 
 ### What the assistant can do for you (2026-10-10)
 
