@@ -17,7 +17,7 @@
 
 ## Weather, speed limit or cameras empty
 - *Weather unavailable (no internet connection)*: the unit is offline, check its Wi-Fi or hotspot. Nothing to do with root.
-- *Map data server not answering*: OpenStreetMap's Overpass servers are down; Dashwheel tries four of them and the tiles come back by themselves. You can set your own in Map and route servers.
+- *Map data server not answering*: OpenStreetMap's Overpass servers are down; Dashwheel tries four of them and the tiles come back by themselves. Roads read on your drives are kept, and Settings → Driving → *Speed limits on the unit* downloads the area around the car ahead of time. You can set your own in Map and route servers.
 
 ## Media, directions, notifications empty
 Grant **Notification access** to Dashwheel (one switch covers all three). Start playback or navigation so there's a notification to read.
@@ -45,6 +45,9 @@ See [Second Screen Setup and Pairing](Second-Screen-Setup-and-Pairing#troublesho
 
 ## Some touches don't land
 A screen that feels nothing in one upright strip: Settings → General → Expert → Lab → **Dead touch strip**. Slide a finger across the screen once, check the strip found in red, save: the Settings side bar then grows past it.
+
+## Dashwheel starts with no map and says safe mode
+It failed to start twice in a row. Tap *Retry* on the dashboard; if it comes back, send the crash report it offers.
 
 ## Logs
 Settings → General → About → **Unit log** sends the unit's log to the phone, to share as a bug report. No phone linked? *Save the unit's log here* writes it to the unit's Download → Dashwheel folder, to copy to a USB stick. It includes how the unit started and what Dashwheel read from Waze and Maps (their screens and their tiles), every screen opened since the unit started, the unit's own launcher settings and which app it holds as its home screen. A copy is kept the moment the unit finishes starting, and a report too big for the phone link drops old log lines, never its summary.

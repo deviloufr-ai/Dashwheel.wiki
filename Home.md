@@ -21,7 +21,7 @@
 ## Features
 
 **The dashboard**
-- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 12×7 grid, tile panel, templates you try on your own screen, a dashboard the AI lays out from your words, **Moments** (Home follows the drive), side rail and tabs, upright screens
+- [[Dashboards and Tiles]]: three dashboards to start, up to seven, all at once in the overview, free 36×21 grid, tiles over the map or other tiles, tile panel, templates you try on your own screen, a dashboard the AI lays out from your words, **Moments** (Home follows the drive), side rail and tabs, upright screens
 - [[Widgets and Designs]]: 55+ widgets (the *Now* tile, quick switches you pick, Car problems on your car's picture, drive history...), 60+ designs
 - [[Themes and Skins]]: 14+ themes, whole-design skins (Panorama, after the C4 Picasso's cabin) plus twelve new looks from Liquid to Paper, each arranging Home its own way, one font for the whole launcher, day and night by the car, the sun or set times
 - [[Apps on the Dashboard]]: apps in a window, inside a tile, or side by side; root and PMPatch3

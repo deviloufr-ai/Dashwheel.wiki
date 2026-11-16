@@ -66,7 +66,7 @@ Dashwheel/
 │       │   ├── SystemWidgetPanel.kt               # Hosts real Android AppWidgets inside dashboard tiles
 │       │   ├── SplitLauncher.kt / SplitAccessibilityService.kt # System split-screen + pane swap
 │       │   ├── AdbInstaller.kt / SystemInstaller.kt # Optional priv-app self-install (Magisk / root ADB)
-│       │   ├── PhoneLink.kt / PhoneLinkUi.kt       # Phone link: dials the companion app on the hotspot, reply sheet, pairing QR
+│       │   ├── PhoneLink.kt / PhoneLinkUi.kt       # Phone link: reaches the companion over Bluetooth or the hotspot, reply sheet, pairing QR
 │       │   ├── PhoneCallOverlay.kt                # The phone's calls: caller card with answer / decline / hang up, over any app
 │       │   ├── DriveLog.kt                        # Drive log: each trip + its eco-driving score, saved and sent to the phone
 │       │   ├── UpdateManager.kt                   # GitHub Releases auto-update

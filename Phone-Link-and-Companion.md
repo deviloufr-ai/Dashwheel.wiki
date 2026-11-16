@@ -2,7 +2,9 @@
 
 ![Calls](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/13_calls.jpg)
 
-**Dashwheel Companion** (`dashwheel-companion.apk` in every release) runs on the driver's phone. The phone shares its connection with the head unit through its **hotspot**; the two talk over Wi-Fi.
+**Dashwheel Companion** (`dashwheel-companion.apk` in every release) runs on the driver's phone. The car and the phone talk over **Bluetooth** first, so no hotspot is needed; the phone's **hotspot** also works, and shares its internet with the unit. Settings → Phone → **Connect over**: *Automatic* (Bluetooth, then the hotspot), *Bluetooth only* or *Hotspot only*. On Android 12+ the companion asks for *Nearby devices* in its setup: without it, it can't listen over Bluetooth. **Status:** Bluetooth first since 2026-11-14.
+
+A link that drops is looked for again after 1.5 s; the unit log and the companion's status say why it ended and after how long. The phone's favourites and last calls stay on the Quick dial while the link is briefly down.
 
 ## Pairing
 
@@ -14,9 +16,9 @@ Settings → Phone and screens → **Pair a phone** shows a QR code. Scan it in 
 
 | Feature | |
 |---|---|
-| **Notifications and messages** | Shown in the Notifications widget; read aloud; quick or voice replies; mark read / clear on the phone |
+| **Notifications and messages** | Shown in the Notifications widget; read aloud; quick or voice replies; mark read / clear on the phone. Settings → Phone → *Unit notifications* off leaves out the head unit's own (texts to its SIM, its apps) and keeps the phone's |
 | **Calls** | Phone calls and app calls (WhatsApp, Signal, Telegram…): caller card with Answer / Decline, then Hang up, over any app. Sound stays on the unit's Bluetooth hands-free, so pair the phone with the unit too |
-| **Phone screen** | The phone key of every look and the Quick dial's Phone button open Dashwheel's own phone screen: the unit's phonebook by letter with the favourites first, the phone's last 20 calls, and a keypad with Call. A call goes through the linked phone, else the unit's own Bluetooth on FYT units, else the unit's dialer. The unit's own phone app stays one tap away |
+| **Phone screen** | The phone key of every look and the Quick dial's Phone button open Dashwheel's own phone screen: the unit's phonebook by letter with the favourites first, the phone's last 20 calls, and a keypad with Call. A call goes through the linked phone, else the unit's own Bluetooth on FYT units, else the unit's dialer. The unit's own phone app stays one tap away. The screen closes as the call goes, so the call card shows; a call the phone doesn't confirm within 8 s is placed the unit's own way |
 | **Touchpad** | Home, while the car is linked: slide a finger to move a pointer on the car screen, tap to tap, keep the finger down to long-press, two fingers to scroll. Back and Home buttons press the car's own. Needs the car's accessibility service; the touchpad offers to turn it on |
 | **Phone favourites, agenda, destination** | Favourites for quick dial, the phone's agenda, send a place to the car's navigation |
 | **Where's my car** | Every stop and the saved parking spot go to the phone: *Map* and *Walk there* |
@@ -28,8 +30,8 @@ Settings → Phone and screens → **Pair a phone** shows a QR code. Scan it in 
 | **Car picture** | Build [[My Car Picture]] from photos, or from a 3D model (`.glb`, or a `.dwcar` car pack), and send it (photos are turned upright and resized, so camera pictures and HEIC go through). *Choose a file* takes a 3D model too |
 | **Shared dashboards** | Scan a dashboard's QR code and the companion sends it to the car, which shows it before it replaces yours. See [Dashboards and Tiles](Dashboards-and-Tiles) |
 | **Phone's GPS for the car** | The phone finds its position in seconds where the unit takes minutes: while linked, its position stands in for the unit's, in Maps, Waze and every tile. Companion: Setup step *Position for the car* (location allowed all the time). Car: Settings → Phone and screens → *Use the phone's GPS*, on by default, with the phone's satellites in use. The unit's own GPS takes back over 4 s after the phone stops sending, or when its fix is too wide. Needs root or the unit's ADB on the car side. **Status:** not yet tried on devices |
-| **OBD through the phone** | *OBD through this phone* → *Choose the adapter*: the phone holds the Bluetooth OBD adapter and passes it on, so calls and Android Auto on the unit's Bluetooth no longer get in the way. The car waits 15 s for the phone and lets go at once when the link drops; a phone that stops reading is noticed within seconds and dialled again. See [[Car Data (OBD and CANbox)]] |
-| **Unit log** | Settings → General → About → *Unit log* on the car sends its log to the phone, to share as a bug report |
+| **OBD through the phone** | *OBD through this phone* → *Choose the adapter*: the phone holds the Bluetooth OBD adapter and passes it on, so calls and Android Auto on the unit's Bluetooth no longer get in the way. The car waits 15 s for the phone and lets go at once when the link drops; a phone that stops reading is noticed within seconds and dialled again. Why the adapter failed or dropped shows under the status on the phone. See [[Car Data (OBD and CANbox)]] |
+| **Unit log** | Settings → General → About → *Unit log* on the car sends its log to the phone, to share as a bug report; it also lands in the phone's Download/Dashwheel folder. Crash and compatibility reports go the same way, and the companion's GitHub button opens them as a filled-in issue |
 | **Ask about a photo** | Tools tab: a warning light explained for your car, or a service booklet page read into the servicing planner. See [AI Mechanic and Gemini](AI-Mechanic-and-Gemini#ask-about-a-photo-companion) |
 | **Rescue** | Tools tab: for a car screen you're locked out of. From a phone already paired with the car it can clear the steering wheel buttons, go back to the Standard look with the bottom bar, leave split screen, give Home back to the unit's own launcher, or make Dashwheel Home again, with no tap on the car's screen. The car only takes these from its paired phones, logs each one and says whether it worked |
 | **Second screen pairing** | *Pair a car* scans the Raspberry Pi's code: [[Second Screen Setup and Pairing]] |

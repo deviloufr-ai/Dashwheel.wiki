@@ -73,6 +73,13 @@ After the C4 Picasso's cabin, in night blue and day pearl:
 
 Works upright. **Status:** emulator only.
 
+### Open and Heads-up (2026-11)
+
+- **Open** (Settings → Look → Colours): every widget drawn straight on the page, no card and no rim. Tiles that wear their own design keep it. The same frameless face is a design on every widget's shelf, so one tile can go frameless under any look.
+- **Heads-up** (with the new looks): the live map as the page, frameless widgets with a fade at the map's foot, and the music as a disc with its progress as a ring.
+
+**Status:** emulator only.
+
 ### Twelve new looks (2026-10-13)
 
 After this year's car and phone design. Each one arranges Home its own way when chosen, with *Undo*.

@@ -51,9 +51,13 @@ The GitHub edition updates itself from GitHub Releases (the Play edition updates
 
 Settings → General → About → **Beta updates**. On, you get each new version as soon as it is built; off, only versions that were tried first. Every build that passes lint and the unit tests is published as a beta `v1.0.<build>` (its notes are the commit messages); a beta becomes the stable update only when it is promoted by hand.
 
+## Safe mode
+
+When Dashwheel fails to start twice in a row, the next start leaves the maps, the 3D car and Android widgets off and says so on the dashboard; *Retry* puts everything back. Units with an old graphics chip (below OpenGL ES 3.0) get a placeholder instead of the map, the Canvas map and the 3D car.
+
 ## Crash and compatibility reports
 
-- After a crash, Dashwheel keeps the error and offers to send it at the next start, once parked: a QR code for your phone, or the unit's browser. It opens as a GitHub issue; nothing personal goes in it.
+- After a crash, Dashwheel keeps the error and offers to send it at the next start, once parked: with the companion linked, the whole report goes to the phone; otherwise a short QR code (up to 500 characters, readable on a car screen) or *Open here* for the whole report. It opens as a GitHub issue; nothing personal goes in it.
 - Settings → General → About → **Report how it works**: mark what works on your unit; the report adds its model, firmware and Dashwheel's version and opens as a GitHub issue. These reports feed [[Tested Hardware]].
 
 ## Permissions
