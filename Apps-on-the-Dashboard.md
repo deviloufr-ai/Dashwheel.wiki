@@ -16,7 +16,9 @@ Besides app icons (a tap opens the app full screen, even on units whose freeform
 
 **Text and icon size of a window tile:** a window tile (Waze, YouTube Music…) has its own *Text and icon size* stepper in its tile panel. At any size but 100 % the app runs inside the tile, drawn at that size (Waze bigger); back at 100 % it floats as a window again. Needs PMPatch3; the page's own text size leaves floating windows alone.
 
-**Typing in an app inside a tile** (an address in the map's search box) works without opening the app full screen. A tap on a text field such as Waze's *Where to?* opens it and its keyboard at once, and the app you touch always gets the keyboard. The head unit sometimes reports one press twice; the app in the tile only ever gets it once.
+**Typing in an app inside a tile** (an address in the map's search box) works without opening the app full screen. A tap on a text field such as Waze's *Where to?* opens it and its keyboard at once, and the app you touch always gets the keyboard. The head unit sometimes reports one press twice; the app in the tile only ever gets it once. While its keyboard is up the app keeps the focus, so a tap on a suggestion under Waze's search field is no longer lost.
+
+**An app on no tile stops drawing** (checked every 5 s), which saves the unit's processor, unless it plays or buffers, is a navigation app, or the second screen copies it. After a wake-up, Waze on its tile is closed and reopened once, not twice.
 
 **Music apps in a tile come to their player** when a new song starts (YouTube Music's player, Spotify's *Now playing*; with YouTube Music in Video mode the clip shows in the tile). The app is left alone when the tile was touched in the last 30 s, when the same song plays again after a pause, or for a window tile while another app covers the dashboard. On units that open every screen on the main screen first (the K706), an app inside a tile stays where it is, so the player no longer flashes over the dashboard at each song.
 

@@ -45,11 +45,12 @@ For cars with a second, LPG tank, whose level the car's gauge doesn't know. Sett
 
 Each fill-up keeps the price paid that day: the pump's price where the feed below knows it, else the last price paid, flagged as a guess. Set the real one on the car's Fuel tile (parked) or in the Companion's month report; drive costs and the eco cards count at the last price paid, with the *My car* figure only until the first fill-up.
 
-## Fuel prices (France, Germany)
+## Fuel prices (France, Germany, Spain)
 
-The **Fuel prices** tile lists the cheapest stations within 15 km for your fuel. Tap one to navigate there. The feed follows the country you are in:
+The **Fuel prices** tile lists the cheapest stations within 15 km for your fuel (Settings → Driving → *Fuel stations nearest first* sorts them by distance; the cheapest keeps its green price). Tap one to navigate there. The feed follows the country you are in:
 
 - **France:** the government's free open data, no key.
-- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → General → Expert → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
+- **Germany:** paste a free [Tankerkönig](https://creativecommons.tankerkoenig.de/) key in Settings → Phone and screens → **Your API keys**; the tile then shows open stations around you, named, with the credit in its header. Without a key it says where to paste one.
+- **Spain:** the government's free official feed, no key; stations show their brand.
 
 **Status:** emulator-tested; thresholds are first guesses, tuned as the car gives feedback.

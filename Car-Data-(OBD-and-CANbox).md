@@ -9,10 +9,10 @@ Dashwheel reads the car two ways: an **ELM327 OBD adapter** (Bluetooth or USB ca
 - **Readings:** speed, revs, coolant and intake temperature, throttle, engine load, fuel level, module voltage. Speed and revs are read about every 0.7 s, in one combined request on CAN cars (back to one each if the car or adapter refuses it), the rest in turn. When the engine computer never answers, or goes quiet while moving, the **GPS speed** shows instead of a stuck 0.
 - **Fault codes:** read and erase (modes 03 / 04 / 07), engine lamp state, a raw-replies view for debugging. Works with CAN cars whose computers all answer a broadcast (headers on or off). The answers of two computers are no longer mixed up, the scan isn't re-run on a reconnect within 10 minutes, and *Clear* only reports done when the car confirmed it. Codes are spoken by name, and a fault the car already reported only counts as new again after 3 days unseen or once the codes are erased.
 - **Older (K-line) cars:** the adapter gets up to 12 s to find the protocol; an adapter that never answers is given up in about 10 s.
-- **Connects by itself** when the ignition comes on and recovers from drops; it stays connected while the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) shows readings. Turn **Connect by itself** off (Settings → Diagnostics → OBD adapter) to keep the adapter paired but connect only when you tap OBD in the bar.
+- **Connects by itself** when the ignition comes on and recovers from drops; it stays connected while the [second screen](Second-Screen-%28Raspberry-Pi%29-%E2%80%90-experimental) shows readings. Turn **Connect by itself** off (Settings → Car data → OBD adapter) to keep the adapter paired but connect only when you tap OBD in the bar.
 - **Leaves CarPlay and Android Auto alone:** while either starts, and for 45 s after it connects, Dashwheel doesn't call the adapter.
-- **My readings:** Settings → Diagnostics → **My readings**: type any OBD request with the formula that turns its answer into a value, and *Test* shows the car's raw answer and the result. Readings can use the others by name (speed, rpm, coolant, load, LPG level, your own) with + - * /, min, max, abs, round, if and comparisons. **Running totals** add a value up over time, so litres an hour become litres used, each with a Reset. The **My readings** tile shows them; *Add examples* sets up LPG use from the air flow; on a VW diesel it offers boost, boost target, oil temperature, torque and power. **Any reading can stand for a car element** (speed, revs, temperatures, fuel level, range, volts, consumption, parking brake, reverse, headlights, indicators, belt, each door): the gauges, car status and door alert then show it ahead of the built-in value. Only read requests and safe diagnostic sessions are accepted: nothing can write to the car or clear codes. **Status:** emulator only.
-- **Advanced readings (experimental):** Settings → General → Expert → Lab → *Advanced readings* tries standard PIDs, then requests proposed by the AI for your car (e.g. DPF soot load), keeping only those that answer plausibly and steadily.
+- **My readings:** Settings → Car data → **My readings**: type any OBD request with the formula that turns its answer into a value, and *Test* shows the car's raw answer and the result. Readings can use the others by name (speed, rpm, coolant, load, LPG level, your own) with + - * /, min, max, abs, round, if and comparisons. **Running totals** add a value up over time, so litres an hour become litres used, each with a Reset. The **My readings** tile shows them; *Add examples* sets up LPG use from the air flow; on a VW diesel it offers boost, boost target, oil temperature, torque and power. **Any reading can stand for a car element** (speed, revs, temperatures, fuel level, range, volts, consumption, parking brake, reverse, headlights, indicators, belt, each door): the gauges, car status and door alert then show it ahead of the built-in value. Only read requests and safe diagnostic sessions are accepted: nothing can write to the car or clear codes. **Status:** emulator only.
+- **Advanced readings (experimental):** Settings → Car data → *Advanced readings* tries standard PIDs, then requests proposed by the AI for your car (e.g. DPF soot load), keeping only those that answer plausibly and steadily.
 
 Generic OBD only sees engine / emissions faults: ABS, airbag and body faults need the maker's tool.
 
@@ -20,7 +20,7 @@ Generic OBD only sees engine / emissions faults: ABS, airbag and body faults nee
 
 ### How Dashwheel reaches the adapter
 
-Everything about the adapter is in **Settings → Diagnostics → OBD adapter**: which adapter, *Forget*, and *OBD reached through*.
+Everything about the adapter is in **Settings → Car data → OBD adapter**: which adapter, *Forget*, and *OBD reached through*.
 
 | Way | Setup | Status |
 |---|---|---|
@@ -47,10 +47,10 @@ Everything about the adapter is in **Settings → Diagnostics → OBD adapter**:
 Doors, bonnet, tailgate, fuel level, lights, mileage, trip and consumption, range, reversing, ignition (ACC), seat belt, tyre pressures, steering angle, parking radar, climate, **outside temperature**: whatever your CAN box and car provide.
 
 - **The unit's MCU without root:** on ROCO K706 / QF units Dashwheel listens to the unit's MCU directly. Doors, learned fuel and range, supply voltage, headlights, the CAN monitor and steering-wheel learning work without root where this works.
-- **Outside temperature** comes from the car's own sensor, without internet, and replaces the weather's temperature wherever one is shown; there is an *Outside* bar readout too.
+- **Outside temperature** comes from the car's own sensor (through the head unit, else the OBD adapter's outside air reading), without internet, and replaces the weather's temperature wherever one is shown; there is an *Outside* bar readout too.
 - **Radio:** the station's RDS name and radio text reach the radio tile even with the radio screen closed.
 - Without the MCU feed, doors and car status need the one-time `WRITE_SECURE_SETTINGS` grant or root. See [[Root and PMPatch3]].
-- **FYT units need no root at all:** Dashwheel binds the firmware's own CAN service (`com.syu.ms`), as any app may. Speed and revs come from it, the doors and other signals from what you teach in the Signal Finder, and the CAN monitor lists its codes live. Waiting for testers.
+- **FYT units need no root at all:** Dashwheel binds the firmware's own CAN service (`com.syu.ms`), as any app may. Speed and revs come from it, the doors and other signals from what you teach in the Signal Finder (which also listens to the main module, where some cars give reverse, the parking sensors and the doors), and the CAN monitor lists its codes live. Waiting for testers.
 - The fuel level can be **learnt** for cars whose OBD reports none.
 - The ignition signal drives OBD reconnects, the start-up briefing and saving the parking spot.
 
@@ -84,7 +84,7 @@ Settings → Car → **USB CAN adapter**: a CANable or other slcan adapter wired
 
 ## Car signals: teach Dashwheel your car
 
-Settings → Diagnostics → **Car signals** shows what Dashwheel reads from the car and where it comes from.
+Settings → Car data → **Car signals** shows what Dashwheel reads from the car and where it comes from.
 
 - A learned door's new state counts once it has held for about a second, so a flickering door no longer jumps between Closed and Open. The **Doors** tile is offered as soon as a door is taught, with no root.
 - **Find** teaches it a missing signal: open and close a door three times as the voice asks (from outside the car if you like), then pick what changed. Works for **doors, reverse gear, headlights and the driver's seat belt**; learned signals feed the door alert, the reverse view, the dark look and the belt reminder.

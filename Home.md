@@ -28,8 +28,8 @@
 
 **The car**
 - [[Car Data (OBD and CANbox)]]: ELM327 OBD over Bluetooth, a USB cable or the phone, Deep OBD, your own readings, tyres from a USB TPMS receiver, the head unit's own car data, the trip computer and every warning of a Peugeot, Citroën or DS
-- [[AI Mechanic and Gemini]]: fault codes explained, **sensor watch** (a word before a fault code shows up), start-up briefing, Gemini Live, the assistant that knows the car
-- [[Car Care and Servicing]]: car profile, registration scan, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices
+- [[AI Mechanic and Gemini]]: fault codes explained by Gemini, Claude or an OpenAI-compatible server, **sensor watch** (a word before a fault code shows up), start-up briefing, Gemini Live, the assistant that knows the car
+- [[Car Care and Servicing]]: car profile, registration scan, particle filter, warm-up, battery, servicing planner, LPG tank, fuel prices (France, Germany, Spain)
 - [[Reverse View]]: Dashwheel's own reversing screen with steering lines and parking radar
 - [[My Car Picture]]: your own car (photo or 3D) in the tiles and alerts, live in 3D on the Car problems card
 
@@ -39,7 +39,7 @@
 - [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
 
 **Phone and screens**
-- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, a **touchpad** (the phone moves a pointer on the car screen), **Road watch** (the phone's camera watches the road and reads speed-limit signs, experimental)
+- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, a **touchpad** (the phone moves a pointer on the car screen), **Road watch** (the phone's camera watches the road and reads speed-limit signs; a 3D road and a HUD view; experimental)
 - [[Second Screen (Raspberry Pi) ‐ experimental]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**

@@ -38,7 +38,7 @@ See [[Alerts and ROM Pop-ups]].
 
 With a 3D model in the pack, the *Car problems* card turns your car to the most serious problem, zooms in and makes the faulty part glow (a dead brake bulb lights its own lamp), with the problem's number pinned on it.
 
-- Tap a problem in the list, or its chip on the car, and the car swings round to it. Engine faults open the bonnet, door faults the door, boot faults the tailgate. *Whole car* shows all of it.
+- Tap a problem in the list, or its chip on the car, and the car swings round to it. Engine faults open the bonnet, door faults the door, boot faults the tailgate. *Whole car* shows all of it. The car turns the way the finger swipes. With Settings → Dashwheel → Expert → *Experimental features* on, the 3D car opens the doors, boot or bonnet open on the real car and lights its lamps with the headlights.
 - Parked, turn the car with a finger.
 - The car is drawn only while it moves: nothing is spent while it sits still. Smaller tiles keep the pictures.
 - Not on Android emulators (their graphics can't run it).

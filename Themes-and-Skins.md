@@ -2,7 +2,7 @@
 
 ![Skins](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/06_skins.jpg)
 
-Settings → **Look** → *Dashboard theme*. Every theme has a light and a dark version.
+Settings → **Display and look** → *Dashboard theme*. Every theme has a light and a dark version.
 
 ## The Look page
 
@@ -15,20 +15,24 @@ Settings → **Look** → *Dashboard theme*. Every theme has a light and a dark 
 
 **Status:** emulator only, new on 2026-10-13; on the unit only as beta builds after 2026-10-14.
 
-**Day and night** (Settings → Look): Light, Dark or **Auto**. Auto follows the **Sun** by default, or asks what switches it:
+**Day and night** (Settings → Display and look): Light, Dark or **Auto**. Auto follows the **Sun** by default, or asks what switches it:
 - **Car:** the headlights and dusk. On QF units Android's dark theme no longer makes it go dark.
 - **Sun:** sunrise and sunset where the car is, worked out on the unit without internet; shows today's times.
 - **Set times:** when the light version starts and when the dark one starts.
 
 The second screen's brightness follows the same choice. **Status:** emulator-tested, new on 2026-10-09 (fixes a dashboard that stayed dark at midday on units whose night signal never turns off).
 
-**Font** (Settings → Look → *Font*): the look's own, Sans, Condensed, Serif, Mono, Casual or Light, each chip drawn in its own face. It reaches every text, the speed and clock numerals included; fonts the unit already ships, nothing to download. Looks that bring their own face keep it until a font is picked.
+**Font** (Settings → Display and look → *Font*): the look's own, Sans, Condensed, Serif, Mono, Casual or Light, each chip drawn in its own face. It reaches every text, the speed and clock numerals included; fonts the unit already ships, nothing to download. Looks that bring their own face keep it until a font is picked.
 
 **Bar size** (Settings → Dashboard → *Bottom bar*): Normal, Large or Larger, for every look. A long press on the bar gets there too.
 
+## Motion while driving
+
+The looks' background motion holds still while the car moves. Settings → Display and look → **Motion while driving** keeps the Futuristic hologram and every other look moving on the road (off by default).
+
 ## Start-up animation
 
-Dashwheel starts with a full-screen animation until the apps are in their tiles, instead of a frozen picture of the dashboard. Settings → Look → **Start-up animation**: *Welcome lights* (the default), *Assemble* (lists your tiles' apps as they come in), *Ignition*, *Night road*, *Blueprint* (draws your own Home tiles before opening onto the dashboard) and *Aurora*; tap one to see it full screen. *Still picture* keeps the old way. **Status:** new on 2026-10-22, emulator only.
+Dashwheel starts with a full-screen animation until the apps are in their tiles, instead of a frozen picture of the dashboard. Settings → Display and look → **Start-up animation**: *Welcome lights* (the default), *Assemble* (lists your tiles' apps as they come in), *Ignition*, *Night road*, *Blueprint* (draws your own Home tiles before opening onto the dashboard) and *Aurora*; tap one to see it full screen. *Still picture* keeps the old way. **Status:** new on 2026-10-22, emulator only.
 
 ## Themes
 
@@ -49,7 +53,7 @@ When Google Maps is docked, the skin frames it too (porthole, chrome bezel, CRT 
 
 ### Six more skins (2026-10-09)
 
-Settings → Look → *Dashboard theme* → *Show all … themes*:
+Settings → Display and look → *Dashboard theme* → *Show all … themes*:
 
 | Skin | Look |
 |---|---|
@@ -75,7 +79,7 @@ Works upright. **Status:** emulator only.
 
 ### Open and Heads-up (2026-11)
 
-- **Open** (Settings → Look → Colours): every widget drawn straight on the page, no card and no rim. Tiles that wear their own design keep it. The same frameless face is a design on every widget's shelf, so one tile can go frameless under any look.
+- **Open** (Settings → Display and look → Colours): every widget drawn straight on the page, no card and no rim. Tiles that wear their own design keep it. The same frameless face is a design on every widget's shelf, so one tile can go frameless under any look.
 - **Heads-up** (with the new looks): the live map as the page, frameless widgets with a fade at the map's foot, and the music as a disc with its progress as a ring.
 
 **Status:** emulator only.

@@ -16,6 +16,8 @@ Settings → **Alerts**. One style per alert, each with a live **Try it**:
 
 Kinds: **calls**, **doors**, **parking radar**, **climate**, **tyres**, **seat belt**, **volume**, **messages**, **Gemini**, and **Road** (Road watch's warnings from the phone's camera, experimental: see [Phone Link and Companion](Phone-Link-and-Companion#road-watch-experimental)). Each can be spoken too: Settings → **Alerts** lists every event in one grid, with *Say*, *Show* and *Try*. Alert colours come with a word, not colour alone.
 
+**Lights left on:** a front door opening with the lights on and the engine off shows and says *The lights are still on*. Hiding the tyre pop-ups also hides the TPMS app's own alarms and its full-screen *device error*; the app keeps reading the tyres.
+
 **Doors opening:** in every design, a door, the tailgate or the bonnet opens and shuts on your car in the warning colour, from frames drawn from your 3D model. Without them, the bonnet lifts out of the car's picture on its hinge. The side panel and full screen show your car in 3D, turned to what is open, when the model has hinges but no frames. See [[My Car Picture]].
 
 **Parking radar:** with the Card design, Settings → Alerts lets you pick where the card sits: Top, Left, Right or Bottom (on a vertical screen the bottom, under the camera picture, is the default). Out of reverse, the pop-up goes once nothing has come closer for 8 seconds, or at a tap on it or beside it, and comes back as soon as something gets closer or you reverse. Settings → Driving → Reverse view → *Car colour on the radar*: the theme's own, black, graphite, silver, white, red, blue, green, beige or dark brown, for the drawn car here and in the [[Reverse View]].

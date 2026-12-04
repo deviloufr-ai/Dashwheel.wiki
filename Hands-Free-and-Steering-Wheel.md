@@ -10,7 +10,7 @@ Tapping a head unit while driving is a hassle, so Dashwheel tries to do things b
 - **Messages** from the phone read aloud, with quick or voice replies.
 - **Speed limit** said once per limit, as "Over the limit, 80"; off until you turn it on. **Weather warnings** (orange, red) spoken.
 - Turn instructions go ahead of other sentences; old ones are never said after a call or a reverse.
-- **Quiet** (in the ⋮ menu and on the wheel) stops the voice at once and keeps every unasked sentence quiet for the drive; the wheel's *Dismiss* also stops the voice.
+- **Quiet** (a quick switch in the menu button's quick panel, and on the wheel) stops the voice at once and keeps every unasked sentence quiet for the drive; the wheel's *Dismiss* also stops the voice.
 - One voice language for everything; spoken lines use full words (kilometres, revs, kilometres an hour).
 
 ## Steering-wheel buttons
@@ -25,7 +25,7 @@ Settings → Driving → **Steering wheel buttons** opens a button map:
 - **Keys beside the screen** (Home, Back, volume, screen light) land on the same map. On a K706 with root, *The unit does nothing with it* moves that key in the firmware's touch key file to a spare code, so only Dashwheel acts on it; switch it off or remove the button and the key gets its own job back. **Status:** tried on the unit (Vol− as Play/pause).
 - **Mode 2:** the *Mode 1 / 2* button switches the whole wheel between two modes. Under *In mode 2* in the button map each button gets a second action (or launches an app); a button with none does its own thing.
 - **Switch screen focus:** with a second screen, this wheel action sends the dashboard buttons (next, previous, up, down) to screen 1 or screen 2 and back. A small dot in the corner of the focused screen shows where they act; with one screen, the dot means mode 2 is on.
-- **FYT units:** the map says when the firmware keeps the wheel keys to itself and takes them from there with one tap (*Take the wheel keys*, Settings → Head unit, acts at once, and again at every start). Mute on and off show as two buttons, to bind pause and play. With root, a line of the unit's log can be tapped on the map to learn a button.
+- **FYT units:** the map says when the firmware keeps the wheel keys to itself and takes them from there with one tap (*Take the wheel keys*, Settings → Head unit, acts at once and again at every start; keys lost to the firmware after a reboot or to its Bluetooth app are taken back within a second). The firmware only hands over the voice, call and music keys: volume and mute stay with it. **While CarPlay runs** the keys are left to it, and a button bound to play, pause, next or previous steers CarPlay through the firmware. Mute on and off show as two buttons, to bind pause and play. With root, a line of the unit's log can be tapped on the map to learn a button.
 - The unit's phone and Bluetooth music app no longer comes up by itself: Dashwheel sends it back unless a call is on, you opened it, or you pressed a key left to the unit.
 - Buttons that send nothing to apps: add them by hand and *Listen for it*. Dashwheel listens on several layers (Android keys, the unit's key service, raw input and CAN with root) and keeps the best one.
 

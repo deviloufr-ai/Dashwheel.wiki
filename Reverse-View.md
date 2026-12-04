@@ -6,7 +6,8 @@ Settings → Driving → **Reverse view**. Dashwheel's own reversing screen on Q
 
 *The **Try it** preview (made-up data): distance lines, steering lines and the rear radar around the car.*
 
-- **Camera + radar**, **camera only** or **radar only**. With *Camera + radar* the radar sits in its own panel on the driver's side, camera beside it.
+- **Camera + radar**, **camera only** or **radar only**. With *Camera + radar* the radar sits in its own panel on the driver's side, camera beside it; on an upright screen the camera is on top and the radar under it.
+- The reverse screen closes when the ignition goes off.
 - **Distance lines** in colour and **steering lines** that bend with the wheel (from the CAN box's steering angle), as far as your car's wheel really turns, also when the car app's own moving lines are off. Adjust has a *Steering lines* setting to bend them more or less.
 - **Radar** from the parking sensors (closest distance, distance rings, glowing sensors), drawn around [your car seen from above](My-Car-Picture). It says *Something in front* when the nearest obstacle is in front.
 - **Radar look:** with the ground the camera filmed, plain, or like the parking radar pop-up. **Car colour on the radar:** the theme's own, black, graphite, silver, white, red, blue, green, beige or dark brown, also used by the parking radar pop-up.
@@ -20,7 +21,7 @@ Settings → Driving → **Reverse view**. Dashwheel's own reversing screen on Q
 | **Car app** | Dashwheel's lines and radar over the unit's own camera screen | Accessibility service |
 | **Dashwheel** | Dashwheel takes the camera over: own picture, no stock lines. The picture is turned the way the car app turns it; Adjust has *Mirror picture* if it still looks wrong | Root shell, camera permission |
 
-With **Dashwheel**, the camera opens as soon as the car app lets go of it (about 0.3 to 0.6 s sooner since 2026-11-13). A picture that stays black for 3 s is given up for the car app's.
+With **Dashwheel**, the camera opens as soon as the car app lets go of it (about 0.3 to 0.6 s sooner since 2026-11-13). A picture that stays black for 3 s is given up for the car app's. A car app slow to let go of the camera (5 s seen on a K706) no longer ends the reverse. On units where Dashwheel can't hand the camera back (FYT, Topway and others), a failed try turns *Dashwheel* off, so the next reverse shows the car's own picture instead of a black screen.
 
 On units with a **front camera**, the takeover no longer flashes the front camera and gives up, and the car app's *Front Camera* shows in the app list again.
 

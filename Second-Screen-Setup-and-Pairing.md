@@ -106,7 +106,7 @@ If no head unit links for 3 minutes, the pairing code shows again.
 | **App on the screen** | The app shown in *An app* mode |
 | **Rear-seat screen** | The driver can't see it: video apps may play while driving |
 | **Turn the picture upside down** | For a screen mounted the other way up; the Pi turns everything, its logo included, in the display hardware |
-| **Brightness by day / Brightness at night** | A backlight level for each, shown on the screen exactly as set. Day and night follow **Settings → Look → Day and night**. Shown once a Pi wired to the monitor's brightness buttons has linked; also the *Pi screen brightness* widget. Right after the Pi starts, the first change takes a few seconds longer |
+| **Brightness by day / Brightness at night** | A backlight level for each, shown on the screen exactly as set. Day and night follow **Settings → Display and look → Day and night**. Shown once a Pi wired to the monitor's brightness buttons has linked; also the *Pi screen brightness* widget. Right after the Pi starts, the first change takes a few seconds longer |
 | **Picture height** | 480, 720 or 1080; lower is lighter on the phone's Wi-Fi |
 | **Steering-wheel keys** | *Learn a key*: press the wheel button that should turn the cluster's page. *Forget the keys* clears them |
 | **Media keys turn pages** | A long press on next / previous turns the cluster's page |

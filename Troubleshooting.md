@@ -2,7 +2,7 @@
 
 ## Install and updates
 - **App not installed** on update: the installed copy was signed with another key. Uninstall once, reinstall.
-- **Update never shows:** check the unit has internet; Settings → General → About → *Check for updates*. Want the newest builds first? Turn on *Beta updates* there.
+- **Update never shows:** check the unit has internet; Settings → Dashwheel → About → *Check for updates*. Want the newest builds first? Turn on *Beta updates* there.
 - **The update dialog has no Update button** on a 600 px screen: fixed on 2026-10-15, the notes now scroll inside it. Update once by downloading the APK.
 - **Dashwheel crashed:** it offers to send the error at the next start, once parked.
 
@@ -11,7 +11,7 @@
 2. An ELM327 takes one connection: unpair it from the phone or the unit's own Bluetooth app if they grab it.
 3. OBD dies when the phone connects to the unit: on QF units the phone and the adapter share one Bluetooth radio, and a phone whose Android Auto keeps trying to start wirelessly jams it. Turn wireless Android Auto off on the phone (or deny Android Auto the *Nearby devices* permission), or let the phone hold the adapter (*OBD through this phone* in the companion). Dashwheel then restarts the module by itself with root or the unit's ADB; the adapter is back about a minute later.
 4. **The head unit refuses your Bluetooth adapter** (some Joying units only take their own devices): use a USB OBD cable instead, see [[Car Data (OBD and CANbox)]].
-5. **USB adapter not found:** tap OBD and pick it at the top of the list. In Settings → Diagnostics → OBD adapter, *OBD reached through* must be Automatic or USB.
+5. **USB adapter not found:** tap OBD and pick it at the top of the list. In Settings → Car data → OBD adapter, *OBD reached through* must be Automatic or USB.
 6. **Tyre pressures went blank** after plugging in a USB TPMS receiver: fixed on 2026-10-12, Dashwheel no longer takes the receiver for an OBD cable.
 7. The Car problems tile shows the adapter's raw replies: include them in an issue.
 
@@ -44,13 +44,16 @@ With root, Dashwheel unplugs and replugs the unit's TPMS box by itself: see [Car
 See [Second Screen Setup and Pairing](Second-Screen-Setup-and-Pairing#troubleshooting).
 
 ## Some touches don't land
-A screen that feels nothing in one upright strip: Settings → General → Expert → Lab → **Dead touch strip**. Slide a finger across the screen once, check the strip found in red, save: the Settings side bar then grows past it.
+A screen that feels nothing in one upright strip: Settings → Display and look → **Dead touch strip**. Slide a finger across the screen once, check the strip found in red, save: the Settings side bar then grows past it.
 
 ## Dashwheel starts with no map and says safe mode
 It failed to start twice in a row. Tap *Retry* on the dashboard; if it comes back, send the crash report it offers.
 
+## Report a problem from the car
+The **Report a problem** quick switch (Quick switches tile or the quick panel) saves the unit's log, pictures of both screens, the Pi's own report and your spoken words in the unit's Download → Dashwheel folder. It stays lit while it records; a second tap starts no second report.
+
 ## Logs
-Settings → General → About → **Unit log** sends the unit's log to the phone, to share as a bug report. No phone linked? *Save the unit's log here* writes it to the unit's Download → Dashwheel folder, to copy to a USB stick. It includes how the unit started and what Dashwheel read from Waze and Maps (their screens and their tiles), every screen opened since the unit started, the unit's own launcher settings and which app it holds as its home screen. A copy is kept the moment the unit finishes starting, and a report too big for the phone link drops old log lines, never its summary.
+Settings → Dashwheel → About → **Unit log** sends the unit's log to the phone, to share as a bug report. No phone linked? *Save the unit's log here* writes it to the unit's Download → Dashwheel folder, to copy to a USB stick. It includes how the unit started and what Dashwheel read from Waze and Maps (their screens and their tiles), every screen opened since the unit started, the unit's own launcher settings and which app it holds as its home screen. A copy is kept the moment the unit finishes starting, and a report too big for the phone link drops old log lines, never its summary.
 
 ## The unit's screen-off key turns the screen back on
 Fixed on 2026-10-10: update Dashwheel.

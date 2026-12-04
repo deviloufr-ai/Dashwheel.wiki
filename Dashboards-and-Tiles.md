@@ -54,7 +54,7 @@ New installs start with **three dashboards in a row**: Home and the two beside i
 
 ## Tour of the basics
 
-After the first setup, six tips over your own dashboard light up the real buttons: changing dashboard, moving and resizing tiles, adding things, the look, the OBD adapter, the steering-wheel buttons. Replay: Settings → General → About → *Tour of the basics*.
+After the first setup, six tips over your own dashboard light up the real buttons: changing dashboard, moving and resizing tiles, adding things, the look, the OBD adapter, the steering-wheel buttons. Replay: Settings → Dashwheel → About → *Tour of the basics*.
 
 ## Templates
 
@@ -91,7 +91,7 @@ Home can change by itself to fit the moment of the drive; the dashboards beside 
 
 The **Canvas** theme puts a full-bleed map behind glass tiles, with a journey strip at the top (next turn, ETA, rain, break, sunset, fuel on arrival):
 
-- **Under the dashboard** (Settings → Look, with Canvas): the built-in map, or **Google Maps / Waze** (needs PMPatch3, see [[Root and PMPatch3]]).
+- **Under the dashboard** (Settings → Display and look, with Canvas): the built-in map, or **Google Maps / Waze** (needs PMPatch3, see [[Root and PMPatch3]]).
 - **Side rail** and **tabs** are choices in Settings → Dashboard, for every look: *Side rail instead of the bottom bar* puts the bar's buttons down the driver's side, *Tabs instead of swiping* picks one dashboard at a time from the rail. Tabs show by themselves when a map app is under the dashboards; touches between tiles reach the map.
 - The **dashboard bar** (rail, or the *Dashboard bar* widget in other themes) holds your dashboards and apps; add or rename dashboards from it.
 - **Auto-switch:** a dashboard can open by itself when parked, when driving, when navigation starts, when the fuel gets low, or on a new engine fault. *Parked* comes up only after a drive, once the car has stood still for a while; the launcher always starts on Home.
@@ -106,11 +106,11 @@ Settings → Head unit → **Screen**: Auto / Horizontal / Vertical. Auto reads 
 
 ## The bar
 
-The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** (a tap while the adapter is connected opens the Car problems and Car data tiles) and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The ⋮ menu keeps the frequent actions: *Edit dashboards*, *Templates*, *Gemini Live*, *Quiet*, *Settings* (a lighter panel with coloured icon chips, so it stands out over dark tiles). Tapping **Apps** again closes the app drawer. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Dashboard → *Bottom bar*).
+The same bar sits under every look: **Apps**, **Layout**, the clock, the dashboard you are on, **OBD** (a tap while the adapter is connected opens the Car problems and Car data tiles) and the **⋮** menu, with labels on wide screens. *Layout* holds Google Maps left or right, or another app beside the dashboards. The menu button opens a **quick panel**: brightness and volume sliders, your quick switches (the same list as the Quick switches tile, Quiet among them), *Edit dashboards*, *Templates* and *Settings*. Settings opens on **For you**: your car, how the adapter, phone, updates and servicing stand, what needs you, and your quick switches, with the groups down the left. Tapping **Apps** again closes the app drawer. A **long press beside the bar's buttons** opens the bar's own settings: auto-hide, what it shows, its size, side rail and tabs. **Bar size** is Normal, Large or Larger, for every look (also in Settings → Dashboard → *Bottom bar*).
 
 - The bar's readouts sit centred by default. **Space** (a fixed gap about an icon wide) and **Stretch** (a gap that takes all the room left, pushing what is before it to the left edge and what is after it to the right) lay them out; add either as often as you like. What does not fit is left out whole, from the end.
-- **Back and Recent apps** (Settings → Look → *Bottom bar*, off by default): Back at the left end of the bar, Recent apps at the right, in every look. Back steps back inside an app in a tile, else it is the system Back. Both need the accessibility service. **Status:** new on 2026-11-11.
-- After a swipe, the dashboard's **name card** moves clear of a docked Maps window instead of showing under it.
+- **Back and Recent apps** (Settings → Display and look → *Bottom bar*, off by default): Back at the left end of the bar, Recent apps at the right, in every look. Back steps back inside an app in a tile, else it is the system Back. Both need the accessibility service. **Status:** new on 2026-11-11.
+- After a swipe, the dashboard's **name card** moves clear of a docked Maps window instead of showing under it. Settings → Dashboard → *Dashboard's name* off takes away the bar's chip and the name card.
 - The **Wi-Fi** readout shows its strength in the icon itself: the dot and arcs light up from the dot out.
 
 ## Split screen

@@ -29,12 +29,12 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 1. Choose Dashwheel as the **Home app** (the unit's settings, or the prompt Android shows when you press Home). From then on it comes in front by itself at every start, even on units whose firmware opens its own launcher first (with *Display over other apps* allowed, or through root or the unit's ADB). On QF units it also becomes the unit's own launcher choice, so the stock launcher no longer flashes up at start-up. On units that start their own launcher at boot (NWD and others), Dashwheel no longer brings it back over the dashboard a few seconds after starting.
 2. The **setup** asks for your car (make, model, year, fuel, gearbox, or *Later*), then walks through the permissions: location, Bluetooth (OBD), notification access (media, directions, notifications), and a *Split screen and buttons* row for the accessibility service (split screen, keys, typing from the phone). Its notice says exactly what Dashwheel sees (which apps are open and where, the buttons you press, the field you type in) and that nothing is stored, sent or shared; *Agree* turns it on, *Not now* leaves everything off. On **Android 13 and later** the Accessibility and Notification access switches are greyed out for a sideloaded app: Dashwheel unlocks them by itself with root or ADB, else it explains how (tap Dashwheel once, then App info, ⋮, *Allow restricted settings*). It mentions the phone with a *Pair* button, and comes back after a drive interrupted it. No adapter? *I don't have one* ends the reminder.
 3. Pick a **template** in the showroom: *Daily*, *Road trip*, *Car health* or *Calm*, shown on your own screen; Undo if you change your mind. See [[Dashboards and Tiles]].
-4. A short **tour** (6 tips) runs over your own dashboard: changing dashboard, moving and resizing tiles, adding things, changing the look, the OBD adapter and the steering-wheel buttons. Each tip lights up the real button or tile; tips are read aloud and every card has *Skip*. Parked only. *Not now* is not forever. Watch it again from **Settings → General → About → Tour of the basics**.
+4. A short **tour** (6 tips) runs over your own dashboard: changing dashboard, moving and resizing tiles, adding things, changing the look, the OBD adapter and the steering-wheel buttons. Each tip lights up the real button or tile; tips are read aloud and every card has *Skip*. Parked only. *Not now* is not forever. Watch it again from **Settings → Dashwheel → About → Tour of the basics**.
 
 ## Optional extras
 
-- **OBD adapter:** pair an ELM327 Bluetooth adapter in Android's Bluetooth settings, or plug in a USB OBD cable, then pick it in Settings → Diagnostics → OBD adapter. See [[Car Data (OBD and CANbox)]].
-- **AI mechanic:** a free Google Gemini key in **Settings → Diagnostics → AI mechanic** or **Settings → General → Expert → Your API keys**. See [[AI Mechanic and Gemini]].
+- **OBD adapter:** pair an ELM327 Bluetooth adapter in Android's Bluetooth settings, or plug in a USB OBD cable, then pick it in Settings → Car data → OBD adapter. See [[Car Data (OBD and CANbox)]].
+- **AI mechanic:** a free Google Gemini key in **Settings → Car data → AI mechanic** or **Settings → Phone and screens → Your API keys**. See [[AI Mechanic and Gemini]].
 - **Root / PMPatch3:** see [[Root and PMPatch3]] for what they unlock.
 - **Car alerts without root:** `adb shell pm grant com.openauto.dash android.permission.WRITE_SECURE_SETTINGS`.
 
@@ -42,14 +42,14 @@ Copy the APK to a USB stick or download it in the unit's browser, open it, and a
 
 The GitHub edition updates itself from GitHub Releases (the Play edition updates through Google Play):
 
-- At start it checks the latest release. A dot on the **⋮** menu and Settings → General → About offer the update; it downloads ahead on Wi-Fi. Tapping the update row checks the chosen channel at once and opens the release notes when a newer build is there, even one you skipped with *Not this version*.
+- At start it checks the latest release. A dot on the **⋮** menu and Settings → Dashwheel → About offer the update; it downloads ahead on Wi-Fi. Tapping the update row checks the chosen channel at once and opens the release notes when a newer build is there, even one you skipped with *Not this version*.
 - Tap it: the release notes show (with a short word on how Dashwheel is made and the Ko-fi QR code beside them, scrolling inside the dialog so *Update now* stays in sight on a 600 px screen), then **Update now**. A hint comes before Android's own install confirmation (apps can't install silently). *Not this version* skips that one release.
-- **Previous version** (Settings → General → About) lists the last five builds of the channel with their dates. With root or Shizuku the one you pick installs over the current version and keeps your settings. Without either, Android refuses an older build over a newer one: the APK is saved in Download/Dashwheel and the uninstall is offered, with a warning that settings and pairings are lost. Not in the Play edition.
+- **Previous version** (Settings → Dashwheel → About) lists the last five builds of the channel with their dates. With root or Shizuku the one you pick installs over the current version and keeps your settings. Without either, Android refuses an older build over a newer one: the APK is saved in Download/Dashwheel and the uninstall is offered, with a warning that settings and pairings are lost. Not in the Play edition.
 - The companion app does the same on the phone (Settings, behind the gear on Home → Updates).
 
 ### Beta and stable
 
-Settings → General → About → **Beta updates**. On, you get each new version as soon as it is built; off, only versions that were tried first. Every build that passes lint and the unit tests is published as a beta `v1.0.<build>` (its notes are the commit messages); a beta becomes the stable update only when it is promoted by hand.
+Settings → Dashwheel → About → **Beta updates**. On, you get each new version as soon as it is built; off, only versions that were tried first. Every build that passes lint and the unit tests is published as a beta `v1.0.<build>` (its notes are the commit messages); a beta becomes the stable update only when it is promoted by hand.
 
 ## Safe mode
 
@@ -58,7 +58,7 @@ When Dashwheel fails to start twice in a row, the next start leaves the maps, th
 ## Crash and compatibility reports
 
 - After a crash, Dashwheel keeps the error and offers to send it at the next start, once parked: with the companion linked, the whole report goes to the phone; otherwise a short QR code (up to 500 characters, readable on a car screen) or *Open here* for the whole report. It opens as a GitHub issue; nothing personal goes in it.
-- Settings → General → About → **Report how it works**: mark what works on your unit; the report adds its model, firmware and Dashwheel's version and opens as a GitHub issue. These reports feed [[Tested Hardware]].
+- Settings → Dashwheel → About → **Report how it works**: mark what works on your unit; the report adds its model, firmware and Dashwheel's version and opens as a GitHub issue. These reports feed [[Tested Hardware]].
 
 ## Permissions
 

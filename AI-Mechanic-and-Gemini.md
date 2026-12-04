@@ -2,7 +2,10 @@
 
 ![AI mechanic](https://raw.githubusercontent.com/deviloufr-ai/Dashwheel/main/docs/screenshots/03_ai_mechanic.jpg)
 
-Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Diagnostics → AI mechanic** (or Settings → General → Expert → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own. On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
+Dashwheel uses **Google Gemini** (a free API key from Google AI Studio works). Set it in **Settings → Car data → AI mechanic** (or Settings → Phone and screens → **Your API keys**, which lists every key you can bring, with where to get it and a QR code for the phone), where *Answers language* picks the language of its answers. There is no shared key: each driver uses a free key of their own.
+
+**Answered by:** text and photo questions (fault codes, car specs, servicing, Advanced readings, sensor watch, photos) can go to **Gemini**, **Claude**, or an **OpenAI-compatible server** (OpenAI, Mistral, Groq, OpenRouter, Ollama, LM Studio), each with its own key. Spoken questions and the live assistant stay on Gemini, the only one that hears audio. The keys stay out of the setup backup. **Status:** new on 2026-12-02.
+ On the free tier Google may use the requests to improve its models outside the EU / UK / Switzerland, so Dashwheel sends no personal data: only fault codes, readings and the car model.
 
 ## AI mechanic
 
@@ -20,7 +23,7 @@ Dashwheel learns what your car usually reads, drive after drive: the battery at 
 
 - When the last few drives drift away from the car's usual (a battery resting lower, an engine slow to warm up), the car says so once at the next start, before anything fails hard enough to store a fault code.
 - One odd drive is not enough, and warm-up and battery are compared with drives in similar weather, so a cold morning is not taken for a fault.
-- Settings → Diagnostics → **Sensor watch** shows each reading's usual and lately. With a Gemini key the AI mechanic adds the likely causes; *Start again* relearns a reading once the part is replaced.
+- Settings → Car data → **Sensor watch** shows each reading's usual and lately. With a Gemini key the AI mechanic adds the likely causes; *Start again* relearns a reading once the part is replaced.
 - The phone gets a notice too, and Dashwheel's Gemini knows what drifted.
 
 **Status:** new on 2026-10-20, emulator only.
