@@ -26,6 +26,10 @@ The second screen's brightness follows the same choice. **Status:** emulator-tes
 
 **Bar size** (Settings → Dashboard → *Bottom bar*): Normal, Large or Larger, for every look. A long press on the bar gets there too.
 
+## Wallpaper
+
+Settings → Display and look → **Wallpaper**: your own photo behind the dashboard, darkened so the gauges stay readable. *Remove* brings the look's own background back. Canvas and Liquid keep their own picture.
+
 ## Motion while driving
 
 The looks' background motion holds still while the car moves. Settings → Display and look → **Motion while driving** keeps the Futuristic hologram and every other look moving on the road (off by default).

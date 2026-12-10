@@ -14,7 +14,7 @@
 | [[Second Screen (Raspberry Pi) ‐ experimental]] | **A Raspberry Pi drives a second monitor in the car**: a cluster or an app streamed from the head unit |
 | [[Root and PMPatch3]] | **What works with and without root, with or without PMPatch3** |
 | [[How to Root Your Head Unit]] | Simple steps to put Magisk on a head unit |
-| [[Supported Head Units]] | **Will it work on my unit?** QF, FYT, Microntek, HCN (Junsun), Topway, Reglink, Allwinner, Nowadays: what Dashwheel uses on each |
+| [[Supported Head Units]] | **Will it work on my unit?** QF, FYT, Microntek, HCN (Junsun), Audi HLA, Topway, Reglink, Allwinner, Nowadays: what Dashwheel uses on each |
 | [[Tested Hardware]] | Head units, car, adapters, phones and Pi parts actually tried |
 | [[Troubleshooting]] | When something doesn't show up |
 
@@ -39,7 +39,7 @@
 - [[Alerts and ROM Pop-ups]]: your own call, door, radar, tyre and climate alerts instead of the unit's pop-ups
 
 **Phone and screens**
-- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, a **touchpad** (the phone moves a pointer on the car screen), **Road watch** (the phone's camera watches the road and reads speed-limit signs; a 3D road and a HUD view; experimental)
+- [[Phone Link and Companion]]: notifications, messages, calls, the phone's GPS for the car, where's my car, drive log, typing from the phone, shared dashboards, a **Rescue** card, a **touchpad** (the phone moves a pointer on the car screen), **Road watch** (the phone's camera watches the road and reads speed-limit signs; a 3D road, a 3D map and a HUD view; clips to your own server; experimental)
 - [[Second Screen (Raspberry Pi) ‐ experimental]]: a second, non-touch monitor driven by a Raspberry Pi
 
 **More**

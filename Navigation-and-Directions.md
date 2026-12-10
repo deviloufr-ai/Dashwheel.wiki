@@ -6,7 +6,8 @@
 
 The **Map** tile: MapLibre with [OpenFreeMap](https://openfreemap.org/) vector tiles (free, no key, no usage cap), dark and light, 3D buildings, search (Nominatim) and routes (Valhalla) with ETA. Your **places** (home, work…) are one tap away.
 
-- **Map colours** (Settings → Driving): how the dark map draws its streets: *Original*, *Clear streets* (the default: greys that read at a glance), *Bright streets* or *Dusk* (the city at dusk). A map style of your own is left as it is.
+- **Map colours** (Settings → Driving): how the dark map draws its streets: *Original*, *Clear streets* (the default: greys that read at a glance), *Bright streets*, *Dusk* (the city at dusk) or *Colourful* (blue water, green parks, roads told apart by colour). Buildings show at every zoom in the last two. A map style of your own is left as it is.
+- **Mapbox:** with your own Mapbox token (Settings → Phone and screens → **Your API keys**), the map uses Mapbox's dark and light styles, and *Map and route servers* takes `mapbox://styles/…` addresses of your own.
 - The car's arrow follows the GPS heading, not the unit's compass (often missing or behind metal). A parked car's arrow faces the way it last drove, and GPS wander while parked no longer moves the map.
 - **Route of Waze or Maps:** the map under the dashboard draws the route to the destination given to Waze or Google Maps (worked out by the same free router), redrawn when the car leaves it; the arrow stays on the road's line. The Directions tile shows that route's next turn when the navigation app's own can't be read. A favourite tapped with Waze inside a tile starts guidance at the first tap.
 

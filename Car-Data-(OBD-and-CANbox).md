@@ -78,9 +78,9 @@ The Tyres tile and the tyre warnings also work with a **433 MHz USB TPMS receive
 
 **Status:** USB receiver new on 2026-10-20 (a tester's request, [issue #65](https://github.com/deviloufr-ai/Dashwheel/issues/65)); box reset new on 2026-10-16. Not yet confirmed in a car.
 
-## USB CAN adapter (CANable, slcan)
+## USB CAN adapter (CANable, slcan or candleLight)
 
-Settings → Car → **USB CAN adapter**: a CANable or other slcan adapter wired to the car's CAN bus, at 125k, 250k, 500k or 1M. Dashwheel only listens: the adapter is opened listen-only, and one that can't be is left closed. Its page lists every frame id heard with its last bytes and how often they change, to find the one that moves with a pedal, a door or the fuel gauge. In My readings, **From the CAN bus** takes a frame id and a formula over its bytes A to H (`bit(A, 1)`, `C * 100 / 250`); such readings show the moment their frame arrives. **Status:** new on 2026-11-14, not tried with a real adapter yet.
+Settings → Car → **USB CAN adapter**: a CANable or other adapter on **slcan** or **candleLight** (gs_usb) firmware, wired to the car's CAN bus, at 125k, 250k, 500k or 1M. Dashwheel only listens: the adapter is opened listen-only, and one that can't be is left closed. Its page lists every frame id heard with its last bytes and how often they change, to find the one that moves with a pedal, a door or the fuel gauge. In My readings, **From the CAN bus** takes a frame id and a formula over its bytes A to H (`bit(A, 1)`, `C * 100 / 250`); such readings show the moment their frame arrives. **Status:** new on 2026-11-14, not tried with a real adapter yet.
 
 ## Car signals: teach Dashwheel your car
 

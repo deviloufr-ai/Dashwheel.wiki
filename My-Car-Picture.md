@@ -58,6 +58,10 @@ With a 3D model in the pack, the *Car problems* card turns your car to the most 
 
 Without names, a problem with no part of its own (a sensor, the gearbox…) is still pinned at its place on the car; only the glow and the opening are missing. A headlight behind an opaque lens can't show its glow.
 
+## The 3D car's stage
+
+Settings → Car → Car picture, under *Open doors*: the car's **size** (80 to 180 %), the **floor** (none, soft shadow, matte, or glossy with the car mirrored in it, which is heavier on the graphics chip) and the **background** (Classic, Studio, Night, Dusk, Horizon, Light). Nothing changes until you choose.
+
 ## Styles
 
 **Photo**, **Tinted** (the theme's colour) or **Outline**. *Drawn* switches back to the built-in car.

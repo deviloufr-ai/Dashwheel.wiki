@@ -55,8 +55,20 @@ The **Report a problem** quick switch (Quick switches tile or the quick panel) s
 ## Logs
 Settings → Dashwheel → About → **Unit log** sends the unit's log to the phone, to share as a bug report. No phone linked? *Save the unit's log here* writes it to the unit's Download → Dashwheel folder, to copy to a USB stick. It includes how the unit started and what Dashwheel read from Waze and Maps (their screens and their tiles), every screen opened since the unit started, the unit's own launcher settings and which app it holds as its home screen. A copy is kept the moment the unit finishes starting, and a report too big for the phone link drops old log lines, never its summary.
 
+## The unit boots from scratch at every start
+
+With Dashwheel installed, some units (mostly FYT) lost their deep sleep and cold-booted after each stop. Several causes were fixed between 2026-12-07 and 2026-12-10: update Dashwheel. **Status:** waiting for testers' confirmation. Still happening? Leave the car off a while, start it, then send the *Unit log*: it records what kept the unit awake.
+
+## Phone music cuts twice after a navigation voice
+
+Fixed on 2026-12-09: update Dashwheel. The *Unit log* now has a **Sound** section naming which app took, lowered or muted the sound.
+
 ## The unit's screen-off key turns the screen back on
 Fixed on 2026-10-10: update Dashwheel.
+
+## The keyboard of an app in a tile closes by itself
+
+Fixed on 2026-12-09: update Dashwheel, and keep its accessibility service on.
 
 ## Waze in a tile: its search won't type
 Fixed on 2026-10-10: the search goes back onto its tile, where the keyboard works. For the voice prompt, give Waze the microphone permission once.
