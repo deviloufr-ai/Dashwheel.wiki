@@ -62,6 +62,14 @@ The phone in its windscreen holder becomes the car's eyes on the road: Companion
 - **3D map:** a real map under the car, seen from behind it and turned the way you head, with the vehicles the camera finds drawn on it. Mapbox's map when the car holds [your Mapbox token](Navigation-and-Directions#built-in-map-free-no-account), else OpenFreeMap's.
 - **HUD view:** the camera's picture with what is read in it lit up: the road and its markings found by a lane model on the phone, each vehicle filled as its outline, a zone ahead of the car and a small panel from above.
 
+The 3D road, drawn here from made-up scenes (your own car in red; newer builds add street props and other details):
+
+| Vehicles by kind | Which way each one faces |
+|---|---|
+| ![Cars, vans, lorries and two-wheelers on a wide road](images/road-watch-vehicles.png) | ![Vehicles seen from the side and at an angle at a junction](images/road-watch-turned-vehicles.png) |
+| **Buildings from the map** | **Dashboard view, from the driver's seat** |
+| ![A street between buildings, with an oncoming car and the car ahead](images/road-watch-buildings.png) | ![The driver's view of a street, with the distance to the car ahead](images/road-watch-dashboard-view.png) |
+
 **Try it without a car:** *Test on a video* (a video in place of the camera, the car taken to drive at 70 km/h) and *Test at a desk* (the camera filming a road video on a screen, with a slider for the video's angle). While the recorder is on, a kept clip also holds the 3D road as it was drawn (`road.jsonl`), to compare afterwards. **Status:** 3D road and HUD view new from 2026-11-28, 3D map from 2026-12-05; replayed on recorded drives, still being tuned from drives.
 
 **Record the road** (off until you turn it on): while Road watch runs, the last two minutes are kept on the phone. A knock, a hard brake, the collision warning, the car's hazard lights or a tap keep a **one-minute clip**: one MP4 with the time, the place, the car's own speed and its indicators in the picture, and its notes beside it, with a short buzz. Clips stay on the phone unless you set up your own server below (25 at most, no sound), played, shared or deleted from the *Clips* card. Recording pauses when the phone runs hot or full, and says so.
